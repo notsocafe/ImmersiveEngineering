@@ -1,0 +1,1699 @@
+# Traduction française (fr_fr) - Immersive Engineering 0.12-98
+# BLOCS
+tile.immersiveengineering.ore.copper.name=Minerai de cuivre
+tile.immersiveengineering.ore.aluminum.name=Minerai de bauxite
+tile.immersiveengineering.ore.lead.name=Minerai de plomb
+tile.immersiveengineering.ore.silver.name=Minerai d'argent
+tile.immersiveengineering.ore.nickel.name=Minerai de nickel
+tile.immersiveengineering.ore.uranium.name=Minerai d'uranium
+
+tile.immersiveengineering.storage.copper.name=Bloc de cuivre
+tile.immersiveengineering.storage.aluminum.name=Bloc d'aluminium
+tile.immersiveengineering.storage.lead.name=Bloc de plomb
+tile.immersiveengineering.storage.silver.name=Bloc d'argent
+tile.immersiveengineering.storage.nickel.name=Bloc de nickel
+tile.immersiveengineering.storage.uranium.name=Bloc d'uranium
+tile.immersiveengineering.storage.constantan.name=Bloc de constantan
+tile.immersiveengineering.storage.electrum.name=Bloc d'électrum
+tile.immersiveengineering.storage.steel.name=Bloc d'acier
+
+tile.immersiveengineering.storage_slab.copper.name=Dalle de cuivre
+tile.immersiveengineering.storage_slab.aluminum.name=Dalle d'aluminium
+tile.immersiveengineering.storage_slab.lead.name=Dalle de plomb
+tile.immersiveengineering.storage_slab.silver.name=Dalle d'argent
+tile.immersiveengineering.storage_slab.nickel.name=Dalle de nickel
+tile.immersiveengineering.storage_slab.uranium.name=Dalle d'uranium
+tile.immersiveengineering.storage_slab.constantan.name=Dalle de constantan
+tile.immersiveengineering.storage_slab.electrum.name=Dalle d'électrum
+tile.immersiveengineering.storage_slab.steel.name=Dalle d'acier
+
+tile.immersiveengineering.stone_decoration.cokebrick.name=Brique de coke
+tile.immersiveengineering.stone_decoration.blastbrick.name=Brique de haut-fourneau
+tile.immersiveengineering.stone_decoration.blastbrick_reinforced.name=Brique de haut-fourneau renforcée
+tile.immersiveengineering.stone_decoration.coke.name=Bloc de coke de charbon
+tile.immersiveengineering.stone_decoration.hempcrete.name=Béton de chanvre
+tile.immersiveengineering.stone_decoration.concrete.name=Béton
+tile.immersiveengineering.stone_decoration.concrete_tile.name=Carreau de béton
+tile.immersiveengineering.stone_decoration.concrete_leaded.name=Béton plombé
+tile.immersiveengineering.stone_decoration.insulating_glass.name=Verre isolant
+tile.immersiveengineering.stone_decoration.concrete_sprayed.name=Béton à séchage rapide
+tile.immersiveengineering.stone_decoration.alloybrick.name=Brique de four
+tile.immersiveengineering.stone_decoration_slab.cokebrick.name=Dalle de brique de coke
+tile.immersiveengineering.stone_decoration_slab.blastbrick.name=Dalle de brique de haut-fourneau
+tile.immersiveengineering.stone_decoration_slab.blastbrick_reinforced.name=Dalle de brique de haut-fourneau renforcée
+tile.immersiveengineering.stone_decoration_slab.coke.name=Dalle de coke de charbon
+tile.immersiveengineering.stone_decoration_slab.hempcrete.name=Dalle de béton de chanvre
+tile.immersiveengineering.stone_decoration_slab.concrete.name=Dalle de béton
+tile.immersiveengineering.stone_decoration_slab.concrete_tile.name=Dalle de carreau de béton
+tile.immersiveengineering.stone_decoration_slab.concrete_leaded.name=Dalle de béton plombé
+tile.immersiveengineering.stone_decoration_slab.insulating_glass.name=Dalle de verre isolant
+tile.immersiveengineering.stone_decoration_slab.alloybrick.name=Dalle de brique de four
+tile.immersiveengineering.stone_decoration_stairs_hempcrete.name=Escalier en béton de chanvre
+tile.immersiveengineering.stone_decoration_stairs_concrete.name=Escalier en béton
+tile.immersiveengineering.stone_decoration_stairs_concrete_tile.name=Escalier en carreau de béton
+tile.immersiveengineering.stone_decoration_stairs_concrete_leaded.name=Escalier en béton plombé
+
+tile.immersiveengineering.stone_device.coke_oven.name=Four à coke
+tile.immersiveengineering.stone_device.blast_furnace.name=Haut-fourneau rudimentaire
+tile.immersiveengineering.stone_device.blast_furnace_advanced.name=Haut-fourneau amélioré
+tile.immersiveengineering.stone_device.concrete_sheet.name=Plaque de béton
+tile.immersiveengineering.stone_device.concrete_quarter.name=Panneau de béton
+tile.immersiveengineering.stone_device.concrete_threequarter.name=Morceau de béton
+tile.immersiveengineering.stone_device.coresample.name=Carotte de sol
+tile.immersiveengineering.stone_device.alloy_smelter.name=Four à alliages
+
+tile.immersiveengineering.treated_wood.horizontal.name=Planches de bois traité
+tile.immersiveengineering.treated_wood.vertical.name=Planches de bois traité
+tile.immersiveengineering.treated_wood.packaged.name=Planches de bois traité
+tile.immersiveengineering.treated_wood_slab.horizontal.name=Dalle de bois traité
+tile.immersiveengineering.treated_wood_slab.vertical.name=Dalle de bois traité
+tile.immersiveengineering.treated_wood_slab.packaged.name=Dalle de bois traité
+tile.immersiveengineering.treated_wood_stairs0.name=Escalier en bois traité
+tile.immersiveengineering.treated_wood_stairs1.name=Escalier en bois traité
+tile.immersiveengineering.treated_wood_stairs2.name=Escalier en bois traité
+
+tile.immersiveengineering.wooden_decoration.fence.name=Barrière en bois traité
+tile.immersiveengineering.wooden_decoration.scaffolding.name=Échafaudage en bois traité
+
+tile.immersiveengineering.wooden_device0.barrel.name=Tonneau en bois
+tile.immersiveengineering.wooden_device0.crate.name=Caisse de rangement en bois
+tile.immersiveengineering.wooden_device0.workbench.name=Établi de l'ingénieur
+tile.immersiveengineering.wooden_device0.sorter.name=Routeur d'objets
+tile.immersiveengineering.wooden_device0.gunpowder_barrel.name=Tonneau de poudre à canon
+tile.immersiveengineering.wooden_device0.reinforced_crate.name=Caisse de rangement renforcée
+tile.immersiveengineering.wooden_device0.turntable.name=Plaque tournante
+tile.immersiveengineering.wooden_device0.fluid_sorter.name=Routeur de fluides
+tile.immersiveengineering.wooden_device1.watermill.name=Roue à eau
+tile.immersiveengineering.wooden_device1.windmill.name=Éolienne
+tile.immersiveengineering.wooden_device1.windmill_advanced.name=Éolienne améliorée
+tile.immersiveengineering.wooden_device1.post.name=Poteau en bois
+tile.immersiveengineering.wooden_device1.wallmount.name=Support mural en bois
+
+tile.immersiveengineering.sheetmetal.copper.name=Tôle de cuivre
+tile.immersiveengineering.sheetmetal.aluminum.name=Tôle d'aluminium
+tile.immersiveengineering.sheetmetal.lead.name=Tôle de plomb
+tile.immersiveengineering.sheetmetal.silver.name=Tôle d'argent
+tile.immersiveengineering.sheetmetal.nickel.name=Tôle de nickel
+tile.immersiveengineering.sheetmetal.uranium.name=Tôle d'uranium
+tile.immersiveengineering.sheetmetal.constantan.name=Tôle de constantan
+tile.immersiveengineering.sheetmetal.electrum.name=Tôle d'électrum
+tile.immersiveengineering.sheetmetal.steel.name=Tôle d'acier
+tile.immersiveengineering.sheetmetal.iron.name=Tôle de fer
+tile.immersiveengineering.sheetmetal.gold.name=Tôle d'or
+tile.immersiveengineering.sheetmetal_slab.copper.name=Dalle de tôle de cuivre
+tile.immersiveengineering.sheetmetal_slab.aluminum.name=Dalle de tôle d'aluminium
+tile.immersiveengineering.sheetmetal_slab.lead.name=Dalle de tôle de plomb
+tile.immersiveengineering.sheetmetal_slab.silver.name=Dalle de tôle d'argent
+tile.immersiveengineering.sheetmetal_slab.nickel.name=Dalle de tôle de nickel
+tile.immersiveengineering.sheetmetal_slab.uranium.name=Dalle de tôle d'uranium
+tile.immersiveengineering.sheetmetal_slab.constantan.name=Dalle de tôle de constantan
+tile.immersiveengineering.sheetmetal_slab.electrum.name=Dalle de tôle d'électrum
+tile.immersiveengineering.sheetmetal_slab.steel.name=Dalle de tôle d'acier
+tile.immersiveengineering.sheetmetal_slab.iron.name=Dalle de tôle de fer
+tile.immersiveengineering.sheetmetal_slab.gold.name=Dalle de tôle d'or
+
+tile.immersiveengineering.metal_decoration0.coil_lv.name=Bloc de bobine de cuivre
+tile.immersiveengineering.metal_decoration0.coil_mv.name=Bloc de bobine d'électrum
+tile.immersiveengineering.metal_decoration0.coil_hv.name=Bloc de bobine haute tension
+tile.immersiveengineering.metal_decoration0.rs_engineering.name=Bloc d'ingénierie Redstone
+tile.immersiveengineering.metal_decoration0.light_engineering.name=Bloc d'ingénierie légère
+tile.immersiveengineering.metal_decoration0.heavy_engineering.name=Bloc d'ingénierie lourde
+tile.immersiveengineering.metal_decoration0.generator.name=Bloc générateur
+tile.immersiveengineering.metal_decoration0.radiator.name=Bloc radiateur
+tile.immersiveengineering.metal_decoration1.steel_fence.name=Barrière en acier
+tile.immersiveengineering.metal_decoration1.steel_scaffolding_0.name=Échafaudage en acier
+tile.immersiveengineering.metal_decoration1.steel_scaffolding_1.name=Échafaudage en acier
+tile.immersiveengineering.metal_decoration1.steel_scaffolding_2.name=Échafaudage en acier
+tile.immersiveengineering.metal_decoration1.aluminum_fence.name=Barrière en aluminium
+tile.immersiveengineering.metal_decoration1.aluminum_scaffolding_0.name=Échafaudage en aluminium
+tile.immersiveengineering.metal_decoration1.aluminum_scaffolding_1.name=Échafaudage en aluminium
+tile.immersiveengineering.metal_decoration1.aluminum_scaffolding_2.name=Échafaudage en aluminium
+tile.immersiveengineering.metal_decoration2.steel_post.name=Poteau en acier
+tile.immersiveengineering.metal_decoration2.steel_wallmount.name=Support mural en acier
+tile.immersiveengineering.metal_decoration2.aluminum_post.name=Poteau en aluminium
+tile.immersiveengineering.metal_decoration2.aluminum_wallmount.name=Support mural en aluminium
+tile.immersiveengineering.metal_decoration2.lantern.name=Lanterne
+tile.immersiveengineering.metal_decoration2.razor_wire.name=Fil barbelé
+tile.immersiveengineering.metal_decoration2.toolbox.name=Boîte à outils de l'ingénieur
+tile.immersiveengineering.metal_decoration2.steel_slope.name=Bras structurel en acier
+tile.immersiveengineering.metal_decoration2.alu_slope.name=Bras structurel en aluminium
+
+tile.immersiveengineering.metal_decoration1_slab.steel_scaffolding_0.name=Dalle d'échafaudage en acier
+tile.immersiveengineering.metal_decoration1_slab.steel_scaffolding_1.name=Dalle d'échafaudage en acier
+tile.immersiveengineering.metal_decoration1_slab.steel_scaffolding_2.name=Dalle d'échafaudage en acier
+tile.immersiveengineering.metal_decoration1_slab.aluminum_scaffolding_0.name=Dalle d'échafaudage en aluminium
+tile.immersiveengineering.metal_decoration1_slab.aluminum_scaffolding_1.name=Dalle d'échafaudage en aluminium
+tile.immersiveengineering.metal_decoration1_slab.aluminum_scaffolding_2.name=Dalle d'échafaudage en aluminium
+tile.immersiveengineering.steel_scaffolding_stairs0.name=Escalier d'échafaudage en acier
+tile.immersiveengineering.steel_scaffolding_stairs1.name=Escalier d'échafaudage en acier
+tile.immersiveengineering.steel_scaffolding_stairs2.name=Escalier d'échafaudage en acier
+tile.immersiveengineering.aluminum_scaffolding_stairs0.name=Escalier d'échafaudage en aluminium
+tile.immersiveengineering.aluminum_scaffolding_stairs1.name=Escalier d'échafaudage en aluminium
+tile.immersiveengineering.aluminum_scaffolding_stairs2.name=Escalier d'échafaudage en aluminium
+
+tile.immersiveengineering.metal_ladder.normal.name=Échelle métallique
+tile.immersiveengineering.metal_ladder.covered_steel.name=Échelle sous échafaudage
+tile.immersiveengineering.metal_ladder.covered_aluminum.name=Échelle sous échafaudage
+
+tile.immersiveengineering.connector.connector_lv.name=Connecteur de fil BT
+tile.immersiveengineering.connector.relay_lv.name=Relais de fil BT
+tile.immersiveengineering.connector.connector_mv.name=Connecteur de fil MT
+tile.immersiveengineering.connector.relay_mv.name=Relais de fil MT
+tile.immersiveengineering.connector.connector_hv.name=Connecteur de fil HT
+tile.immersiveengineering.connector.relay_hv.name=Relais de fil HT
+tile.immersiveengineering.connector.connector_structural.name=Connecteur de câble structurel
+tile.immersiveengineering.connector.transformer.name=Transformateur
+tile.immersiveengineering.connector.transformer_hv.name=Transformateur HT
+tile.immersiveengineering.connector.breakerswitch.name=Interrupteur-disjoncteur
+tile.immersiveengineering.connector.redstone_breaker.name=Disjoncteur Redstone
+tile.immersiveengineering.connector.energy_meter.name=Transformateur de courant
+tile.immersiveengineering.connector.connector_redstone.name=Connecteur de fil Redstone
+tile.immersiveengineering.connector.connector_probe.name=Connecteur de sonde Redstone
+tile.immersiveengineering.connector.feedthrough.name=Isolateur traversant
+
+tile.immersiveengineering.metal_device0.capacitor_lv.name=Condensateur BT
+tile.immersiveengineering.metal_device0.capacitor_mv.name=Condensateur MT
+tile.immersiveengineering.metal_device0.capacitor_hv.name=Condensateur HT
+tile.immersiveengineering.metal_device0.capacitor_creative.name=Condensateur créatif
+tile.immersiveengineering.metal_device0.barrel.name=Tonneau métallique
+tile.immersiveengineering.metal_device0.fluid_pump.name=Pompe à fluide
+tile.immersiveengineering.metal_device0.fluid_placer.name=Sortie de fluide
+tile.immersiveengineering.metal_device1.blast_furnace_preheater.name=Préchauffeur de haut-fourneau
+tile.immersiveengineering.metal_device1.furnace_heater.name=Chauffage externe
+tile.immersiveengineering.metal_device1.dynamo.name=Dynamo cinétique
+tile.immersiveengineering.metal_device1.thermoelectric_gen.name=Générateur thermoélectrique
+tile.immersiveengineering.metal_device1.electric_lantern.name=Lanterne électrique
+tile.immersiveengineering.metal_device1.charging_station.name=Station de recharge
+tile.immersiveengineering.metal_device1.fluid_pipe.name=Tuyau de fluide
+tile.immersiveengineering.metal_device1.sample_drill.name=Foreuse de carottage
+tile.immersiveengineering.metal_device1.tesla_coil.name=Bobine de Tesla
+tile.immersiveengineering.metal_device1.floodlight.name=Projecteur
+tile.immersiveengineering.metal_device1.turret_chem.name=Tourelle lance-produits chimiques
+tile.immersiveengineering.metal_device1.turret_gun.name=Tourelle à canon
+tile.immersiveengineering.metal_device1.belljar.name=Cloche de jardin
+
+tile.immersiveengineering.conveyor.immersiveengineering:conveyor.name=Tapis roulant
+tile.immersiveengineering.conveyor.immersiveengineering:uncontrolled.name=Tapis roulant
+tile.immersiveengineering.conveyor.immersiveengineering:uncontrolled.flavour=Ignore le contrôle Redstone
+tile.immersiveengineering.conveyor.immersiveengineering:dropper.name=Tapis roulant déposeur
+tile.immersiveengineering.conveyor.immersiveengineering:droppercovered.name=Tapis roulant déposeur couvert
+tile.immersiveengineering.conveyor.immersiveengineering:vertical.name=Tapis roulant vertical
+tile.immersiveengineering.conveyor.immersiveengineering:splitter.name=Tapis roulant répartiteur
+tile.immersiveengineering.conveyor.immersiveengineering:covered.name=Tapis roulant couvert
+tile.immersiveengineering.conveyor.immersiveengineering:verticalcovered.name=Tapis roulant vertical couvert
+tile.immersiveengineering.conveyor.immersiveengineering:extract.name=Tapis roulant extracteur
+tile.immersiveengineering.conveyor.immersiveengineering:extractcovered.name=Tapis roulant extracteur couvert
+tile.immersiveengineering.conveyor.immersiveengineering:chute_iron.name=Goulotte en tôle
+tile.immersiveengineering.conveyor.immersiveengineering:chute_steel.name=Goulotte en tôle
+tile.immersiveengineering.conveyor.immersiveengineering:chute_aluminum.name=Goulotte en tôle
+tile.immersiveengineering.conveyor.immersiveengineering:chute_copper.name=Goulotte en tôle
+
+tile.immersiveengineering.metal_multiblock.metal_press.name=Presse à métal
+tile.immersiveengineering.metal_multiblock.crusher.name=Broyeur
+tile.immersiveengineering.metal_multiblock.tank.name=Réservoir de fluide
+tile.immersiveengineering.metal_multiblock.silo.name=Silo à objets
+tile.immersiveengineering.metal_multiblock.assembler.name=Assembleur
+tile.immersiveengineering.metal_multiblock.auto_workbench.name=Établi de l'ingénieur automatisé
+tile.immersiveengineering.metal_multiblock.bottling_machine.name=Machine d'embouteillage
+tile.immersiveengineering.metal_multiblock.squeezer.name=Pressoir industriel
+tile.immersiveengineering.metal_multiblock.fermenter.name=Fermenteur industriel
+tile.immersiveengineering.metal_multiblock.refinery.name=Raffinerie
+tile.immersiveengineering.metal_multiblock.diesel_generator.name=Générateur diesel
+tile.immersiveengineering.metal_multiblock.excavator.name=Excavatrice
+tile.immersiveengineering.metal_multiblock.bucket_wheel.name=Roue à godets
+tile.immersiveengineering.metal_multiblock.arc_furnace.name=Four à arc
+tile.immersiveengineering.metal_multiblock.lightningrod.name=Paratonnerre
+tile.immersiveengineering.metal_multiblock.mixer.name=Mélangeur
+
+tile.immersiveengineering.metal_decoration.structural_arm.name=Bras structurel
+
+tile.immersiveengineering.hemp.name=Chanvre industriel
+
+tile.immersiveengineering.cloth_device.cushion.name=Coussin de saut
+tile.immersiveengineering.cloth_device.balloon.name=Ballon
+tile.immersiveengineering.cloth_device.stripcurtain.name=Rideau à lanières
+
+tile.immersiveengineering.molten_uranium.name=Uranium en fusion
+tile.immersiveengineering.molten_constantan.name=Constantan en fusion
+
+tile.immersiveengineering.arb_solid.name=Bloc solide arbitraire
+
+#Hydraulicraft Compat
+tile.harvesterTrolley.ieCrop.name=Chariot de récolte de chanvre industriel 
+
+tile.immersiveengineering.fluidCreosote.name=Huile de créosote
+tile.immersiveengineering.fluidPlantoil.name=Huile végétale
+tile.immersiveengineering.fluidEthanol.name=Éthanol
+tile.immersiveengineering.fluidBiodiesel.name=Biodiesel
+tile.immersiveengineering.fluidConcrete.name=Béton liquide
+
+fluid.creosote=Huile de créosote
+fluid.plantoil=Huile végétale
+fluid.ethanol=Éthanol
+fluid.biodiesel=Biodiesel
+fluid.concrete=Béton liquide
+fluid.potion=Potion
+
+# OBJETS
+item.immersiveengineering.metal.ingot_copper.name=Lingot de cuivre
+item.immersiveengineering.metal.ingot_aluminum.name=Lingot d'aluminium
+item.immersiveengineering.metal.ingot_lead.name=Lingot de plomb
+item.immersiveengineering.metal.ingot_silver.name=Lingot d'argent
+item.immersiveengineering.metal.ingot_nickel.name=Lingot de nickel
+item.immersiveengineering.metal.ingot_uranium.name=Lingot d'uranium
+item.immersiveengineering.metal.ingot_constantan.name=Lingot de constantan
+item.immersiveengineering.metal.ingot_electrum.name=Lingot d'électrum
+item.immersiveengineering.metal.ingot_steel.name=Lingot d'acier
+item.immersiveengineering.metal.dust_copper.name=Poudre de cuivre
+item.immersiveengineering.metal.dust_aluminum.name=Poudre d'aluminium
+item.immersiveengineering.metal.dust_lead.name=Poudre de plomb
+item.immersiveengineering.metal.dust_silver.name=Poudre d'argent
+item.immersiveengineering.metal.dust_nickel.name=Poudre de nickel
+item.immersiveengineering.metal.dust_uranium.name=Poudre d'uranium
+item.immersiveengineering.metal.dust_constantan.name=Poudre de constantan
+item.immersiveengineering.metal.dust_electrum.name=Poudre d'électrum
+item.immersiveengineering.metal.dust_steel.name=Poudre d'acier
+item.immersiveengineering.metal.dust_iron.name=Poudre de fer
+item.immersiveengineering.metal.dust_gold.name=Poudre d'or
+item.immersiveengineering.metal.nugget_copper.name=Pépite de cuivre
+item.immersiveengineering.metal.nugget_aluminum.name=Pépite d'aluminium
+item.immersiveengineering.metal.nugget_lead.name=Pépite de plomb
+item.immersiveengineering.metal.nugget_silver.name=Pépite d'argent
+item.immersiveengineering.metal.nugget_nickel.name=Pépite de nickel
+item.immersiveengineering.metal.nugget_uranium.name=Pépite d'uranium
+item.immersiveengineering.metal.nugget_constantan.name=Pépite de constantan
+item.immersiveengineering.metal.nugget_electrum.name=Pépite d'électrum
+item.immersiveengineering.metal.nugget_steel.name=Pépite d'acier
+item.immersiveengineering.metal.nugget_iron.name=Pépite de fer
+item.immersiveengineering.metal.plate_copper.name=Plaque de cuivre
+item.immersiveengineering.metal.plate_aluminum.name=Plaque d'aluminium
+item.immersiveengineering.metal.plate_lead.name=Plaque de plomb
+item.immersiveengineering.metal.plate_silver.name=Plaque d'argent
+item.immersiveengineering.metal.plate_nickel.name=Plaque de nickel
+item.immersiveengineering.metal.plate_uranium.name=Plaque d'uranium
+item.immersiveengineering.metal.plate_constantan.name=Plaque de constantan
+item.immersiveengineering.metal.plate_electrum.name=Plaque d'électrum
+item.immersiveengineering.metal.plate_steel.name=Plaque d'acier
+item.immersiveengineering.metal.plate_iron.name=Plaque de fer
+item.immersiveengineering.metal.plate_gold.name=Plaque d'or
+
+
+item.immersiveengineering.material.stick_treated.name=Bâton traité
+item.immersiveengineering.material.stick_iron.name=Tige de fer
+item.immersiveengineering.material.stick_steel.name=Tige d'acier
+item.immersiveengineering.material.stick_aluminum.name=Tige d'aluminium
+item.immersiveengineering.material.hemp_fiber.name=Fibre de chanvre industriel
+item.immersiveengineering.material.hemp_fabric.name=Tissu résistant
+item.immersiveengineering.material.coal_coke.name=Coke de charbon
+item.immersiveengineering.material.slag.name=Scories
+item.immersiveengineering.material.component_iron.name=Composant mécanique en fer
+item.immersiveengineering.material.component_steel.name=Composant mécanique en acier
+item.immersiveengineering.material.waterwheel_segment.name=Segment de roue à eau
+item.immersiveengineering.material.windmill_blade.name=Pale d'éolienne
+item.immersiveengineering.material.windmill_sail.name=Voile d'éolienne
+item.immersiveengineering.material.wooden_grip.name=Crosse en bois
+item.immersiveengineering.material.gunpart_barrel.name=Canon de revolver
+item.immersiveengineering.material.gunpart_drum.name=Barillet de revolver
+item.immersiveengineering.material.gunpart_hammer.name=Chien de revolver
+item.immersiveengineering.material.dust_coke.name=Poussière de coke
+item.immersiveengineering.material.dust_hop_graphite.name=Poussière de graphite HOP
+item.immersiveengineering.material.ingot_hop_graphite.name=Lingot de graphite HOP
+item.immersiveengineering.material.wire_copper.name=Fil de cuivre
+item.immersiveengineering.material.wire_electrum.name=Fil d'électrum
+item.immersiveengineering.material.wire_aluminum.name=Fil d'aluminium
+item.immersiveengineering.material.wire_steel.name=Fil d'acier
+item.immersiveengineering.material.dust_saltpeter.name=Poussière de nitrate
+item.immersiveengineering.material.dust_sulfur.name=Poussière de soufre
+item.immersiveengineering.material.electron_tube.name=Tube à vide
+item.immersiveengineering.material.circuit_board.name=Circuit imprimé
+
+item.immersiveengineering.seed.hemp.name=Graines de chanvre industriel
+
+item.immersiveengineering.fluidContainers.bottleCreosote.name=Fiole d'huile de créosote
+item.immersiveengineering.fluidContainers.bucketCreosote.name=Seau d'huile de créosote
+item.immersiveengineering.fluidContainers.bottlePlantoil.name=Fiole d'huile végétale
+item.immersiveengineering.fluidContainers.bucketPlantoil.name=Seau d'huile végétale
+item.immersiveengineering.fluidContainers.bottleEthanol.name=Fiole d'éthanol
+item.immersiveengineering.fluidContainers.bucketEthanol.name=Seau d'éthanol
+item.immersiveengineering.fluidContainers.bottleBiodiesel.name=Fiole de biodiesel
+item.immersiveengineering.fluidContainers.bucketBiodiesel.name=Seau de biodiesel
+
+item.immersiveengineering.wirecoil.copper.name=Bobine de fil BT
+item.immersiveengineering.wirecoil.insulated_copper.name=Bobine de fil BT isolé
+item.immersiveengineering.wirecoil.electrum.name=Bobine de fil MT
+item.immersiveengineering.wirecoil.insulated_electrum.name=Bobine de fil MT isolé
+item.immersiveengineering.wirecoil.hv.name=Bobine de fil HT
+item.immersiveengineering.wirecoil.rope.name=Bobine de corde de chanvre
+item.immersiveengineering.wirecoil.structural.name=Bobine de câble d'acier
+item.immersiveengineering.wirecoil.redstone.name=Bobine de fil Redstone
+item.immersiveengineering.tool.hammer.name=Marteau de l'ingénieur
+item.immersiveengineering.tool.wirecutter.name=Pince coupante de l'ingénieur
+item.immersiveengineering.tool.voltmeter.name=Voltmètre de l'ingénieur
+item.immersiveengineering.tool.manual.name=Manuel de l'ingénieur
+item.immersiveengineering.toolbox.name=Boîte à outils de l'ingénieur
+
+item.immersiveengineering.pickaxe_steel.name=Pioche en acier
+item.immersiveengineering.shovel_steel.name=Pelle en acier
+item.immersiveengineering.axe_steel.name=Hache en acier
+item.immersiveengineering.hoe_steel.name=Houe en acier
+item.immersiveengineering.sword_steel.name=Épée en acier
+
+item.immersiveengineering.revolver.name=Revolver
+item.immersiveengineering.revolver.dev.name=♛Royal Vanquisher♚
+item.immersiveengineering.revolver.infinity.name=Catalyst
+item.immersiveengineering.revolver.tesla.name=The Coilgun
+item.immersiveengineering.revolver.sns.name=Steamroller
+item.immersiveengineering.revolver.nerf.name=Nerf'd Revolver
+item.immersiveengineering.revolver.oblivion.name=Oblivion
+item.immersiveengineering.revolver.oathkeeper.name=Oathkeeper
+item.immersiveengineering.revolver.bee.name=Beevolver
+item.immersiveengineering.revolver.fenrir.name=Fenrir
+item.immersiveengineering.revolver.earthshaker.name=§bEarthshaker§r
+item.immersiveengineering.revolver.warlord.name=The Repulsor
+item.immersiveengineering.revolver.superchief.name=The Super Chief
+item.immersiveengineering.revolver.rose.name=Divine Rose
+item.immersiveengineering.revolver.noName.name=Sans nom
+item.immersiveengineering.revolver.patreonBlu.name=§6Last Word§r
+item.immersiveengineering.revolver.patreonHazard.name=§4Twisted Phantom§r
+item.immersiveengineering.speedloader.name=Chargeur rapide de revolver
+
+item.immersiveengineering.bullet.empty_casing.name=Douille vide
+item.immersiveengineering.bullet.empty_shell.name=Cartouche à chevrotine vide
+item.immersiveengineering.bullet.casull.name=Cartouche Casull
+item.immersiveengineering.bullet.armor_piercing.name=Cartouche perforante
+item.immersiveengineering.bullet.buckshot.name=Cartouche à chevrotine
+item.immersiveengineering.bullet.he.name=Cartouche hautement explosive
+item.immersiveengineering.bullet.dragonsbreath.name=Cartouche Souffle du dragon
+item.immersiveengineering.bullet.wolfpack.name=Cartouche Meute de loups
+item.immersiveengineering.bullet.silver.name=Cartouche en argent
+item.immersiveengineering.bullet.potion.name=Cartouche à fiole
+item.immersiveengineering.bullet.potion.splash.name=Cartouche à fiole jetable
+item.immersiveengineering.bullet.potion.linger.name=Cartouche à fiole persistante
+item.immersiveengineering.bullet.flare.name=Cartouche éclairante
+
+item.immersiveengineering.drill.diesel.name=Foreuse minière
+item.immersiveengineering.drillhead.iron.name=Tête de forage en fer
+item.immersiveengineering.drillhead.steel.name=Tête de forage en acier
+
+item.immersiveengineering.skyhook.name=Crochet aérien de l'ingénieur
+
+item.immersiveengineering.toolupgrade.drill_waterproof.name=Réservoir d'air comprimé
+item.immersiveengineering.toolupgrade.drill_lube.name=Système de lubrification avancé
+item.immersiveengineering.toolupgrade.drill_damage.name=Tarières supplémentaires
+item.immersiveengineering.toolupgrade.drill_capacity.name=Grand réservoir
+item.immersiveengineering.toolupgrade.revolver_bayonet.name=Baïonnette
+item.immersiveengineering.toolupgrade.revolver_magazine.name=Chargeur allongé
+item.immersiveengineering.toolupgrade.revolver_electro.name=Tubes électroniques amplificateurs
+item.immersiveengineering.toolupgrade.chemthrower_focus.name=Buse concentrée
+item.immersiveengineering.toolupgrade.railgun_scope.name=Lunette de précision
+item.immersiveengineering.toolupgrade.railgun_capacitors.name=Condensateurs supplémentaires
+item.immersiveengineering.toolupgrade.shield_flash.name=Ampoule flash
+item.immersiveengineering.toolupgrade.shield_shock.name=Émetteurs de choc
+item.immersiveengineering.toolupgrade.shield_magnet.name=Gant magnétique
+item.immersiveengineering.toolupgrade.chemthrower_multitank.name=Multi-réservoir
+
+item.immersiveengineering.blueprint.name=Plan de l'ingénieur
+item.immersiveengineering.mold.plate.name=Moule pour presse à métal : plaque
+item.immersiveengineering.mold.gear.name=Moule pour presse à métal : engrenage
+item.immersiveengineering.mold.rod.name=Moule pour presse à métal : tige
+item.immersiveengineering.mold.bullet_casing.name=Moule pour presse à métal : douille
+item.immersiveengineering.mold.wire.name=Moule pour presse à métal : fil
+item.immersiveengineering.mold.packing4.name=Moule pour presse à métal : compactage 2x2
+item.immersiveengineering.mold.packing9.name=Moule pour presse à métal : compactage 3x3
+item.immersiveengineering.mold.unpacking.name=Moule pour presse à métal : décompactage
+
+item.immersiveengineering.graphite_electrode.name=Électrode en graphite
+item.immersiveengineering.shader.name=Shader
+item.immersiveengineering.shader_bag.name=Sac surprise de shaders
+item.immersiveengineering.jerrycan.name=Jerrycan
+item.immersiveengineering.chemthrower.name=Lance-produits chimiques
+item.immersiveengineering.railgun.name=Canon électromagnétique
+item.immersiveengineering.earmuffs.name=Casque antibruit
+item.immersiveengineering.coresample.name=Carotte de sol
+item.immersiveengineering.faraday_suit_head.name=Casque de Faraday
+item.immersiveengineering.faraday_suit_chest.name=Plastron de Faraday
+item.immersiveengineering.faraday_suit_legs.name=Jambières de Faraday
+item.immersiveengineering.faraday_suit_feet.name=Bottes de Faraday
+item.immersiveengineering.fluorescent_tube.name=Tube fluorescent
+item.immersiveengineering.powerpack.name=Sac à dos à condensateurs
+item.immersiveengineering.shield.name=Bouclier à lourd blindage
+item.immersiveengineering.maintenance_kit.name=Kit d'entretien
+item.immersiveengineering.steel_armor_head.name=Casque en acier
+item.immersiveengineering.steel_armor_chest.name=Plastron en acier
+item.immersiveengineering.steel_armor_legs.name=Jambières en acier
+item.immersiveengineering.steel_armor_feet.name=Bottes en acier
+
+item.immersiveengineering.map_orevein.name=Carte des gisements minéraux
+
+#CREATIF
+itemGroup.immersiveengineering=Immersive Engineering
+
+#ENTITES
+entity.immersiveengineering.skylineHook.name=Crochet aérien
+entity.immersiveengineering.explosive.name=Explosif
+entity.immersiveengineering.fluorescentTube.name=Tube fluorescent
+
+#BANNIERES
+item.banner.immersiveengineering_hammer.black=Marteau noir
+item.banner.immersiveengineering_hammer.red=Marteau rouge
+item.banner.immersiveengineering_hammer.green=Marteau vert
+item.banner.immersiveengineering_hammer.brown=Marteau marron
+item.banner.immersiveengineering_hammer.blue=Marteau bleu
+item.banner.immersiveengineering_hammer.purple=Marteau violet
+item.banner.immersiveengineering_hammer.cyan=Marteau cyan
+item.banner.immersiveengineering_hammer.silver=Marteau gris clair
+item.banner.immersiveengineering_hammer.gray=Marteau gris
+item.banner.immersiveengineering_hammer.pink=Marteau rose
+item.banner.immersiveengineering_hammer.lime=Marteau vert clair
+item.banner.immersiveengineering_hammer.yellow=Marteau jaune
+item.banner.immersiveengineering_hammer.lightBlue=Marteau bleu clair
+item.banner.immersiveengineering_hammer.magenta=Marteau magenta
+item.banner.immersiveengineering_hammer.orange=Marteau orange
+item.banner.immersiveengineering_hammer.white=Marteau blanc
+item.banner.immersiveengineering_bevels.black=Blindage noir
+item.banner.immersiveengineering_bevels.red=Blindage rouge
+item.banner.immersiveengineering_bevels.green=Blindage vert
+item.banner.immersiveengineering_bevels.brown=Blindage marron
+item.banner.immersiveengineering_bevels.blue=Blindage bleu
+item.banner.immersiveengineering_bevels.purple=Blindage violet
+item.banner.immersiveengineering_bevels.cyan=Blindage cyan
+item.banner.immersiveengineering_bevels.silver=Blindage gris clair
+item.banner.immersiveengineering_bevels.gray=Blindage gris
+item.banner.immersiveengineering_bevels.pink=Blindage rose
+item.banner.immersiveengineering_bevels.lime=Blindage vert clair
+item.banner.immersiveengineering_bevels.yellow=Blindage jaune
+item.banner.immersiveengineering_bevels.lightBlue=Blindage bleu clair
+item.banner.immersiveengineering_bevels.magenta=Blindage magenta
+item.banner.immersiveengineering_bevels.orange=Blindage orange
+item.banner.immersiveengineering_bevels.white=Blindage blanc
+item.banner.immersiveengineering_ornate.black=Cadre orné noir
+item.banner.immersiveengineering_ornate.red=Cadre orné rouge
+item.banner.immersiveengineering_ornate.green=Cadre orné vert
+item.banner.immersiveengineering_ornate.brown=Cadre orné marron
+item.banner.immersiveengineering_ornate.blue=Cadre orné bleu
+item.banner.immersiveengineering_ornate.purple=Cadre orné violet
+item.banner.immersiveengineering_ornate.cyan=Cadre orné cyan
+item.banner.immersiveengineering_ornate.silver=Cadre orné gris clair
+item.banner.immersiveengineering_ornate.gray=Cadre orné gris
+item.banner.immersiveengineering_ornate.pink=Cadre orné rose
+item.banner.immersiveengineering_ornate.lime=Cadre orné vert clair
+item.banner.immersiveengineering_ornate.yellow=Cadre orné jaune
+item.banner.immersiveengineering_ornate.lightBlue=Cadre orné bleu clair
+item.banner.immersiveengineering_ornate.magenta=Cadre orné magenta
+item.banner.immersiveengineering_ornate.orange=Cadre orné orange
+item.banner.immersiveengineering_ornate.white=Cadre orné blanc
+item.banner.immersiveengineering_treated_wood.black=Lambris en bois noir
+item.banner.immersiveengineering_treated_wood.red=Lambris en bois rouge
+item.banner.immersiveengineering_treated_wood.green=Lambris en bois vert
+item.banner.immersiveengineering_treated_wood.brown=Lambris en bois marron
+item.banner.immersiveengineering_treated_wood.blue=Lambris en bois bleu
+item.banner.immersiveengineering_treated_wood.purple=Lambris en bois violet
+item.banner.immersiveengineering_treated_wood.cyan=Lambris en bois cyan
+item.banner.immersiveengineering_treated_wood.silver=Lambris en bois gris clair
+item.banner.immersiveengineering_treated_wood.gray=Lambris en bois gris
+item.banner.immersiveengineering_treated_wood.pink=Lambris en bois rose
+item.banner.immersiveengineering_treated_wood.lime=Lambris en bois vert clair
+item.banner.immersiveengineering_treated_wood.yellow=Lambris en bois jaune
+item.banner.immersiveengineering_treated_wood.lightBlue=Lambris en bois bleu clair
+item.banner.immersiveengineering_treated_wood.magenta=Lambris en bois magenta
+item.banner.immersiveengineering_treated_wood.orange=Lambris en bois orange
+item.banner.immersiveengineering_treated_wood.white=Lambris en bois blanc
+item.banner.immersiveengineering_windmill.black=Éolienne noire
+item.banner.immersiveengineering_windmill.red=Éolienne rouge
+item.banner.immersiveengineering_windmill.green=Éolienne verte
+item.banner.immersiveengineering_windmill.brown=Éolienne marron
+item.banner.immersiveengineering_windmill.blue=Éolienne bleue
+item.banner.immersiveengineering_windmill.purple=Éolienne violette
+item.banner.immersiveengineering_windmill.cyan=Éolienne cyan
+item.banner.immersiveengineering_windmill.silver=Éolienne gris clair
+item.banner.immersiveengineering_windmill.gray=Éolienne grise
+item.banner.immersiveengineering_windmill.pink=Éolienne rose
+item.banner.immersiveengineering_windmill.lime=Éolienne vert clair
+item.banner.immersiveengineering_windmill.yellow=Éolienne jaune
+item.banner.immersiveengineering_windmill.lightBlue=Éolienne bleu clair
+item.banner.immersiveengineering_windmill.magenta=Éolienne magenta
+item.banner.immersiveengineering_windmill.orange=Éolienne orange
+item.banner.immersiveengineering_windmill.white=Éolienne blanche
+item.banner.immersiveengineering_wolf_r.black=Loup noir (droite)
+item.banner.immersiveengineering_wolf_r.red=Loup rouge (droite)
+item.banner.immersiveengineering_wolf_r.green=Loup vert (droite)
+item.banner.immersiveengineering_wolf_r.brown=Loup marron (droite)
+item.banner.immersiveengineering_wolf_r.blue=Loup bleu (droite)
+item.banner.immersiveengineering_wolf_r.purple=Loup violet (droite)
+item.banner.immersiveengineering_wolf_r.cyan=Loup cyan (droite)
+item.banner.immersiveengineering_wolf_r.silver=Loup gris clair (droite)
+item.banner.immersiveengineering_wolf_r.gray=Loup gris (droite)
+item.banner.immersiveengineering_wolf_r.pink=Loup rose (droite)
+item.banner.immersiveengineering_wolf_r.lime=Loup vert clair (droite)
+item.banner.immersiveengineering_wolf_r.yellow=Loup jaune (droite)
+item.banner.immersiveengineering_wolf_r.lightBlue=Loup bleu clair (droite)
+item.banner.immersiveengineering_wolf_r.magenta=Loup magenta (droite)
+item.banner.immersiveengineering_wolf_r.orange=Loup orange (droite)
+item.banner.immersiveengineering_wolf_r.white=Loup blanc (droite)
+item.banner.immersiveengineering_wolf_l.black=Loup noir (gauche)
+item.banner.immersiveengineering_wolf_l.red=Loup rouge (gauche)
+item.banner.immersiveengineering_wolf_l.green=Loup vert (gauche)
+item.banner.immersiveengineering_wolf_l.brown=Loup marron (gauche)
+item.banner.immersiveengineering_wolf_l.blue=Loup bleu (gauche)
+item.banner.immersiveengineering_wolf_l.purple=Loup violet (gauche)
+item.banner.immersiveengineering_wolf_l.cyan=Loup cyan (gauche)
+item.banner.immersiveengineering_wolf_l.silver=Loup gris clair (gauche)
+item.banner.immersiveengineering_wolf_l.gray=Loup gris (gauche)
+item.banner.immersiveengineering_wolf_l.pink=Loup rose (gauche)
+item.banner.immersiveengineering_wolf_l.lime=Loup vert clair (gauche)
+item.banner.immersiveengineering_wolf_l.yellow=Loup jaune (gauche)
+item.banner.immersiveengineering_wolf_l.lightBlue=Loup bleu clair (gauche)
+item.banner.immersiveengineering_wolf_l.magenta=Loup magenta (gauche)
+item.banner.immersiveengineering_wolf_l.orange=Loup orange (gauche)
+item.banner.immersiveengineering_wolf_l.white=Loup blanc (gauche)
+item.banner.immersiveengineering_wolf.black=Loup noir
+item.banner.immersiveengineering_wolf.red=Loup rouge
+item.banner.immersiveengineering_wolf.green=Loup vert
+item.banner.immersiveengineering_wolf.brown=Loup marron
+item.banner.immersiveengineering_wolf.blue=Loup bleu
+item.banner.immersiveengineering_wolf.purple=Loup violet
+item.banner.immersiveengineering_wolf.cyan=Loup cyan
+item.banner.immersiveengineering_wolf.silver=Loup gris clair
+item.banner.immersiveengineering_wolf.gray=Loup gris
+item.banner.immersiveengineering_wolf.pink=Loup rose
+item.banner.immersiveengineering_wolf.lime=Loup vert clair
+item.banner.immersiveengineering_wolf.yellow=Loup jaune
+item.banner.immersiveengineering_wolf.lightBlue=Loup bleu clair
+item.banner.immersiveengineering_wolf.magenta=Loup magenta
+item.banner.immersiveengineering_wolf.orange=Loup orange
+item.banner.immersiveengineering_wolf.white=Loup blanc
+
+#COMPATIBILITES
+#COMPATIBILITE TINKERS CONSTRUCT
+fluid.uranium=Uranium en fusion
+fluid.constantan=Constantan en fusion
+material.treatedwood.name=Bois traité
+material.constantan.name=Constantan
+material.hemp.name=Fibre de chanvre
+modifier.thermalinversion.name=Inversion thermique
+modifier.thermalinversion.desc=§oChaud & froid !§r\nFrapper un ennemi dans un environnement chaud ou froid le glacera ou le brûlera.
+#COMPATIBILITE BOTANIA
+item.immersiveengineering.bullet.terrasteel.name=Cartouche à tête chercheuse
+ie.manual.entry.bullets_terrasteel=Les §lcartouches §là §ltête §lchercheuse§r sont fabriquées avec un plan de « Projectiles spécialisés ». Elles sont façonnées à partir du métal magique « Terrasteel », qui leur donne la capacité intrinsèque de rechercher et de poursuivre la cible la plus proche.
+#COMPATIBILITE BLOODMAGIC
+item.immersiveengineering.bullet.crystalwill.name=Cartouche de volonté cristallisée
+ie.manual.entry.bullets_crystalwill=Les §lcartouches §lde §lvolonté §lcristallisée§r sont fabriquées avec le plan de « Projectiles spécialisés » et des fragments de cristal de volonté démoniaque. Les faibles quantités de volonté démoniaque qu'ils contiennent forcent les projectiles à chercher les cibles proches et à les poursuivre sans relâche.
+
+#DESCRIPTIONS
+entity.Villager.immersiveengineering.engineer=Ingénieur des structures
+entity.Villager.immersiveengineering.machinist=Machiniste
+entity.Villager.immersiveengineering.electrician=Électricien
+entity.Villager.immersiveengineering.outfitter=Équipementier
+entity.Villager.immersiveengineering.gunsmith=Armurier
+
+key.immersiveengineering.magnetEquip=Gant de bouclier magnétique (double appui)
+key.immersiveengineering.chemthrowerSwitch=Changer de réservoir du lance-produits chimiques
+
+desc.immersiveengineering.info.attachedTo=Liaison depuis %1$s, %2$s, %3$s
+desc.immersiveengineering.info.attachedToDim=Liaison depuis %1$s, %2$s, %3$s dans la dimension %4$s
+desc.immersiveengineering.info.energyStored=Énergie stockée : %1$s Flux
+desc.immersiveengineering.info.energyStoredEU=Énergie stockée : %1$s EU
+desc.immersiveengineering.info.blastFuelTime=Durée de combustion :
+desc.immersiveengineering.info.seconds=%1$s secondes
+desc.immersiveengineering.info.gasStored=Gaz stocké : %1$s
+desc.immersiveengineering.info.colour=Couleur : %1$s
+desc.immersiveengineering.info.day=%1$sj
+desc.immersiveengineering.info.hour=%1$sh
+desc.immersiveengineering.info.minute=%1$smin
+desc.immersiveengineering.info.second=%1$ss
+desc.immersiveengineering.info.potionMod=Potion ajoutée par %1$s
+
+desc.immersiveengineering.info.multiblocksAllowed=Multiblocs autorisés :
+desc.immersiveengineering.info.multiblockForbidden=Multiblocs interdits :
+
+desc.immersiveengineering.info.colour.red=Rouge : %1s
+desc.immersiveengineering.info.colour.green=Vert : %1s
+desc.immersiveengineering.info.colour.blue=Bleu : %1s
+
+desc.immersiveengineering.info.blockSide.facing=Face avant
+desc.immersiveengineering.info.blockSide.opposite=Face opposée
+desc.immersiveengineering.info.blockSide.down=Face inférieure
+desc.immersiveengineering.info.blockSide.up=Face supérieure
+desc.immersiveengineering.info.blockSide.north=Face nord
+desc.immersiveengineering.info.blockSide.south=Face sud
+desc.immersiveengineering.info.blockSide.west=Face ouest
+desc.immersiveengineering.info.blockSide.east=Face est
+desc.immersiveengineering.info.blockSide.io.-1=Aucune connexion
+desc.immersiveengineering.info.blockSide.io.0=Entrée
+desc.immersiveengineering.info.blockSide.io.1=Sortie
+desc.immersiveengineering.info.blockSide.connectEnergy.NONE=Aucune connexion
+desc.immersiveengineering.info.blockSide.connectEnergy.INPUT=Entrée d'énergie
+desc.immersiveengineering.info.blockSide.connectEnergy.OUTPUT=Sortie d'énergie
+desc.immersiveengineering.info.blockSide.connectFluid.-1=Aucune connexion
+desc.immersiveengineering.info.blockSide.connectFluid.0=Entrée de fluide
+desc.immersiveengineering.info.blockSide.connectFluid.1=Sortie de fluide
+
+desc.immersiveengineering.info.filter.oreDict=Filtre : OreDictionary<br>Filtre les objets selon<br>leurs noms OreDictionary.
+desc.immersiveengineering.info.filter.nbt=Filtre : données NBT<br>Filtre les objets en<br>fonction de leurs données NBT.
+desc.immersiveengineering.info.filter.fuzzy=Filtre : approximatif<br>Filtre les objets en<br>ignorant leur valeur de dégâts.
+
+desc.immersiveengineering.info.oreDict.off=OreDictionary : désactivé
+desc.immersiveengineering.info.oreDict.on=OreDictionary : activé
+
+desc.immersiveengineering.info.mininglvl.-1=Aucun
+desc.immersiveengineering.info.mininglvl.0=§7Pierre
+desc.immersiveengineering.info.mininglvl.1=§4Fer
+desc.immersiveengineering.info.mininglvl.2=§cRedstone
+desc.immersiveengineering.info.mininglvl.3=§dObsidienne
+desc.immersiveengineering.info.mininglvl.4=§9Cobalt
+desc.immersiveengineering.info.mininglvl.5=§5Manyullyn
+desc.immersiveengineering.info.mininglvl.6=§5Manyullyn§d+
+
+desc.immersiveengineering.info.durability=Durabilité : %1$s
+
+desc.immersiveengineering.info.holdShift=§6Maintenir Maj§r
+desc.immersiveengineering.info.holdShiftForInfo=§8Maintenir Maj pour plus d'infos§r
+
+desc.immersiveengineering.info.mineral.Iron=Fer
+desc.immersiveengineering.info.mineral.Magnetite=Magnétite
+desc.immersiveengineering.info.mineral.Pyrite=Pyrite
+desc.immersiveengineering.info.mineral.Bauxite=Bauxite
+desc.immersiveengineering.info.mineral.Copper=Cuivre
+desc.immersiveengineering.info.mineral.Cassiterite=Cassitérite
+desc.immersiveengineering.info.mineral.Gold=Or
+desc.immersiveengineering.info.mineral.Nickel=Nickel
+desc.immersiveengineering.info.mineral.Platinum=Platine
+desc.immersiveengineering.info.mineral.Uranium=Uranium
+desc.immersiveengineering.info.mineral.Quartzite=Quartzite
+desc.immersiveengineering.info.mineral.Galena=Galène
+desc.immersiveengineering.info.mineral.Lead=Plomb
+desc.immersiveengineering.info.mineral.Silver=Argent
+desc.immersiveengineering.info.mineral.Lapis=Lapis-lazuli
+desc.immersiveengineering.info.mineral.Coal=Charbon
+desc.immersiveengineering.info.mineral.Wolframite=Wolframite
+
+chat.immersiveengineering.info.old_java=[Immersive Engineering] §4Attention : §rVotre version de Java est %1$s. Cette version provoque des plantages avec le manuel de l'ingénieur. Ces plantages sont quasiment impossibles à corriger de notre côté. Vous pouvez les éviter en installant une version à jour de Java (assurez-vous d'utiliser Java 8, et non Java 9) et en forçant votre lanceur à l'utiliser.
+
+chat.immersiveengineering.info.coresample.pos=%1$s à %2$s
+chat.immersiveengineering.info.coresample.mineral=Filon de %1$s
+chat.immersiveengineering.info.coresample.noMineral=Aucun minéral
+chat.immersiveengineering.info.coresample.yield=Rendement estimé : %1$s minerais
+chat.immersiveengineering.info.coresample.infinite=Rendement illimité
+chat.immersiveengineering.info.coresample.timestamp=Échantillon prélevé il y a %1$s
+chat.immersiveengineering.info.coresample.noTimestamp=Échantillon prélevé à une date inconnue
+chat.immersiveengineering.info.coresample.timezone=Cet échantillon a été prélevé dans un autre fuseau horaire / une autre dimension
+chat.immersiveengineering.info.coresample.mapFail=L'échantillon ne se trouve pas dans les limites de cette carte
+
+desc.immersiveengineering.info.reqMaterial=Matériaux requis :
+desc.immersiveengineering.info.chance=Probabilité :
+
+desc.immersiveengineering.info.blueprint.creates0=Objets fabriqués : §6Maintenir Maj§r
+desc.immersiveengineering.info.blueprint.creates1=Objets fabriqués :
+desc.immersiveengineering.info.blueprint.components=Composants de fabrication
+desc.immersiveengineering.info.blueprint.molds=Moules pour presse à métal
+desc.immersiveengineering.info.blueprint.bullet=Projectiles communs
+desc.immersiveengineering.info.blueprint.specialBullet=Projectiles spécialisés
+desc.immersiveengineering.info.blueprint.electrode=Électrodes de four à arc
+
+desc.immersiveengineering.info.electrodeIntegrity=Intégrité
+
+desc.immersiveengineering.info.revolver.perk.cooldown=Cadence de tir : %1$s%%
+desc.immersiveengineering.info.revolver.perk.cooldown.tier-3=%1$s lent
+desc.immersiveengineering.info.revolver.perk.cooldown.tier-2=%1$s hésitant
+desc.immersiveengineering.info.revolver.perk.cooldown.tier-1=%1$s grinçant
+desc.immersiveengineering.info.revolver.perk.cooldown.tier1=%1$s à éventail
+desc.immersiveengineering.info.revolver.perk.cooldown.tier2=%1$s à répétition automatique
+desc.immersiveengineering.info.revolver.perk.cooldown.tier3=%1$s à armement automatique
+desc.immersiveengineering.info.revolver.perk.noise=Bruit : %1$s%%
+desc.immersiveengineering.info.revolver.perk.noise.tier-3=%1$s mugissant
+desc.immersiveengineering.info.revolver.perk.noise.tier-2=%1$s bruyant
+desc.immersiveengineering.info.revolver.perk.noise.tier-1=%1$s sonore
+desc.immersiveengineering.info.revolver.perk.noise.tier1=%1$s chuchotant
+desc.immersiveengineering.info.revolver.perk.noise.tier2=%1$s silencieux
+desc.immersiveengineering.info.revolver.perk.noise.tier3=%1$s étouffé
+desc.immersiveengineering.info.revolver.perk.luck=Chance : %1$s%%
+desc.immersiveengineering.info.revolver.perk.luck.tier-3=%1$s coriace
+desc.immersiveengineering.info.revolver.perk.luck.tier-2=%1$s malchanceux
+desc.immersiveengineering.info.revolver.perk.luck.tier-1=%1$s de mauvais augure
+desc.immersiveengineering.info.revolver.perk.luck.tier1=%1$s fortuné
+desc.immersiveengineering.info.revolver.perk.luck.tier2=%1$s chanceux
+desc.immersiveengineering.info.revolver.perk.luck.tier3=%1$s de joueur
+
+desc.immersiveengineering.info.bullet.flareColour=Couleur de la fusée : %1$s
+
+desc.immersiveengineering.info.shader.applyTo=Peut être appliqué à :
+desc.immersiveengineering.info.shader.immersiveengineering:revolver=Revolver
+desc.immersiveengineering.info.shader.immersiveengineering:chemthrower=Lance-produits chimiques
+desc.immersiveengineering.info.shader.immersiveengineering:drill=Foreuse minière
+desc.immersiveengineering.info.shader.immersiveengineering:railgun=Canon électromagnétique
+desc.immersiveengineering.info.shader.immersiveengineering:shield=Bouclier blindé
+desc.immersiveengineering.info.shader.immersiveengineering:minecart=Wagonnet
+desc.immersiveengineering.info.shader.immersiveengineering:balloon=Ballon
+desc.immersiveengineering.info.shader.immersiveengineering:banner=Bannière
+desc.immersiveengineering.info.shader.set=§lEnsemble de shaders§r :
+desc.immersiveengineering.info.shader.reference=§lRéférence à la culture populaire§r :
+desc.immersiveengineering.info.shader.details=§lInformations complémentaires§r :
+
+desc.immersiveengineering.info.toolbox.food=Nourriture
+desc.immersiveengineering.info.toolbox.tool=Outils
+desc.immersiveengineering.info.toolbox.wire=Câblage
+desc.immersiveengineering.info.toolbox.any=Tout
+
+desc.immersiveengineering.info.fertFill=Quantité d'engrais : %1$s
+desc.immersiveengineering.info.fertMod=Modificateur de croissance : %1$s
+
+desc.immersiveengineering.info.redstoneChannel=Canal : %1$s
+desc.immersiveengineering.info.redstoneChannel.send=Canal d'émission : %1$s
+desc.immersiveengineering.info.redstoneChannel.rec=Canal de réception : %1$s
+
+desc.immersiveengineering.info.multiblock.IE:AlloySmelter=Four à alliages
+desc.immersiveengineering.info.multiblock.IE:ArcFurnace=Four à arc
+desc.immersiveengineering.info.multiblock.IE:Assembler=Assembleur
+desc.immersiveengineering.info.multiblock.IE:AutoWorkbench=Établi de l'ingénieur automatisé
+desc.immersiveengineering.info.multiblock.IE:BlastFurnace=Haut-fourneau rudimentaire
+desc.immersiveengineering.info.multiblock.IE:BlastFurnaceAdvanced=Haut-fourneau amélioré
+desc.immersiveengineering.info.multiblock.IE:BottlingMachine=Machine d'embouteillage
+desc.immersiveengineering.info.multiblock.IE:BucketWheel=Roue à godets
+desc.immersiveengineering.info.multiblock.IE:CokeOven=Four à coke
+desc.immersiveengineering.info.multiblock.IE:Crusher=Broyeur
+desc.immersiveengineering.info.multiblock.IE:DieselGenerator=Générateur diesel
+desc.immersiveengineering.info.multiblock.IE:Excavator=Excavatrice
+desc.immersiveengineering.info.multiblock.IE:Fermenter=Fermenteur
+desc.immersiveengineering.info.multiblock.IE:Lightningrod=Paratonnerre
+desc.immersiveengineering.info.multiblock.IE:MetalPress=Presse à métal
+desc.immersiveengineering.info.multiblock.IE:Mixer=Mélangeur
+desc.immersiveengineering.info.multiblock.IE:Refinery=Raffinerie
+desc.immersiveengineering.info.multiblock.IE:SheetmetalTank=Réservoir
+desc.immersiveengineering.info.multiblock.IE:Silo=Silo
+desc.immersiveengineering.info.multiblock.IE:Squeezer=Pressoir
+
+desc.immersiveengineering.flavour.treated_wood.horizontal=Planches horizontales
+desc.immersiveengineering.flavour.treated_wood.vertical=Planches verticales
+desc.immersiveengineering.flavour.treated_wood.packaged=Planches assemblées
+desc.immersiveengineering.flavour.treated_wood_slab.horizontal=Planches horizontales
+desc.immersiveengineering.flavour.treated_wood_slab.vertical=Planches verticales
+desc.immersiveengineering.flavour.treated_wood_slab.packaged=Planches assemblées
+desc.immersiveengineering.flavour.treated_wood_stairs0=Planches horizontales
+desc.immersiveengineering.flavour.treated_wood_stairs1=Planches verticales
+desc.immersiveengineering.flavour.treated_wood_stairs2=Planches assemblées
+desc.immersiveengineering.flavour.crate=Conserve son contenu lorsqu'elle est cassée !
+desc.immersiveengineering.flavour.barrel=Conserve son fluide lorsqu'il est cassé !
+desc.immersiveengineering.flavour.barrelTemp=Ne peut pas stocker de fluides ou de gaz chauds
+desc.immersiveengineering.flavour.coil.construction0=À des fins décoratives uniquement
+desc.immersiveengineering.flavour.coil.construction1=Ne transmet pas l'énergie
+desc.immersiveengineering.flavour.coil.redstone=Transmet les signaux Redstone
+desc.immersiveengineering.flavour.revolver=Allez-y, faites-moi plaisir !
+desc.immersiveengineering.flavour.revolver.dev=Régicide !
+desc.immersiveengineering.flavour.revolver.infinity=Tout ce qu'il vous faut, c'est une petite pincée d'infini
+desc.immersiveengineering.flavour.revolver.tesla=Une invention renversante !
+desc.immersiveengineering.flavour.revolver.sns=Sang, sueur, vapeur et acier
+desc.immersiveengineering.flavour.revolver.nerf=Sans danger pour les enfants
+desc.immersiveengineering.flavour.revolver.oblivion=Souvenirs éphémères
+desc.immersiveengineering.flavour.revolver.oathkeeper=Guide des voyageurs
+desc.immersiveengineering.flavour.revolver.bee=La douleur
+desc.immersiveengineering.flavour.revolver.fenrir=Il n'est rien que je ne chérisse !
+desc.immersiveengineering.flavour.revolver.earthshaker=Volonté persistante
+desc.immersiveengineering.flavour.revolver.warlord=Ne me prenez pas mes jouets !
+desc.immersiveengineering.flavour.revolver.superchief=TCHOU TCHOU !
+desc.immersiveengineering.flavour.revolver.rommie=IA de ciblage « Rommie » incluse !
+desc.immersiveengineering.flavour.revolver.rose=Les apparences sont trompeuses
+desc.immersiveengineering.flavour.revolver.noName=Scruter les ténèbres
+desc.immersiveengineering.flavour.revolver.patreonBlu=Le choix du chasseur
+desc.immersiveengineering.flavour.revolver.patreonHazard=Contenu DLC exclusif
+
+desc.immersiveengineering.flavour.drill.noHead=Aucune tête de forage équipée
+desc.immersiveengineering.flavour.drill.headDamage=État de la tête de forage :
+desc.immersiveengineering.flavour.drill.fuel=Carburant :
+desc.immersiveengineering.flavour.drill.empty=Vide
+
+desc.immersiveengineering.flavour.drillhead.size=Zone de minage : %1$sx%1$sx%2$s
+desc.immersiveengineering.flavour.drillhead.level=Niveau de minage : %1$s
+desc.immersiveengineering.flavour.drillhead.speed=Vitesse de minage : %1$s
+desc.immersiveengineering.flavour.drillhead.damage=Dégâts d'attaque : %1$s
+
+desc.immersiveengineering.flavour.skyhook=Une nouvelle façon de voyager
+desc.immersiveengineering.flavour.skyhook.speedLimit=Vitesse limitée
+desc.immersiveengineering.flavour.skyhook.noLimit=Vitesse illimitée
+
+desc.immersiveengineering.flavour.toolupgrade.drill_waterproof=Permet à la foreuse minière de fonctionner sous l'eau
+desc.immersiveengineering.flavour.toolupgrade.drill_lube=Réduit les dégâts subis par la tête de la foreuse minière
+desc.immersiveengineering.flavour.toolupgrade.drill_damage=Augmente les dégâts d'attaque et la vitesse de minage de la foreuse minière, cumulable jusqu'à 3 fois
+desc.immersiveengineering.flavour.toolupgrade.drill_capacity=Augmente la taille du réservoir interne de la foreuse minière et du lance-produits chimiques
+desc.immersiveengineering.flavour.toolupgrade.revolver_bayonet=Ajoute des dégâts au corps à corps au revolver
+desc.immersiveengineering.flavour.toolupgrade.revolver_magazine=Augmente la capacité du chargeur du revolver
+desc.immersiveengineering.flavour.toolupgrade.revolver_electro=Les tirs du revolver infligent des dégâts électriques
+desc.immersiveengineering.flavour.toolupgrade.chemthrower_focus=Réduit la dispersion et augmente la portée du lance-produits chimiques
+desc.immersiveengineering.flavour.toolupgrade.railgun_scope=Permet au canon électromagnétique de zoomer
+desc.immersiveengineering.flavour.toolupgrade.railgun_capacitors=Réduit le temps de charge du canon électromagnétique
+desc.immersiveengineering.flavour.toolupgrade.shield_flash=Produit un éclair aveuglant
+desc.immersiveengineering.flavour.toolupgrade.shield_shock=Électrocute les assaillants et vaporise les projectiles
+desc.immersiveengineering.flavour.toolupgrade.shield_magnet=Équipe le bouclier d'une simple pression sur une touche
+desc.immersiveengineering.flavour.toolupgrade.chemthrower_multitank=Permet d'utiliser plusieurs fluides dans le lance-produits chimiques
+
+gui.immersiveengineering.empty=Vide
+gui.immersiveengineering.blastFurnace=Haut-fourneau
+gui.immersiveengineering.blastFurnace.fuel=Combustible du haut-fourneau
+gui.immersiveengineering.assembler.nospace=Tous les emplacements de patron sont remplis !
+
+gui.immersiveengineering.config.earmuffs.soundcategory.music=Musique
+gui.immersiveengineering.config.earmuffs.soundcategory.record=Disques
+gui.immersiveengineering.config.earmuffs.soundcategory.weather=Météo
+gui.immersiveengineering.config.earmuffs.soundcategory.block=Blocs
+gui.immersiveengineering.config.earmuffs.soundcategory.hostile=Monstres
+gui.immersiveengineering.config.earmuffs.soundcategory.neutral=Créatures amicales
+gui.immersiveengineering.config.earmuffs.soundcategory.player=Joueurs
+gui.immersiveengineering.config.earmuffs.soundcategory.ambient=Ambiance
+gui.immersiveengineering.config.earmuffs.noisegate=Porte de bruit
+
+gui.immersiveengineering.config.turret.add=Ajouter
+gui.immersiveengineering.config.turret.blacklist=Liste noire
+gui.immersiveengineering.config.turret.animals=Animaux
+gui.immersiveengineering.config.turret.players=Joueurs
+gui.immersiveengineering.config.turret.neutrals=Neutres
+gui.immersiveengineering.config.turret.ignite_fluid=Enflammer le fluide
+gui.immersiveengineering.config.turret.expel_casings_on=Éjecter les douilles
+gui.immersiveengineering.config.turret.expel_casings_off=Garder les douilles
+
+gui.immersiveengineering.config.mixer.outputSingle=Ne sortir que le fluide du bas
+gui.immersiveengineering.config.mixer.outputAll=Sortir tous les fluides
+
+gui.immersiveengineering.config.assembler.clearRecipe=Effacer la recette
+gui.immersiveengineering.config.assembler.recursiveIngredients=Utilisation récursive des ingrédients
+gui.immersiveengineering.config.assembler.nonRecursiveIngredients=Utilisation non récursive des ingrédients
+
+gui.immersiveengineering.config.arcfurnace.distribute=Répartir les entrées
+
+#CHAT
+chat.immersiveengineering.warning.wrongCable=Vous ne pouvez pas attacher ce fil ici
+chat.immersiveengineering.warning.wrongDimension=Vous êtes dans la mauvaise dimension
+chat.immersiveengineering.warning.sameConnection=Vous ne pouvez pas attacher un fil au même point
+chat.immersiveengineering.warning.tooFar=Vous êtes trop loin de la connexion précédente
+chat.immersiveengineering.warning.cantSee=La connexion est obstruée
+chat.immersiveengineering.warning.connectionExists=La connexion existe déjà
+chat.immersiveengineering.warning.invalidPoint=L'un des points de connexion est invalide
+chat.immersiveengineering.info.skyhookLimited=Le crochet aérien limitera automatiquement sa vitesse
+chat.immersiveengineering.info.skyhookUnlimited=La vitesse du crochet aérien est illimitée
+chat.immersiveengineering.info.averageLoss=Perte moyenne entre les points : %1$s%%
+chat.immersiveengineering.info.energyStorage=Énergie stockée : %1$s/%2$s Flux
+chat.immersiveengineering.info.tooHot=Ce fluide est trop chaud pour le conteneur !
+chat.immersiveengineering.info.noGasAllowed=Ce conteneur ne peut pas stocker de gaz !
+chat.immersiveengineering.info.rsSignal.invertedOn=Signal Redstone : inversé
+chat.immersiveengineering.info.rsSignal.invertedOff=Signal Redstone : non inversé
+chat.immersiveengineering.info.rsControl.invertedOn=Contrôle Redstone : inversé
+chat.immersiveengineering.info.rsControl.invertedOff=Contrôle Redstone : non inversé
+chat.immersiveengineering.info.rsControl.strongSignal.true=Signal Redstone fort : activé
+chat.immersiveengineering.info.rsControl.strongSignal.false=Signal Redstone fort : désactivé
+chat.immersiveengineering.info.tesla.highPower=Mode de puissance : élevé
+chat.immersiveengineering.info.tesla.lowPower=Mode de puissance : faible
+chat.immersiveengineering.info.notOwner=Seul le propriétaire « %1$s » peut accéder à ce bloc
+chat.immersiveengineering.info.tickrate=Ce bloc s'activera tous les %1$s ticks
+
+chat.immersiveengineering.info.coreDrill.progress=Carottage en cours : %1$s
+chat.immersiveengineering.info.coreDrill.result.mineral=§7Carotte évaluée, filon de %1$s§7 trouvé
+chat.immersiveengineering.info.coreDrill.result.depl=§7Filon minéral à %1$s§7 d'intégrité
+chat.immersiveengineering.info.coreDrill.result.none=Carotte évaluée, aucun minéral trouvé
+chat.immersiveengineering.info.coreDrill.infinite=Infini
+
+chat.immersiveengineering.info.pump.placeCobble.true=Cette pompe remplacera désormais les fluides par de la pierre taillée.
+chat.immersiveengineering.info.pump.placeCobble.false=Cette pompe ne remplacera plus les blocs de fluide par de la pierre taillée. §6ATTENTION :§f cela peut causer des ralentissements et n'est pas conseillé avec de grandes quantités de fluide !
+chat.immersiveengineering.info.energyTransfered=Énergie moyenne transférée au cours des %1$s derniers ticks : %2$s Flux/t
+
+chat.immersiveengineering.command.available=§6Commandes disponibles :§r %1$s
+chat.immersiveengineering.command.help.help=§6Utilisation : /ie help <commande> [sous-commandes ...]§r<br> Pour obtenir plus d'informations sur la commande indiquée ou, éventuellement, ses sous-commandes
+chat.immersiveengineering.command.mineral.help=§6Utilisation : /ie mineral <list|get|set|setDepletion>§r
+chat.immersiveengineering.command.mineral.list.help=§6Utilisation : /ie mineral list§r<br> Liste tous les minéraux enregistrés
+chat.immersiveengineering.command.mineral.get.help=§6Utilisation : /ie mineral get§r<br> Affiche le minéral du chunk
+chat.immersiveengineering.command.mineral.set.help=§6Utilisation : /ie mineral set [minéral]§r<br> Définit un minéral forcé pour le chunk. N'indiquez aucun minéral pour supprimer le minéral forcé.
+chat.immersiveengineering.command.mineral.setDepletion.help=§6Utilisation : /ie mineral setDepletion <nombre>§r<br> Définit l'épuisement des minéraux du chunk. Indiquez -1 pour rendre le filon infini.
+chat.immersiveengineering.command.mineral.get=Le chunk contient : %1$s, minéral forcé : %2$s, épuisement : %3$s
+chat.immersiveengineering.command.mineral.set.invalidMineral=§cMinéral invalide, « %1$s » n'est pas un identifiant valide. Utilisez « /ie mineral list » pour obtenir la liste de tous les identifiants.§r
+chat.immersiveengineering.command.mineral.set.sucess=Minéral forcé défini sur « %1$s »
+chat.immersiveengineering.command.mineral.set.clear=Minéral forcé (%1$s) supprimé.
+chat.immersiveengineering.command.mineral.setDepletion.NFE=Erreur, « %1$s » n'est pas un nombre valide
+chat.immersiveengineering.command.mineral.setDepletion.sucess=Épuisement du minéral défini sur « %1$s »
+chat.immersiveengineering.command.shaders.help=§6Utilisation : /ie shaders <clear>§r
+chat.immersiveengineering.command.shaders.clear.help=§6Utilisation : /ie shaders clear [joueur]§r<br> Efface les shaders reçus par le joueur indiqué. Si aucun joueur n'est indiqué, efface les vôtres.
+chat.immersiveengineering.command.shaders.clear.sucess=Les shaders reçus par « %1$s » ont été effacés
+
+#SOUS-TITRES
+subtitle.immersiveengineering.dieselGenerator=Le générateur diesel est bruyant et insupportable
+subtitle.immersiveengineering.crusher=Le broyeur décime du minerai
+subtitle.immersiveengineering.metalPressPiston=Piston de presse à métal
+subtitle.immersiveengineering.metalPressSmash=Choc de presse à métal
+subtitle.immersiveengineering.birthdayParty=Youpi, la fête !
+subtitle.immersiveengineering.revolverFire=Coup de feu
+subtitle.immersiveengineering.revolverReload=Rechargement
+subtitle.immersiveengineering.spray=Jet de fluide
+subtitle.immersiveengineering.sprayFire=Jet de fluide enflammé
+subtitle.immersiveengineering.chargeFast=Recharge des condensateurs
+subtitle.immersiveengineering.chargeSlow=Recharge des condensateurs
+subtitle.immersiveengineering.spark=Étincelles électriques
+subtitle.immersiveengineering.railgunFire=Tir de canon électromagnétique
+subtitle.immersiveengineering.tesla=La bobine de Tesla électrocute
+subtitle.immersiveengineering.direSwitch=Direwolf20 imite un interrupteur à couteau
+subtitle.immersiveengineering.skyhook=Le crochet aérien glisse le long d'un fil
+
+#RECETTES
+recipe.immersiveengineering.hammerCrushing=Broyage
+
+#MORT
+death.attack.ieRevolver_casull=%1$s a été abattu par %2$s
+death.attack.ieRevolver_casull.item=%1$s a été abattu par %2$s avec %3$s
+death.attack.ieRevolver_casull.turret=%1$s a été abattu par une tourelle
+death.attack.ieRevolver_armorPiercing=%1$s a été abattu par %2$s
+death.attack.ieRevolver_armorPiercing.item=%1$s a été abattu par %2$s avec %3$s
+death.attack.ieRevolver_armorPiercing.turret=%1$s a été abattu par une tourelle
+death.attack.ieRevolver_buckshot=%1$s a été criblé de chevrotine par %2$s
+death.attack.ieRevolver_buckshot.item=%1$s a été criblé de chevrotine par %2$s avec %3$s
+death.attack.ieRevolver_buckshot.turret=%1$s a été criblé de chevrotine par une tourelle
+death.attack.ieRevolver_dragonsbreath=%1$s a été incinéré par %2$s
+death.attack.ieRevolver_dragonsbreath.item=%1$s a été incinéré par %2$s avec %3$s
+death.attack.ieRevolver_dragonsbreath.turret=%1$s a été incinéré par une tourelle
+death.attack.ieRevolver_homing=%1$s a été abattu par la balle à tête chercheuse de %2$s
+death.attack.ieRevolver_homing.item=%1$s a été abattu par la balle à tête chercheuse de %2$s tirée avec %3$s
+death.attack.ieRevolver_homing.turret=%1$s a été abattu par la balle à tête chercheuse d'une tourelle
+death.attack.ieRevolver_wolfpack=%1$s a été déchiqueté par les cartouches Meute de loups de %2$s
+death.attack.ieRevolver_wolfpack.item=%1$s a été déchiqueté par les cartouches Meute de loups de %2$s tirées avec %3$s
+death.attack.ieRevolver_wolfpack.turret=%1$s a été déchiqueté par les cartouches Meute de loups d'une tourelle
+death.attack.ieRevolver_silver=%1$s a été purifié par la balle en argent de %2$s
+death.attack.ieRevolver_silver.item=%1$s a été purifié par la balle en argent de %2$s tirée avec %3$s
+death.attack.ieRevolver_silver.turret=%1$s a été purifié par la balle en argent d'une tourelle
+death.attack.ieRevolver_potion=%1$s a été arrosé par le tir de fiole de %2$s
+death.attack.ieRevolver_potion.item=%1$s a été arrosé par le tir de fiole de %2$s tiré avec %3$s
+death.attack.ieRevolver_potion.turret=%1$s a été arrosé par le tir de fiole d'une tourelle
+
+death.attack.ieCrushed=%1$s a été écrasé
+death.attack.ieAcid=%1$s a été dissous dans l'acide
+death.attack.ieRazorWire=%1$s a été découpé en dés par du fil barbelé
+death.attack.ieRazorShock=%1$s a été électrocuté par du fil barbelé
+death.attack.ieTesla=%1$s a été frit par une bobine de Tesla
+death.attack.ieTeslaPrimary=%1$s a touché le circuit primaire d'une bobine de Tesla en marche
+death.attack.ieRailgun=%1$s a été transpercé par le canon électromagnétique de %2$s
+death.attack.ieWireShock=%1$s n'a pas fait assez attention près d'un câblage sous tension
+
+#SUCCES
+advancement.immersiveengineering:root=Immersive Engineering
+advancement.immersiveengineering:root.desc=RTFM !
+advancement.immersiveengineering:openManual=RTFM
+advancement.immersiveengineering:openManual.desc=Obtenir le manuel de l'ingénieur
+advancement.immersiveengineering:craftHammer=LE MARTEAU !
+advancement.immersiveengineering:craftHammer.desc=Fabriquer un marteau de l'ingénieur
+advancement.immersiveengineering:connectWire=Oiseaux sur un fil
+advancement.immersiveengineering:connectWire.desc=Attacher un fil
+advancement.immersiveengineering:blastfurnace=Sujet brûlant
+advancement.immersiveengineering:blastfurnace.desc=Fabriquer un haut-fourneau
+advancement.immersiveengineering:makeSteel=La mise à niveau
+advancement.immersiveengineering:makeSteel.desc=Fabriquer un lingot d'acier
+
+advancement.immersiveengineering:placeConveyor=Route vers nulle part
+advancement.immersiveengineering:placeConveyor.desc=Poser un tapis roulant
+advancement.immersiveengineering:placeWindmill=Du vent pour la campagne
+advancement.immersiveengineering:placeWindmill.desc=Poser une éolienne
+advancement.immersiveengineering:craftHeater=Répandre la chaleur
+advancement.immersiveengineering:craftHeater.desc=Fabriquer un chauffage externe
+advancement.immersiveengineering:craftPump=Sous pression
+advancement.immersiveengineering:craftPump.desc=Fabriquer une pompe à fluide
+advancement.immersiveengineering:placeFloodlight=Aziz ! Lumière !
+advancement.immersiveengineering:placeFloodlight.desc=Poser un projecteur
+advancement.immersiveengineering:craftWorkbench=L'heure du bricolage
+advancement.immersiveengineering:craftWorkbench.desc=Fabriquer un établi de l'ingénieur
+advancement.immersiveengineering:craftRevolver=Fais-moi plaisir
+advancement.immersiveengineering:craftRevolver.desc=Fabriquer le revolver
+advancement.immersiveengineering:upgradeRevolver=Shalashaska
+advancement.immersiveengineering:upgradeRevolver.desc=Appliquer le maximum d'améliorations au revolver
+advancement.immersiveengineering:craftWolfPack=La beauté dans la destruction
+advancement.immersiveengineering:craftWolfPack.desc=Fabriquer une cartouche Meute de loups
+advancement.immersiveengineering:craftDrill=Pioche surpuissante
+advancement.immersiveengineering:craftDrill.desc=Fabriquer la foreuse minière
+advancement.immersiveengineering:upgradeDrill=Big Daddy
+advancement.immersiveengineering:upgradeDrill.desc=Appliquer le maximum d'améliorations à la foreuse minière
+advancement.immersiveengineering:craftSkyhook=Booker, attrape !
+advancement.immersiveengineering:craftSkyhook.desc=Fabriquer le crochet aérien de l'ingénieur
+advancement.immersiveengineering:skyhookPro=Maître des lignes aériennes
+advancement.immersiveengineering:skyhookPro.desc=Parcourir un total de 1 km avec le crochet aérien
+advancement.immersiveengineering:craftChemthrower=Asperge et prie
+advancement.immersiveengineering:craftChemthrower.desc=Fabriquer le lance-produits chimiques
+advancement.immersiveengineering:craftRailgun=L'héritage de la fortune
+advancement.immersiveengineering:craftRailgun.desc=Fabriquer le canon électromagnétique
+
+advancement.immersiveengineering:mbImprovedBlastFurnace=Fonte de niveau supérieur
+advancement.immersiveengineering:mbImprovedBlastFurnace.desc=Former le haut-fourneau amélioré
+advancement.immersiveengineering:mbMetalPress=Affaires pressantes
+advancement.immersiveengineering:mbMetalPress.desc=Former la presse à métal
+advancement.immersiveengineering:mbSilo=Planque en tôle
+advancement.immersiveengineering:mbSilo.desc=Former le multibloc du silo
+advancement.immersiveengineering:mbCrusher=Machinerie dangereuse
+advancement.immersiveengineering:mbCrusher.desc=Former le multibloc du broyeur
+advancement.immersiveengineering:mbDieselGen=Mauvais pour l'environnement
+advancement.immersiveengineering:mbDieselGen.desc=Former le multibloc du générateur diesel
+advancement.immersiveengineering:mbExcavator=Diggy Diggy Hole
+advancement.immersiveengineering:mbExcavator.desc=Former le multibloc de l'excavatrice
+advancement.immersiveengineering:mbArcFurnace=Le sujet le plus brûlant
+advancement.immersiveengineering:mbArcFurnace.desc=Former le multibloc du four à arc
+
+advancement.immersiveengineering:secret_birthdayParty=Fête d'anniversaire de Grunt
+advancement.immersiveengineering:secret_birthdayParty.desc=Allumer une allumette...
+advancement.immersiveengineering:secret_luckOfTheDraw=Chance au tirage
+advancement.immersiveengineering:secret_luckOfTheDraw.desc=Tout ou rien
+advancement.immersiveengineering:secret_drillbreak=GIGA...DRILL...BREAKER !!!
+advancement.immersiveengineering:secret_drillbreak.desc=POUR QUI TU ME PRENDS ?!
+
+
+
+stat.skyhookOneCm=Distance parcourue en crochet aérien
+
+immersiveengineering.potion.flammable=Inflammable
+immersiveengineering.potion.slippery=Glissant
+immersiveengineering.potion.conductive=Conducteur
+immersiveengineering.potion.sticky=Collant
+immersiveengineering.potion.stunned=Étourdi
+immersiveengineering.potion.concreteFeet=Pieds de béton
+immersiveengineering.potion.flashed=Ébloui
+
+#MANUEL
+ie.manual.currentVersion= - ACTUELLE
+ie.manual.newerVersion= - NOUVELLE
+#ie.manual.entry.name=
+#ie.manual.entry.subtext=
+#ie.manual.entry.=
+
+
+ie.manual.category.update.name=NOUVEAUTÉS !
+ie.manual.entry.updateNews_0.name=Nouveautés de la v0.6.0
+ie.manual.entry.updateNews_0.subtext=Ancien, nouveau ; emprunté et Blu
+ie.manual.entry.updateNews_00=Cher ingénieur,<br><br>Depuis votre dernière utilisation d'Immersive Engineering, beaucoup de choses ont changé ! Parmi les nouveautés : des maisons de villageois, de <link;lighting;§o§nnouvelles §o§nlumières§r>, des <link;barrel;§o§ntonneaux §o§nen §o§nbois§r>, des <link;tanksilo;§o§nréservoirs§r>, des <link;tanksilo;§o§nsilos§r;1> et des <link;fluidPipes;§o§ntuyaux §o§nde §o§nfluide§r>, des succès, des <link;shader;§o§nshaders§r>, ainsi que l'<link;assembler;§o§nAssembleur§r> et la <link;bottlingMachine;§o§nMachine §o§nd'embouteillage§r> !
+ie.manual.entry.updateNews_01=Mais surtout, la gestion de la transmission d'énergie a beaucoup changé. Pour éviter les erreurs, lisez bien l'entrée sur le <link;wiring;§o§ncâblage§r>, en particulier la page 5, qui détaille la nouvelle distinction entre le débit d'un fil et l'entrée/sortie d'un connecteur.
+
+ie.manual.entry.updateNews_1.name=Nouveautés de la v0.6.1
+ie.manual.entry.updateNews_1.subtext=Ancien, nouveau ; emprunté et Blu
+ie.manual.entry.updateNews_10=Cher ingénieur,<br><br>La dernière mise à jour a apporté quelques nouveautés et changements à Immersive Engineering :<br><br>Les <link;metalbarrel;§o§ntonneaux §o§nmétalliques§r> offrent une solution de stockage de fluide plus stable tout en restant portable, le four à arc a été amélioré pour allier certains métaux ainsi que recycler les vieux outils et armures, et l'échafaudage qui recouvre un <link;fluidPipes;§o§ntuyau §o§nde §o§nfluide§r> peut désormais être escaladé.
+
+ie.manual.entry.updateNews_2.name=Nouveautés de la v0.6.2
+ie.manual.entry.updateNews_2.subtext=Ancien, nouveau ; emprunté et Blu
+ie.manual.entry.updateNews_20=Cher ingénieur,<br><br>La dernière mise à jour a apporté quelques nouveautés et changements à Immersive Engineering :<br><br>Une nouvelle variante d'échafaudage a été inventée : elle remplace les entretoises d'acier ouvertes et dangereuses du dessus par des planches de bois. L'aluminium s'est révélé très utile à des fins décoratives ; des barrières et des échafaudages sont donc désormais disponibles dans votre boutique d'ingénieur locale.
+ie.manual.entry.updateNews_21=Un nouveau type d'<link;breaker;§o§ninterrupteur-disjoncteur§r;2> a été inventé : il se commande avec des signaux Redstone et accepte les lignes HT. Par conséquent, les lignes HT ne peuvent plus être attachées aux disjoncteurs normaux, en raison de tensions mortelles. Nous ne voulons pas d'ennuis avec le syndicat.
+
+ie.manual.entry.updateNews_3.name=Nouveautés de la v0.6.3
+ie.manual.entry.updateNews_3.subtext=Ancien, nouveau ; emprunté et Blu
+ie.manual.entry.updateNews_30=Cher ingénieur,<br><br>La dernière mise à jour a apporté quelques nouveautés et changements à Immersive Engineering :<br><br>Après avoir subi une grave commotion cérébrale, l'ingénieur en chef Adams a dessiné les plans du <link;chemthrower;§o§nlance-produits §o§nchimiques§r>, un appareil qui permet de pulvériser n'importe quel fluide n'importe où. Il dispose aussi d'une veilleuse intégrée pour enflammer le jet de fluide. Nous pensons qu'Adams est peut-être fou.
+ie.manual.entry.updateNews_31=Autre nouvelle invention du département de recherche : la <link;chargingStation;§o§nstation §o§nde §o§nrecharge§r>, qui permet d'injecter de l'énergie dans des objets pour les recharger.<br>L'ingénieur assistant « Cobra » a présenté sa dernière invention, le <link;conveyor;§o§ntapis §o§nroulant §o§ndéposeur§r;2>, qui laisse tomber les objets qui le traversent dans les inventaires situés en dessous.<br>Pour couronner le tout, l'interface du <link;sorter;§o§nrouteur §o§nd'objets§r> a été repensée pour permettre un filtrage par OreDictionary, par NBT et approximatif !
+ie.manual.entry.updateNews_32=Parmi les autres ajouts notables liés au transport et à la décoration :<br>- Les <link;shader;§o§nshaders§r> peuvent être appliqués aux wagonnets<br>- <link;skyhook;§o§nLe §o§ncrochet §o§naérien §o§nde §o§nl'ingénieur§r>, un outil qui vous permet de filer le long de vos lignes électriques et de dépasser ces wagonnets<br>- Les <link;balloon;§o§nballons§r>, un moyen pratique de suspendre des connecteurs dans les airs et de former les lignes aériennes pour le crochet susmentionné<br>- Le <link;concrete;§o§nbéton§r>, qui rendra l'atterrissage brutal si vous tombez de la ligne aérienne
+ie.manual.entry.updateNews_33=Enfin, le service financier nous harcelait parce que nous ne suivions pas notre consommation d'énergie. Après une vive dispute, ils nous ont présenté les plans du <link;eMeter;§o§ntransformateur §o§nde §o§ncourant§r>, un appareil capable de mesurer l'énergie qui le traverse. Inutile de dire qu'ils sont encore moins contents maintenant qu'ils savent combien d'énergie un four à arc consomme réellement.
+
+ie.manual.entry.updateNews_4.name=Nouveautés de la v0.6.4
+ie.manual.entry.updateNews_4.subtext=Ancien, nouveau ; emprunté et Blu
+ie.manual.entry.updateNews_40=Cher ingénieur,<br><br>La dernière mise à jour n'a apporté que de petits changements.<br>La transmission d'énergie est de nouveau réparée ; l'ingénieur qui l'avait cassée a été plongé dans l'eau froide en guise de punition.<br>Le <link;furnaceHeater;§o§nchauffage §o§nde §o§nfour§r> a reçu quelques améliorations qui lui permettent désormais de chauffer les fours alchimiques de Thaumcraft ou les évaporateurs de Cutting Edge.<br><br>C'est tout pour le moment, espérons que tout reste suffisamment stable.
+
+ie.manual.category.general.name=Aperçu et ressources
+ie.manual.category.construction.name=Construction
+ie.manual.category.energy.name=Énergie, fils, générateurs
+ie.manual.category.tools.name=Outils
+ie.manual.category.machines.name=Machines simples
+ie.manual.category.heavymachines.name=Machinerie lourde
+
+ie.manual.entry.introduction.name=Introduction
+ie.manual.entry.introduction.subtext=Se lancer dans l'ingénierie
+ie.manual.entry.introduction0=Salutations, cher ingénieur, et bienvenue dans Immersive Engineering. Ce journal vous servira de guide pour installer toutes les nouvelles machines et fonctions que ce mod propose.<br>Commençons par les bases : Immersive Engineering repose sur le concept d'une production et d'un transport d'énergie rétrofuturistes. L'énergie utilisée dans ce mod est le Redstone Flux, un point commun avec de nombreux autres mods actuels.
+ie.manual.entry.introduction1=L'énergie est transmise entre les §lconnecteurs§r par l'intermédiaire de §lfils§r. Les fils ne peuvent franchir qu'une distance limitée de blocs ; vous devrez donc utiliser davantage de connecteurs comme §lrelais§r entre les fils.<br>Vous avez le choix entre trois types de fils, qui diffèrent par leur débit, <config;iA;wireTransferRate;l3> Flux/tick. Pour passer d'un type de fil à un autre, vous devrez utiliser des §ltransformateurs§r.
+ie.manual.entry.introductionHammer=Le marteau de l'ingénieur est l'outil le plus important à votre disposition. Il sert à former des multiblocs comme le four à coke et le haut-fourneau<config;b;crushingOreRecipe;, à broyer les minerais en poudre ; >ou à configurer des blocs comme les poteaux en bois.
+
+ie.manual.entry.ores.name=Minerais
+ie.manual.entry.ores.subtext=Creuse, creuse, creuse
+ie.manual.entry.oresCopper=Le §lminerai de cuivre§r se trouve dans le monde entre les couches <config;iA;ore_copper;1> et <config;iA;ore_copper;2>, et nécessite une pioche en pierre pour être récolté.<br><br>Le minerai fond en lingots de cuivre, utilisés pour fabriquer les fils de cuivre de base, les bobines et d'autres éléments essentiels de l'architecture d'IE.
+ie.manual.entry.oresBauxite=Le §lminerai de bauxite§r se trouve dans le monde entre les couches <config;iA;ore_bauxite;1> et <config;iA;ore_bauxite;2>, et nécessite une pioche en pierre pour être récolté.<br><br>Le minerai fond en lingots d'aluminium, qui servent, avec l'acier, à fabriquer les fils haute tension.
+ie.manual.entry.oresLead=Le §lminerai de plomb§r se trouve dans le monde entre les couches <config;iA;ore_lead;1> et <config;iA;ore_lead;2>, et nécessite une pioche en fer pour être récolté.<br><br>Le minerai fond en lingots de plomb, utilisés pour fabriquer des condensateurs.
+ie.manual.entry.oresSilver=Le §lminerai d'argent§r se trouve dans le monde entre les couches <config;iA;ore_silver;1> et <config;iA;ore_silver;2>, et nécessite une pioche en fer pour être récolté.<br><br>Le minerai fond en lingots d'argent, qui s'allient à l'or pour créer l'électrum, un conducteur bien plus efficace.
+ie.manual.entry.oresNickel=Le §lminerai de nickel§r se trouve dans le monde entre les couches <config;iA;ore_nickel;1> et <config;iA;ore_nickel;2>, et nécessite une pioche en fer pour être récolté.<br><br>Le minerai fond en lingots de nickel, qui s'allient au cuivre pour créer le constantan, un conducteur résistant à la chaleur utilisé dans la fabrication des <link;generator;§o§ngénérateurs §o§nthermoélectriques§r;1>.
+ie.manual.entry.oresUranium=Le §lminerai d'uranium§r se trouve dans le monde entre les couches <config;iA;ore_uranium;1> et <config;iA;ore_uranium;2>, et nécessite une pioche en fer pour être récolté.<br><br>Le minerai fond en lingots d'uranium, mais ce métal n'a pour l'instant que peu d'usages. Un bloc d'uranium peut servir de source de chaleur pour le <link;generator;§o§ngénérateur §o§nthermoélectrique§r;1> et le métal sera utilisé dans de futurs projets.
+
+ie.manual.entry.oreProcessing.name=Traitement des minerais
+ie.manual.entry.oreProcessing.subtext=Broie, broie, broie
+ie.manual.entry.oreProcessing0=Assembler un minerai avec un marteau de l'ingénieur dans une grille de fabrication permet de le broyer en poudre. Cette poudre peut être fondue en lingots mais, surtout, elle sert à <link;alloys;§o§nfabriquer §o§ndes §o§nalliages §o§nmétalliques§r>.
+
+ie.manual.entry.alloys.name=Alliages
+ie.manual.entry.alloys.subtext=L'art des métaux mélangés
+ie.manual.entry.alloys0=Mélanger des poudres crée un mélange d'alliage qui peut ensuite être fondu en lingots alliés. Le constantan a des propriétés thermoélectriques et sert à fabriquer le <link;generator;§o§ngénérateur §o§nthermoélectrique§r;1> ; l'électrum est un excellent conducteur électrique utilisé dans l'<link;wiring;§o§narchitecture §o§nmoyenne §o§ntension§r>.
+
+ie.manual.entry.plates.name=Plaques de métal
+ie.manual.entry.plates.subtext=Plat comme une limande
+ie.manual.entry.plates0=Les plaques de métal sont un matériau de fabrication nécessaire à la création de certaines machines ou de certains blocs. On les obtient en martelant un lingot avec un marteau de l'ingénieur ou dans une <link;metalPress;§o§npresse §o§nà §o§nmétal§r>.
+
+ie.manual.entry.components.name=Composants de fabrication
+ie.manual.entry.components.subtext=Pièces essentielles
+ie.manual.entry.components0=De nombreuses machines et de nombreux outils sont construits à partir de divers sous-composants. Certains devront être utilisés régulièrement, c'est pourquoi ils ont leur propre entrée dans ce manuel. Les §6composants mécaniques en fer§r et §6en acier§r sont indispensables à la majorité des multiblocs et des machines.
+ie.manual.entry.components1=Comme vous serez amené à fabriquer ces composants de plus en plus souvent, il peut être judicieux de dessiner un <link;blueprints;§o§nplan§r> pour eux. Utiliser ce plan dans un <link;workbench;§o§nétabli §o§nde §o§nl'ingénieur§r> vous permettra de fabriquer les composants à moindre coût.<br>Les recettes de l'établi se trouvent à la page suivante.
+ie.manual.entry.components2=Autre composant, mais moins souvent utilisé : les §6tubes à vide§r. Ces tubes de verre servent d'éléments dans les machines électroniques et dans les <link;lighting;§o§ndispositifs §o§nd'éclairage§r>.
+ie.manual.entry.components3=Rarement utilisé mais essentiel dans les machines avancées qui nécessitent des calculs précis : le §6circuit imprimé§r. Il est d'une taille peu pratique et encombrant, mais il peut effectuer des opérations mathématiques de base en moins d'une seconde !
+
+ie.manual.entry.hemp.name=Chanvre industriel
+ie.manual.entry.hemp.subtext=530 tissus de chanvre
+ie.manual.entry.hemp0=Le chanvre industriel est une plante remarquable ! Ses graines servent à fabriquer du <link;refinery;§o§nbiodiesel§r>, et ses fibres permettent de fabriquer du tissu résistant. Les graines s'obtiennent en cassant de l'herbe haute.
+ie.manual.entry.hemp1=Le tissu résistant est un tissage robuste fabriqué à partir de fibres de chanvre. Il sert à fabriquer des <link;generator;§o§néoliennes §o§naméliorées§r;3> ainsi que des <link;balloon;§o§nballons§r> et des §o§ncoussins §o§nde §o§nsaut§r (détaillés à la page suivante).
+ie.manual.entry.hemp2=Les coussins de saut sont de simples blocs fabriqués en tissu résistant et gonflés d'air. Ils peuvent absorber les chocs et empêcher les dégâts de chute lorsqu'on atterrit dessus mais, contrairement aux blocs de slime, ils ne vous feront pas rebondir.
+ie.manual.entry.hemp3=Les rideaux à lanières sont des morceaux de tissu fixés aux encadrements de porte ou à d'autres ouvertures pour bloquer la vue.<br>Lorsqu'une entité les traverse, ils émettent un signal Redstone. Faites un clic droit dessus avec le marteau pour activer les signaux forts.<br>Ils peuvent être teints de la même manière que l'armure en cuir.
+
+ie.manual.entry.cokeoven.name=Four à coke
+ie.manual.entry.cokeoven.subtext=Sujet brûlant !
+ie.manual.entry.cokeoven0=Le four à coke est la première machine importante à fabriquer pour progresser dans Immersive Engineering. Son fonctionnement est simple : il chauffe du charbon ou des blocs de charbon sans apport d'oxygène, ce qui produit du coke de charbon, un combustible riche en carbone. Surtout, ce procédé produit de l'§lhuile de créosote§r, utilisée comme <link;treatedwood;§o§nconservateur §o§npour §o§nle §o§nbois§r>. De même, ce four permet aussi de brûler des bûches en charbon de bois, avec toutefois un rendement en créosote plus faible.
+ie.manual.entry.cokeovenBlock=Pour former un four à coke, disposez 27 de ces blocs en un cube de 3x3x3, puis faites un clic droit avec un marteau de l'ingénieur sur le bloc central d'une des faces.<br>Voir la page suivante pour un schéma.
+
+ie.manual.entry.alloysmelter.name=Four à alliages
+ie.manual.entry.alloysmelter.subtext=Mélanger les métaux
+ie.manual.entry.alloysmelter0=Le four à alliages est un simple four construit en grès et en briques résistants à la chaleur. À l'intérieur, les températures sont suffisamment élevées pour faire fondre les métaux à l'état liquide et les mélanger, créant ainsi un <link;alloys;§o§nalliage§r>.<br>Cela permet de fabriquer des alliages importants comme l'électrum et le constantan sans avoir à mélanger laborieusement des poudres.
+ie.manual.entry.alloysmelter1=Pour former le four, disposez 8 briques de four en un cube de 2x2x2, comme illustré ci-dessus, puis faites un clic droit avec un marteau de l'ingénieur sur l'un des blocs des faces.
+
+ie.manual.entry.treatedwood.name=Bois traité
+ie.manual.entry.treatedwood.subtext=Très durable
+ie.manual.entry.treatedwood0=Le bois traité, c'est tout simplement des planches de bois recouvertes d'huile de créosote. C'est pourtant l'un des matériaux les plus importants que vous utiliserez dans Immersive Engineering ; mieux vaut donc vous préparer à en fabriquer beaucoup.
+ie.manual.entry.treatedwoodPost0=Les poteaux en bois traité constituent d'excellents points d'attache pour vos connecteurs de fil. Ils font 4 blocs de haut, vous ne pourrez donc pas les poser sans dégagement suffisant.<br>Utiliser le marteau sur les côtés du bloc du haut fixera un bras au poteau.
+ie.manual.entry.treatedwoodPost1=Vous pouvez aussi placer des <link;wiring;§o§ntransformateurs§r;8> sur le poteau, ce qui les rend moins encombrants.<br>Placer des blocs sous les bras du poteau en bois retournera les bras à l'envers.
+
+ie.manual.entry.concrete.name=Béton
+ie.manual.entry.concrete.subtext=Matériau de forteresse
+ie.manual.entry.concrete0=Le béton est un matériau composite très dur et résistant. Il est bon marché à fabriquer et constitue un excellent usage pour l'excédent de scories produit par le <link;blastfurnace;§n§ohaut-§n§ofourneau§r>.
+
+ie.manual.entry.balloon.name=Ballon
+ie.manual.entry.balloon.subtext=...faites-en simplement 99
+ie.manual.entry.balloon0=Les ballons sont des sacs de tissu surmontant une source de chaleur qui les maintient en l'air. Ils émettent aussi de la lumière mais, malgré la torche, ils ne présentent aucun risque d'incendie.<br>Les ballons peuvent être posés comme des blocs normaux ou, lorsqu'aucun bloc n'est visé, dans les airs devant vous.
+ie.manual.entry.balloon1=Comme pour les <link;metalconstruction;§o§nconnecteurs §o§nstructurels§r;5>, vous pouvez attacher de la corde de chanvre et du fil d'acier au ballon.<br>Un clic en étant accroupi permet de définir un décalage de hauteur pour le ballon, qui peut alors être placé jusqu'à 5 blocs au-dessus de la cible.<br>Vous pouvez aussi utiliser des teintures sur un ballon posé ; la partie teinte dépend de l'endroit visé.<br>Un clic droit avec un marteau de l'ingénieur fait alterner le motif du ballon entre rayures horizontales et verticales.
+
+ie.manual.entry.crate.name=Caisse en bois
+ie.manual.entry.crate.subtext=Rangez cet équipement !
+ie.manual.entry.crate0=Les caisses de rangement en bois sont des blocs assez semblables à un coffre. Fabriquées en bois traité, elles offrent 27 emplacements de stockage mais, une fois cassées, elles conservent ce stockage, ce qui vous permet de les déplacer avec leur contenu.<br>Comme les coffres, elles émettent un signal de comparateur selon la quantité d'objets stockés.
+ie.manual.entry.crate1=La caisse de rangement renforcée offre la même capacité qu'une caisse normale mais, contrairement à elle, elle résiste aux explosions. Fini les creepers pénibles ou les charges de minage mal placées qui détruisent vos objets de valeur !<br>La recette d'amélioration conserve le contenu de la caisse.
+
+ie.manual.entry.barrel.name=Tonneau en bois
+ie.manual.entry.barrel.subtext=Ne roule pas
+ie.manual.entry.barrel0=Les tonneaux en bois sont de simples conteneurs pouvant stocker des fluides. Ils contiennent jusqu'à 12 seaux mais, étant en bois, ils ne peuvent stocker ni gaz ni fluides chauds.<br>Un clic droit sur le dessus ou le dessous du tonneau avec un marteau fait alterner entre entrée, sortie ou aucune connexion.
+
+ie.manual.entry.jerrycan.name=Jerrycan
+ie.manual.entry.jerrycan.subtext=Mieux que les seaux
+ie.manual.entry.jerrycan0=Les jerrycans sont de simples conteneurs métalliques servant à transporter des fluides. Ils peuvent contenir jusqu'à 10 seaux et peuvent verser ce fluide dans le monde ainsi que dans les machines. Ils ne peuvent pas ramasser de fluides. De plus, ils permettent de remplir d'autres objets consommant du fluide, comme la <link;drill;§o§nforeuse §o§nminière§r>, en les assemblant ensemble à l'établi.
+
+ie.manual.entry.earmuffs.name=Casque antibruit
+ie.manual.entry.earmuffs.subtext=TROP DE BRUIT !
+ie.manual.entry.earmuffs0=Le casque antibruit protège votre audition. Il est très important pour les ingénieurs qui travaillent à proximité de <link;dieselgen;§o§ngénérateurs §o§ndiesel§r;> ou d'autres machines bruyantes.<br>Lorsque vous portez le casque antibruit, tous les bruits sont réduits de 90%%.
+ie.manual.entry.earmuffs1=Placer le casque antibruit dans l'<link;workbench;§o§nétabli §o§nde §o§nl'ingénieur§r;> vous permet de choisir les types de bruits à atténuer et de combien leur volume doit être réduit.<br>Vous pouvez le teindre comme une armure en cuir.<br>L'assembler avec n'importe quel autre casque fixera le casque antibruit à cet équipement ; assembler le casque seul retirera de nouveau le casque antibruit, pour permettre d'autres personnalisations.
+
+ie.manual.entry.shield.name=Bouclier à lourd blindage
+ie.manual.entry.shield.subtext=Une phalange à lui seul
+ie.manual.entry.shield0=Le bouclier à lourd blindage est une amélioration directe des boucliers en bois que vous connaissez peut-être. De la même façon, il bloque la plupart des dégâts reçus de face, mais sa durabilité a été considérablement augmentée et il peut recevoir des améliorations.
+ie.manual.entry.shield1=L'amélioration §6Ampoule flash§r ajoute au bouclier une ampoule lumineuse et un écran réflecteur. Lorsqu'il est attaqué, le dispositif produit un éclair aveuglant qui désoriente tous ceux qui se trouvent devant l'utilisateur.
+ie.manual.entry.shield2=Ajouter des §6émetteurs de choc§r au bouclier vous permet de riposter aux ennemis qui vous attaquent. Lorsque le bouclier est frappé, il émet une décharge qui inflige des dégâts mineurs à l'agresseur. De plus, il vaporise les projectiles au lieu de simplement les arrêter.
+ie.manual.entry.shield3=Le §6gant magnétique§r permet d'accéder facilement au bouclier en cas de menace. Avec cette amélioration équipée, il suffit d'appuyer deux fois rapidement sur la touche §l<keybind;key.immersiveengineering.magnetEquip>§r pour récupérer le bouclier de votre inventaire et le placer dans votre main secondaire.
+
+ie.manual.entry.toolbox.name=Boîte à outils
+ie.manual.entry.toolbox.subtext=Le sac à main de l'ingénieur
+ie.manual.entry.toolbox0=La boîte à outils est un simple conteneur portable servant à ranger tout le nécessaire d'un ingénieur ! Survoler les emplacements concernés vous indique ce qu'ils acceptent.<br>« Nourriture » et « Tout » se passent d'explications, les emplacements « Câblage » sont destinés aux bobines, aux connecteurs et aux objets similaires, et « Outils » stocke tous les outils d'IE ainsi que les pioches, pelles et haches !
+ie.manual.entry.toolbox1=Un clic droit en étant accroupi permet de poser la boîte à outils comme un bloc. Une fois posée, son inventaire reste accessible par un clic droit. Un nouveau clic droit en étant accroupi ramasse la boîte à outils.
+
+ie.manual.entry.graphite.name=Graphite
+ie.manual.entry.graphite.subtext=Un truc de charbon
+ie.manual.entry.graphite0=Le graphite pyrolytique hautement ordonné (HOP) est un matériau carboné complexe et très comprimé, utilisé dans des constructions d'ingénierie spéciales.<br>La poussière de graphite HOP s'obtient en comprimant huit morceaux de poussière de coke dans le <link;squeezer;§o§npressoir §o§nindustriel§r>. Cette poussière peut ensuite être fondue en lingot.
+ie.manual.entry.graphite1=L'usage le plus courant du graphite HOP est la fabrication d'électrodes pour le <link;arcfurnace;§o§nfour §o§nà §o§narc§r>. Ces électrodes se fabriquent avec un <link;blueprints;§o§nplan §o§nde §o§nl'ingénieur§r>, que vous pouvez<config;b;arcfurnace_electrodeCrafting; fabriquer,> trouver dans certains coffres ou échanger avec un villageois. Vous pouvez aussi fabriquer des électrodes dans la presse à métal, en utilisant le moule de tige sur 4 lingots, mais les électrodes ainsi fabriquées ont une durabilité moindre.
+
+ie.manual.entry.wiring.name=Câblage de base
+ie.manual.entry.wiring.subtext=Bzzzt !
+ie.manual.entry.wiring0=Le réseau énergétique d'Immersive Engineering comporte quatre blocs importants : les §lcondensateurs§r pour stocker l'énergie, les §lconnecteurs§r comme entrées et sorties du réseau, les §lrelais§r pour relier les fils entre eux et les §ltransformateurs§r pour passer d'un niveau de fil à un autre.
+ie.manual.entry.wiring1=Pour relier deux blocs, cliquez simplement sur le premier avec une bobine de fil, puis utilisez la même bobine sur le second bloc. Le débit total entre deux points dépend du type de fil le plus faible qui les sépare.
+ie.manual.entry.wiring2=Notez que des restrictions s'appliquent selon les blocs : les connecteurs et les relais n'acceptent que des fils du même type que celui déjà connecté, les transformateurs n'acceptent que deux fils de types différents,<br>[cont]
+ie.manual.entry.wiring3=et les fils ne peuvent se connecter qu'à des blocs correspondant à leur tension.
+ie.manual.entry.wiring4=Deux valeurs importantes sont à retenir pour le câblage :<br>chaque connecteur a une valeur d'entrée (§o<config;iA;wireConnectorInput>§r) et chaque fil a un débit maximal (§o<config;iA;wireTransferRate;l3>§r).<br>Le connecteur limite la quantité d'énergie qui peut entrer et sortir, mais plusieurs connecteurs peuvent §ofusionner§r en un seul fil, ce qui permet de combiner le transfert sur de plus longues distances. Notez toutefois que le §odébit maximal du fil ne doit pas être dépassé, sinon le fil §obrûlera§r.
+ie.manual.entry.wiring5=Les fils transfèrent l'énergie même à travers des §ochunks non chargés§r tant que les chunks d'entrée et de sortie sont chargés.<br>Les fils non isolés connectés à une source d'énergie blessent les joueurs et les créatures qui s'en approchent trop. Des fils isolés sont disponibles en basse et moyenne tension.<br>Utiliser la fonction « Choisir le bloc » en étant accroupi sur un connecteur prendra le fil connecté dans votre inventaire.<br>Les connexions de fil se rompent si un bloc obstruant le fil est posé.
+ie.manual.entry.wiringConnector=Les §lconnecteurs§r servent d'entrées et de sorties du réseau énergétique d'IE. Vous pouvez les poser sur des condensateurs ou d'autres blocs gérant le Flux, et ils transféreront l'énergie par les fils connectés. Les §lrelais§r acceptent toujours des fils mais ne peuvent ni recevoir ni fournir d'énergie ; ils servent de points de connexion entre les fils.
+ie.manual.entry.wiringCapacitor=Les §lcondensateurs§r servent d'unités de stockage d'énergie. Vous pouvez utiliser le marteau pour régler la configuration de chaque face : le bleu désigne une entrée, l'orange une sortie, et l'absence de couleur empêche toute connexion. Utilisez le marteau en étant accroupi pour configurer la face opposée à celle sur laquelle vous avez cliqué.
+ie.manual.entry.wiringTransformer0=Les §ltransformateurs§r permettent de passer d'un type de fil à un autre. Le fil le plus faible limite le débit. Notez que les transformateurs HT peuvent abaisser la tension vers la BT ou la MT, il n'est donc pas nécessaire d'enchaîner deux transformateurs.
+ie.manual.entry.wiringTransformer1=Vous pouvez fixer des <link;wiring;§o§ntransformateurs §o§nsur §o§ndes §o§npoteaux §o§nen §o§nbois§r;3> comme le montre la deuxième image de la page 4 ; cependant, seuls les transformateurs non HT peuvent être placés ainsi.
+ie.manual.entry.wiringCutters=La §lpince coupante§r sert à retirer tous les fils connectés à un bloc par un simple clic droit sur celui-ci.
+ie.manual.entry.wiringVoltmeter=Le §lvoltmètre§r sert à mesurer les connexions. Viser un stockage d'énergie avec le voltmètre, ou faire un clic droit dessus, affiche l'énergie stockée. Faites un clic droit en étant accroupi sur deux connecteurs pour calculer la perte moyenne entre eux.
+ie.manual.entry.wiringFeedthrough0=Les isolateurs traversants permettent de relier le câblage d'un côté d'un mur à celui de l'autre côté sans percer de trou. Ils peuvent être fabriqués avec n'importe quel bloc solide « normal » au milieu. Tous les types courants de connecteurs (énergie et Redstone) peuvent servir à fabriquer des isolateurs traversants pour le
+ie.manual.entry.wiringFeedthrough1=type de fil correspondant. Faites un clic droit sur l'un des connecteurs avec un marteau pour former le multibloc.
+
+ie.manual.entry.generator.name=Production d'énergie
+ie.manual.entry.generator.subtext=
+ie.manual.entry.generator0=Transférer de l'énergie est bien utile, à condition d'en avoir. Pour produire du Flux, vous pouvez utiliser la force cinétique des éoliennes et des roues à eau. Les relier à une dynamo produira de l'énergie selon leur vitesse de rotation.
+ie.manual.entry.generator1=La roue à eau est un moyen assez simple d'alimenter une dynamo. Sa vitesse de rotation dépend de l'eau qui s'écoule autour d'elle ; pour des résultats optimaux, il faut donc diriger l'eau en demi-cercle, du haut vers le bas d'un côté, puis le long du bas. Jusqu'à trois roues à eau peuvent être placées l'une contre l'autre.
+ie.manual.entry.generator2=L'éolienne est un moyen facile et gratuit de produire de l'énergie, bien que peu puissant. Sa vitesse dépend de l'espace devant elle, sa production cinétique diminuant fortement si le flux d'air est obstrué. De plus, les conditions météo comme la pluie ou les orages renforcent les vents et augmentent la vitesse de rotation.
+ie.manual.entry.generator3=Votre production d'énergie éolienne peut être améliorée en recouvrant les pales de votre éolienne de tissu. Cela augmente la surface exposée, et donc la vitesse de rotation et la production d'énergie.<br>Les voiles nécessaires sont fabriquées à partir de <link;hemp;§o§ntissu §o§nrésistant §o§nde §o§nchanvre§r;1> et s'appliquent à l'éolienne par un clic droit dessus dans le monde.
+
+ie.manual.entry.breaker.name=Interrupteur-disjoncteur
+ie.manual.entry.breaker.subtext=Clap on - Clap off
+ie.manual.entry.breaker0=Les interrupteurs-disjoncteurs sont de simples interrupteurs capables de couper le passage du courant dans les fils. Ils peuvent relier deux fils du même type et ne laissent passer l'énergie que lorsqu'ils sont activés. On peut ainsi isoler du réseau des machines gourmandes en énergie ou brancher un groupe supplémentaire de générateurs en cas de besoin !
+ie.manual.entry.breaker1=En raison du risque élevé, ces interrupteurs n'acceptent pas les fils HT.<br>Ils émettent aussi un signal Redstone lorsqu'ils sont enclenchés ; ce comportement peut être inversé en cliquant sur l'interrupteur avec un marteau de l'ingénieur.<br>De plus, ils constituent un excellent moyen de contrôler vos <link;lighting;lumières électriques;1> !
+ie.manual.entry.breaker2=Le disjoncteur Redstone est semblable à un interrupteur-disjoncteur normal, mais ne peut pas être actionné manuellement. Il nécessite à la place un signal Redstone pour couper la connexion. En contrepartie, cet appareil est suffisamment bien isolé pour permettre aussi la connexion de fils HT !
+
+ie.manual.entry.eMeter.name=Transformateur de courant
+ie.manual.entry.eMeter.subtext=88 Flux par heure !
+ie.manual.entry.eMeter0=Le transformateur de courant est un appareil de mesure de l'énergie électrique. Il peut être branché sur n'importe quelle ligne électrique et comptabilise l'énergie qui la traverse, en renvoyant un Flux/t moyen lors d'un clic droit.
+
+ie.manual.entry.redstoneWires.name=Fils Redstone
+ie.manual.entry.redstoneWires.subtext=Prise de contrôle de l'intégration
+ie.manual.entry.redstoneWires0=Les §6fils Redstone§r sont de l'aluminium recouvert de poudre de redstone. Les câbles obtenus permettent de transférer facilement des signaux Redstone sur de longues distances sans perdre d'intensité de signal.
+ie.manual.entry.redstoneWires1=Les §6connecteurs§r fonctionnent comme n'importe quel autre connecteur de fil pour ce qui est de les relier ; cependant, le câblage Redstone ne nécessite pas de relais : connecteurs et relais sont le même bloc.<br>Avec le marteau de l'ingénieur, les connecteurs peuvent passer du mode entrée au mode sortie (clic droit) et être réglés sur l'une des 16 fréquences colorées (clic droit en étant accroupi).
+ie.manual.entry.redstoneWires2=Les §6connecteurs de sonde Redstone§r ont une fonction en partie comparable à celle des comparateurs de redstone. S'ils ne peuvent pas comparer activement des signaux, ils peuvent lire le niveau de remplissage des inventaires.
+ie.manual.entry.redstoneWires3=De plus, ces sondes peuvent fonctionner sur deux canaux : elles envoient leur signal lu sur l'un tout en continuant de recevoir des signaux sur l'autre. Ces canaux se changent avec le marteau de l'ingénieur.<br><br>Notez que de nombreux multiblocs d'IE disposent d'une fonction de comparateur, décrite dans les pages suivantes. Lorsqu'elle existe, la surface de contrôle Redstone du multibloc est l'emplacement prévu pour brancher un comparateur.
+ie.manual.entry.redstoneWires4=§lRéservoir : §rComme détaillé dans son <link;tank;§o§nentrée §o§ndu §o§nmanuel§r;1><br>§lSilo : §rComme détaillé dans son <link;silo;§o§nentrée §o§ndu §o§nmanuel§r;2><br>§lAssembleur : §rÉmet un signal relatif au remplissage de l'inventaire.<br>§lÉtabli automatisé : §rÉmet un signal relatif au remplissage de l'inventaire.<br>§lPressoir : §rÉmet un signal relatif au remplissage de l'inventaire.<br>§lFermenteur : §rÉmet un signal relatif au remplissage de l'inventaire.
+ie.manual.entry.redstoneWires5=§lExcavatrice : §rÉmet un signal relatif au minerai restant dans le filon.<br>§lFour à arc : §rÉmet un signal relatif au remplissage de l'inventaire.<br>De plus, brancher un comparateur sur les électrodes du haut enverra un signal fonction de leur intégrité.<br>§lMélangeur : §rÉmet un signal relatif au remplissage de l'inventaire.<br>
+
+ie.manual.entry.thermoElectric.name=Thermoélectricité
+ie.manual.entry.thermoElectric.subtext=Chaud et froid
+ie.manual.entry.thermoElectric0=Les générateurs thermoélectriques sont une autre option de production d'énergie et fonctionnent sans aucune pièce mécanique : ils exploitent à la place les écarts de température entre deux sources.
+ie.manual.entry.thermoElectric1=Placer un fluide chaud d'un côté et un fluide plus froid du côté opposé produit de l'énergie en fonction de la différence entre les deux températures.<br>La liste de la page suivante contient d'autres blocs, non fluides, pouvant servir de sources de température.
+
+ie.manual.entry.blastfurnace.name=Haut-fourneau rudimentaire
+ie.manual.entry.blastfurnace.subtext=De l'acier simple
+ie.manual.entry.blastfurnace0=Le haut-fourneau rudimentaire sert à augmenter la teneur en carbone du fer pour le transformer en acier. Pour cela, seuls des combustibles purs et riches en carbone peuvent être utilisés dans le fourneau, plus précisément le coke de charbon et le charbon de bois.<br><br>En plus de l'acier, le fourneau produit des scories que vous devez retirer, sans quoi il cessera de fonctionner. Bien qu'elles soient techniquement un déchet, vous pouvez utiliser les scories pour fabriquer du béton.
+ie.manual.entry.blastfurnaceBlock=Pour former un haut-fourneau, disposez 27 de ces blocs en un cube de 3x3x3, puis faites un clic droit avec un marteau de l'ingénieur sur le bloc central d'une des faces.<br>Voir la page suivante pour un schéma.
+ie.manual.entry.blastfurnace1=Le haut-fourneau rudimentaire n'est pas automatisable. Toutes les entrées et sorties doivent être gérées manuellement via son interface. Si vous voulez automatiser la production d'acier, vous devriez probablement songer à construire un <link;improvedBlastfurnace;§o§nhaut-fourneau §o§namélioré§r;>.
+
+ie.manual.entry.improvedBlastfurnace.name=Haut-fourneau amélioré
+ie.manual.entry.improvedBlastfurnace.subtext=Raffinage industrialisé
+ie.manual.entry.improvedBlastfurnace0=Le haut-fourneau amélioré est une manière bien plus professionnelle de <link;blastfurnace;§o§nfabriquer §o§nde §o§nl'acier§r;>. Non seulement il permet d'automatiser les entrées et sorties, mais il peut aussi être équipé de préchauffeurs pour accélérer le processus de raffinage grâce à de l'air chaud.<br>Le fourneau est fait de briques renforcées ; vous feriez donc bien de consacrer vos premières fournées d'acier à cette amélioration.
+ie.manual.entry.improvedBlastfurnace1=La structure du fourneau ressemble à celle de son prédécesseur rudimentaire, mais les briques ont été renforcées et une trémie a été ajoutée au sommet pour acheminer les entrées.
+ie.manual.entry.improvedBlastfurnace2=L'acier sort à l'avant du fourneau, les scories à l'arrière, et le fourneau enverra automatiquement sa production vers les inventaires ou tapis roulants connectés. Le fer et le coke de charbon sont introduits par le haut.
+ie.manual.entry.improvedBlastfurnace3=Les préchauffeurs de haut-fourneau servent à chauffer de l'air puis à le souffler dans le fourneau pour accélérer le raffinage du fer. Chaque fourneau peut avoir jusqu'à deux préchauffeurs connectés aux ports de chaque côté, et chaque préchauffeur nécessite <config;i;preheater_consumption> Flux/t pour fonctionner.
+
+ie.manual.entry.metalconstruction.name=Constructions métalliques
+ie.manual.entry.metalconstruction.subtext=Rivetage
+ie.manual.entry.metalconstruction0=Outre le bois traité, les métaux transformés constituent des blocs de construction courants. Vous pouvez transformer presque tous les métaux en blocs et en dalles, ou marteler des lingots de fer pour obtenir un bloc de tôle.
+ie.manual.entry.metalconstruction1=L'acier n'est pas seulement un élément essentiel des architectures haute tension, il est aussi très utile en, eh bien, architecture. Les échafaudages en acier permettent de créer rapidement des structures escaladables, les barrières en acier tiennent les méchants à distance et les bras structurels offrent de superbes points d'attache pour vos relais HT.
+ie.manual.entry.metalconstruction2=Les connecteurs structurels fonctionnent comme les connecteurs normaux, mais au lieu de transférer de l'énergie, ils sont purement décoratifs.<br>Ils n'acceptent pas les fils normaux, mais la corde de chanvre et le câble d'acier (voir la page suivante).<br>Vous pouvez aussi les faire pivoter par un clic droit avec un marteau de l'ingénieur.
+ie.manual.entry.metalconstruction3=Les échelles métalliques sont... eh bien, des échelles en métal. On peut les escalader, et elles ont fière allure.<br>Vous pouvez aussi les combiner avec un échafaudage pour en faire des échelles sous échafaudage.
+
+ie.manual.entry.lighting.name=Éclairage d'ingénieur
+ie.manual.entry.lighting.subtext=Éclairer les terres désolées
+ie.manual.entry.lighting0=Au fond des halls des usines, il peut faire très sombre. Pour pouvoir tout de même vous repérer entre les machines, vous devriez probablement éclairer les lieux avec quelques lanternes. Ces lanternes fournissent presque autant de lumière qu'un bloc de pierre lumineuse.
+ie.manual.entry.lighting1=Les lanternes électriques comptent parmi les toutes premières utilisations de l'énergie électrique jamais inventées. Pour les faire fonctionner, il faut les raccorder directement à votre réseau électrique à l'aide de fils. Elles laissent l'énergie les traverser, ce qui permet de les relier en série.<br>Utiliser le marteau de l'ingénieur dessus les retournera à l'envers.
+ie.manual.entry.lighting2=Tant qu'elles reçoivent un peu d'énergie, elles éclairent les environs comme une lanterne normale mais, en plus, elles empêchent l'apparition de monstres hostiles dans un rayon de 32 blocs !
+ie.manual.entry.lighting3=Les projecteurs sont de puissantes sources de lumière. Bien qu'ils demandent plus d'énergie qu'une simple lanterne électrique, ils créent un cône de lumière pouvant atteindre 32 blocs de long. Utilisez un marteau de l'ingénieur sur les faces supérieure ou inférieure du bloc pour faire pivoter la lumière, ou cliquez sur ses côtés pour modifier son inclinaison.
+ie.manual.entry.lighting4=En général, les projecteurs ont besoin d'un signal Redstone pour fonctionner, mais leur comportement de contrôle peut être inversé en faisant un clic droit sur leur base avec un marteau de l'ingénieur, en étant accroupi.
+
+ie.manual.entry.metalPress.name=Presse à métal
+ie.manual.entry.metalPress.subtext=Sous pression !
+ie.manual.entry.metalPress0=La presse à métal est un moyen automatisé de façonner le métal. Elle utilise un piston à haute pression pour presser un moule sur un lingot et le transformer en plaque, en tige ou en d'autres composants métalliques.<br>La structure se construit comme illustré ci-dessus ; pour former le multibloc, cliquez sur le piston avec un marteau de l'ingénieur.
+ie.manual.entry.metalPress1=L'énergie entre par le haut, et les objets par les tapis roulants, évidemment dans le sens du déplacement. Le bloc central du bas est le port de contrôle Redstone ; un clic droit dessus avec un marteau de l'ingénieur permet d'inverser le contrôle Redstone.
+ie.manual.entry.metalPress2=Pour fonctionner, la presse à métal nécessite qu'un moule soit fixé au piston. Ces moules se fabriquent dans l'<link;workbench;§o§nétabli §o§nde §o§nl'ingénieur§r> à l'aide du plan illustré ci-dessus.
+ie.manual.entry.metalPress3=Les moules se fabriquent comme illustré ci-dessus, la pince coupante s'abîmant un peu à chaque fabrication. Ils sont ensuite insérés dans la presse à métal par un clic droit sur le multibloc avec un moule en main.
+ie.manual.entry.metalPress4=Les moules de compactage et de décompactage permettent de comprimer 4 ou 9 objets identiques sous leur forme de stockage correspondante, ainsi que de les décompacter. On peut s'en servir pour stocker des lingots sous forme de blocs ou pour fabriquer automatiquement de simples blocs comme le grès.
+
+ie.manual.entry.tank.name=Réservoir
+ie.manual.entry.tank.subtext=Plein à ras bord !
+ie.manual.entry.tank0=Le réservoir est un multibloc offrant de la place pour de grandes quantités de fluide. Il peut stocker jusqu'à 512 seaux de n'importe quel fluide, acheminés par le bloc du haut ou du bas. Les fluides ne peuvent être extraits que par le bloc central du bas.
+ie.manual.entry.tank1=Appliquer un signal Redstone au bloc central du bas fera sortir automatiquement le fluide du réservoir ; un comparateur placé à cet endroit émettra un signal Redstone proportionnel au remplissage du réservoir. Fixer le comparateur sur l'une des 4 couches supérieures produit un signal proportionnel à la hauteur du comparateur. Par exemple, un comparateur fixé à la deuxième couche d'un réservoir n'émettra aucun signal tant que le réservoir n'est pas rempli au quart, et aura une intensité de 15 si le réservoir est rempli à moitié ou plus.
+
+ie.manual.entry.silo.name=Silo
+ie.manual.entry.silo.subtext=Plein à ras bord !
+ie.manual.entry.silo0=Les silos offrent de la place pour une grande quantité d'objets d'un même type, ce qui les rend excellents pour le stockage en masse de graines, de scories ou de pierre taillée. Ils peuvent contenir 41472 objets, soit la capacité de 24 coffres.
+ie.manual.entry.silo1=Les objets doivent être introduits par le haut et extraits par le bas. Appliquer un signal Redstone au bloc du bas le fera sortir automatiquement.
+ie.manual.entry.silo2=Un comparateur fixé au bloc central du bas émettra un signal Redstone proportionnel au remplissage du silo. Fixer le comparateur sur l'une des 6 couches supérieures produit un signal proportionnel à la hauteur du comparateur. Par exemple, un comparateur fixé à la troisième couche d'un silo n'émettra aucun signal tant que le silo n'est pas rempli aux 2/6, et aura une intensité de 15 si le silo est rempli à moitié ou plus.
+
+ie.manual.entry.metalbarrel.name=Tonneau métallique
+ie.manual.entry.metalbarrel.subtext=Ne roule pas
+ie.manual.entry.metalbarrel0=Les tonneaux métalliques fonctionnent exactement comme les <link;barrel;§o§ntonneaux §o§nen §o§nbois§r;>. Ils stockent la même quantité de fluide et leurs entrées et sorties se configurent de la même façon mais, contrairement à la version en bois, ils peuvent stocker des gaz et des fluides chauds, et ne sortent pas automatiquement leur contenu lorsqu'ils reçoivent un signal Redstone
+
+ie.manual.entry.assembler.name=Assembleur
+ie.manual.entry.assembler.subtext=Montage requis
+ie.manual.entry.assembler0=L'assembleur est une machine complexe capable de fabriquer des objets, un peu comme le ferait un joueur.<br>Pour former la structure, construisez-la comme montré ci-dessus et utilisez le marteau sur l'un des tapis roulants.
+ie.manual.entry.assembler1=Le tapis roulant sur lequel vous avez cliqué sera le côté d'entrée, indiqué par le repère bleu au-dessus et par la flèche sur le côté de la machine.<br>L'assembleur peut stocker jusqu'à 3 recettes qui seront exécutées dans l'ordre. Les produits des recettes précédentes peuvent servir d'ingrédients aux suivantes.<br>Les 3 grilles de fabrication stockent les recettes, et les 18 emplacements en dessous constituent l'inventaire des matériaux.
+ie.manual.entry.assembler2=Le côté d'entrée comporte, en plus d'une entrée d'objets, une entrée de fluide pour remplir les trois réservoirs internes de la machine. Le fluide de ces réservoirs peut remplacer les conteneurs de fluide, comme les seaux d'eau, dans les recettes.<br>L'énergie de la machine entre par le bloc central du haut.
+
+ie.manual.entry.autoworkbench.name=Établi automatisé
+ie.manual.entry.autoworkbench.subtext=Pour ceux qui ne savent pas conduire en manuelle
+ie.manual.entry.autoworkbench0=L'établi automatisé est l'un des premiers grands succès de l'ingénierie à petite échelle.<br>La machine est capable de suivre un ensemble d'instructions décrites par un <link;blueprints;§o§nplan§r> pour assembler les objets qu'il détaille.
+ie.manual.entry.autoworkbench1=Une fois les multiblocs assemblés, un plan peut être posé sur sa table à dessin. Après avoir sélectionné l'objet à fabriquer, la machine commence le processus d'assemblage. Pour fonctionner, elle devra bien sûr être alimentée en matériaux et en énergie.<br>Les entrées d'objets sont les deux trappes marquées de points bleus, l'entrée d'énergie se trouve au-dessus. Les objets terminés tombent au bout du tapis roulant.<br>Un signal Redstone sous la table à dessin permet de la contrôler.
+
+ie.manual.entry.bottlingMachine.name=Machine d'embouteillage
+ie.manual.entry.bottlingMachine.subtext=Faites le plein !
+ie.manual.entry.bottlingMachine0=La machine d'embouteillage remplit des conteneurs avec des fluides.<br>La structure se construit comme illustré ci-dessus, mais peut être inversée en miroir. Pour la former, faites un clic droit sur le tapis roulant central avec un marteau de l'ingénieur. Le sens des tapis roulants est important.
+ie.manual.entry.bottlingMachine1=Le fluide entre par les ports du bloc inférieur du réservoir métallique. L'énergie entre par le port situé en haut du côté opposé.<br>En général, la machine d'embouteillage peut remplir tout conteneur pour lequel une version remplie existe (seau, bouteille en verre). Elle accepte aussi d'autres objets pouvant stocker des fluides, comme la <link;drill;§o§nforeuse §o§nminière§r> ou un <link;jerrycan;§o§njerrycan§r>.<br>De plus, des recettes spéciales peuvent exister.
+
+ie.manual.entry.chargingStation.name=Station de recharge
+ie.manual.entry.chargingStation.subtext=Rechargez vos lunettes !
+ie.manual.entry.chargingStation0=La station de recharge est un appareil qui permet de recharger des outils et d'autres objets. L'énergie peut entrer par le dessous ou l'arrière, et les objets peuvent être placés manuellement ou insérés automatiquement.
+ie.manual.entry.chargingStation1=Les tubes électroniques à l'avant indiquent la charge actuelle de l'objet, mais le bloc émet aussi un signal de comparateur dans le même but.
+
+ie.manual.entry.belljar.name=Cloche de jardin
+ie.manual.entry.belljar.subtext=Forêt tropicale locale
+ie.manual.entry.belljar0=La cloche de jardin est un appareil conçu pour accélérer la croissance des plantes. Elle permet même à un ingénieur peu doué en agriculture de faire pousser des plantes et d'en récolter les produits.
+ie.manual.entry.belljar1=L'appareil accepte l'énergie, les fluides et les objets via ses ports respectifs. L'eau et l'énergie sont toujours requises, les divers engrais sont facultatifs. L'interface comporte au centre des emplacements pour le sol et la graine, à gauche pour l'engrais et à droite pour les produits.<br>La trappe à l'avant du dôme de verre est la seule sortie automatique. Chaque graine doit être associée au bon sol pour pousser, la terre étant automatiquement reconnue comme de la terre labourée.
+
+ie.manual.entry.highvoltage.name=Haute tension
+ie.manual.entry.highvoltage.subtext=Impossible de se débarrasser du choc
+ie.manual.entry.highvoltage0=Les fils haute tension ont le débit le plus élevé disponible (<config;iA;wireTransferRate;2> Flux/t) et nécessitent des connecteurs spéciaux. Notez qu'en haute tension, §oles connecteurs et les relais sont des blocs différents§r : les relais ne peuvent ni recevoir ni fournir d'énergie au réseau. De plus, §oles relais ne peuvent être placés que sur la face inférieure du bloc.§r<br>Pour passer d'une connexion HT à une connexion BT ou MT, vous aurez besoin de transformateurs haute tension ; gardez à l'esprit que le niveau de fil le plus bas limite le débit de toute la connexion.
+
+ie.manual.entry.multiblocks.name=Constructions multiblocs
+ie.manual.entry.multiblocks.subtext=Où est ma clé Allen ?
+ie.manual.entry.multiblocks0=Faire tenir une machinerie complexe dans un seul cube de 1x1x1 semble une tâche impossible sans recourir à la magie ou, éventuellement, à des rayons rétrécisseurs. Pour créer des machines plus complexes, vous aurez donc besoin de blocs de composants. Les plus courants sont listés dans les pages suivantes.
+
+ie.manual.entry.workbench.name=Établi et plans
+ie.manual.entry.workbench.subtext=Toujours en désordre
+ie.manual.entry.workbench0=L'établi de l'ingénieur est une table de travail professionnelle pour l'ingénieur instruit. Il est largement utilisé pour fabriquer les objets décrits dans les <link;blueprints;§o§nplans §o§nde §o§nl'ingénieur§r>.<br>Une grande variété de plans peut être fabriquée, comme détaillé dans l'entrée du manuel correspondante, tandis que quelques plans particuliers ne peuvent être découverts que dans le monde ou achetés auprès des villageois.
+ie.manual.entry.workbench1=Pour utiliser un plan dans l'établi, placez-le dans l'emplacement à gauche de l'interface et placez les ingrédients nécessaires dans les six emplacements du milieu. Les objets obtenus peuvent alors être récupérés sur la droite. Survoler ces emplacements de sortie avec la souris vous indique précisément les matériaux nécessaires pour chaque objet.
+ie.manual.entry.workbench2=Une fonction secondaire de l'établi est la modification et la configuration d'outils et de gadgets plus complexes. La <link;drill;§o§nforeuse §o§nminière§r>, le <link;shield;§o§nbouclier §o§nà §o§nlourd §o§nblindage§r> ou le <link;revolver;§o§nrevolver§r> en sont des exemples. Une fois placé dans l'emplacement principal de l'établi, celui-ci sert à modifier ces outils en insérant les améliorations applicables dans les nouveaux emplacements qui apparaissent.
+
+ie.manual.entry.blueprints.name=Plans de l'ingénieur
+ie.manual.entry.blueprints.subtext=Retour à la planche à dessin
+ie.manual.entry.blueprints0=Cette page présente tous les plans de l'ingénieur pouvant être fabriqués par des moyens normaux. D'autres plans devront peut-être être obtenus auprès de villageois ou trouvés dans le monde. Tous peuvent être utilisés dans un <link;workbench;§o§nétabli §o§nde §o§nl'ingénieur§r> pour fabriquer les objets qu'ils décrivent.
+
+ie.manual.entry.mixer.name=Mélangeur
+ie.manual.entry.mixer.subtext=Des cuves de pâte à biscuits !
+ie.manual.entry.mixer0=Le mélangeur est une structure multibloc qui dissout des solides dans des fluides en les mélangeant. La structure se construit comme illustré ci-dessus et se forme en utilisant le marteau de l'ingénieur sur le bloc de tôle central.
+ie.manual.entry.mixer1=Les usages les plus courants de cette machine sont le mélange de béton liquide à partir d'eau, de 2 parts de sable, 1 part de gravier et 1 part d'argile, ou la fabrication de potions à partir d'eau et de leurs divers ingrédients.
+ie.manual.entry.mixer2=Les fluides entrent dans le mélangeur par le port situé au bas de son alimentation. Les objets peuvent être introduits par les deux trappes à l'arrière. Le port de fluide à l'avant sert de sortie de fluide.<br>Appliquer un signal Redstone au panneau de contrôle à l'avant arrêtera le processus de la machine ; ce comportement peut être inversé à l'aide du marteau de l'ingénieur.
+
+ie.manual.entry.squeezer.name=Pressoir
+ie.manual.entry.squeezer.subtext=Affaires pressantes
+ie.manual.entry.squeezer0=Le pressoir est une structure multibloc qui extrait du jus ou de l'huile de matières organiques à l'aide d'un gros piston. La structure se construit comme illustré ci-dessus et se forme en utilisant le marteau de l'ingénieur sur le tonneau en bois central, du côté où se trouvent les blocs d'ingénierie.
+ie.manual.entry.squeezer1=Les objets peuvent être introduits dans le pressoir par les deux trappes à l'arrière, marquées de points bleus. La trappe au point orange sert de sortie d'objets, et le bloc situé en dessous de sortie de fluides.<br>Appliquer un signal Redstone au panneau de contrôle à l'avant arrêtera le processus de la machine ; ce comportement peut être inversé à l'aide du marteau de l'ingénieur.
+ie.manual.entry.squeezer2T=La liste suivante présente divers objets pouvant être pressés en huile végétale, ainsi que la quantité qu'ils produisent.
+
+ie.manual.entry.fermenter.name=Fermenteur
+ie.manual.entry.fermenter.subtext=Skál !
+ie.manual.entry.fermenter0=Le fermenteur est une structure multibloc qui extrait de l'éthanol de certains fruits, céréales et légumes par un processus de fermentation. La structure se construit comme illustré ci-dessus et se forme en utilisant le marteau de l'ingénieur sur le chaudron central, du côté où se trouvent les blocs d'ingénierie.
+ie.manual.entry.fermenter1=Les objets peuvent être introduits dans le fermenteur par les deux trappes à l'arrière, marquées de points bleus. La trappe au point orange sert de sortie d'objets, et le bloc situé en dessous de sortie de fluides.<br>Appliquer un signal Redstone au panneau de contrôle à l'avant arrêtera le processus de la machine ; ce comportement peut être inversé à l'aide du marteau de l'ingénieur.
+ie.manual.entry.fermenter2T=La liste suivante présente divers objets pouvant être fermentés en éthanol, ainsi que la quantité qu'ils produisent.
+
+ie.manual.entry.refinery.name=Raffinerie
+ie.manual.entry.refinery.subtext=Mélange de fluides !
+ie.manual.entry.refinery0=La raffinerie est un multibloc complexe capable de raffiner un ou deux fluides en un autre. L'application la plus courante est le raffinage d'<link;squeezer;huile végétale> et d'<link;fermenter;éthanol> en biodiesel.
+ie.manual.entry.refinery1=Pour former la structure, faites un clic droit sur le bloc d'ingénierie lourde de la couche du milieu.<br>Les fluides entrent par les deux ports de part et d'autre du bloc et sortent par le port marqué en orange à l'avant.<br>Appliquer un signal Redstone au panneau de contrôle à l'avant arrêtera le processus de la machine ; ce comportement peut être inversé à l'aide du marteau de l'ingénieur.
+
+ie.manual.entry.dieselgen.name=Générateur diesel
+ie.manual.entry.dieselgen.subtext=Mieux que le volume : encore plus de volume.
+ie.manual.entry.dieselgen0=L'architecture haute tension est peut-être fascinante, mais elle n'est guère utile sans un générateur capable de produire la puissance nécessaire.<br>Le générateur diesel est l'un des rares moyens de produire ce type d'énergie. Il se construit sous la forme d'une structure multibloc complexe et fonctionne au <link;refinery;§o§nbiodiesel§r> ou à d'autres types de carburants combustibles. En raison de sa puissance élevée, il consomme son carburant très rapidement ; assurez-vous donc d'avoir une production de carburant suffisante pour l'alimenter.
+ie.manual.entry.dieselgen1=La structure est construite à partir de blocs d'ingénierie, de générateur et de radiateur, ainsi que de tuyaux de fluide et d'échafaudages. Disposez-les selon la forme montrée ci-dessus et faites un clic droit sur le générateur central avec un marteau de l'ingénieur.
+ie.manual.entry.dieselgen2=Le carburant s'introduit dans les coins inférieurs du générateur, tandis que l'énergie sort par un maximum de trois connexions sur le dessus. Les <config;i;dieselGen_output>Flux/t produits par le générateur seront répartis entre tous les points connectés.<br>Le petit terminal sur le côté éteint le générateur s'il reçoit un signal Redstone ; ce comportement peut être inversé à l'aide du marteau de l'ingénieur.
+ie.manual.entry.dieselgen3=Le tableau suivant énumère tous les carburants valides pour le générateur diesel et leur durée de combustion en secondes (ticks).
+
+ie.manual.entry.biodiesel.name=Biodiesel
+ie.manual.entry.biodiesel.subtext=Énergie verte !
+ie.manual.entry.biodiesel0=Les carburants combustibles sont une source de carburant facile à utiliser et efficace. Mais le pétrole étant une ressource épuisable, quelque chose de renouvelable serait bien préférable. Le biodiesel est la solution ! En combinant de l'huile végétale et de l'éthanol, vous pouvez créer un fluide combustible qui brûlera dans le <link;dieselgen;§o§ngénérateur §o§ndiesel§r>.
+ie.manual.entry.biodiesel1=L'huile végétale s'obtient en traitant diverses graines dans le pressoir industriel. Construisez la structure illustrée ci-dessus et cliquez sur l'un de ses côtés avec un marteau de l'ingénieur pour la former. L'énergie entre par le haut ou par le bas, les fluides sortent par l'un des ports situés au
+ie.manual.entry.biodiesel1T=bas de chaque côté.<br>La liste suivante présente divers objets pouvant être pressés en huile végétale, ainsi que la quantité qu'ils produisent.
+ie.manual.entry.biodiesel2=L'éthanol s'obtient en fermentant de la canne à sucre ou d'autres fruits. La structure du fermenteur se construit de manière similaire à celle du pressoir ; l'entrée d'énergie et les sorties de fluide sont donc identiques.
+ie.manual.entry.biodiesel2T=La liste suivante présente divers objets pouvant être fermentés en éthanol, ainsi que la quantité qu'ils produisent.
+ie.manual.entry.biodiesel3=Enfin, pour raffiner l'huile végétale et l'éthanol en biodiesel, il faut introduire les deux fluides dans une raffinerie et l'alimenter en énergie. La structure se construit comme illustré ci-dessus et se forme en cliquant sur le centre de l'avant avec un
+ie.manual.entry.biodiesel4=marteau de l'ingénieur.<br>L'avant de la raffinerie sert de sortie de fluide, tandis que les entrées se trouvent sur les côtés les plus petits. L'énergie est fournie par le connecteur à l'arrière. Appliquer un signal Redstone au panneau de contrôle de droite arrêtera le processus de la raffinerie.
+
+ie.manual.entry.conveyor.name=Tapis roulants
+ie.manual.entry.conveyor.subtext=Qui a besoin de rails, après tout ?
+ie.manual.entry.conveyor0=Les tapis roulants sont un moyen simple de transporter toutes sortes de choses dans votre base. S'ils sont assez robustes pour déplacer des créatures vivantes comme des vaches ou des moutons, leur vraie force réside dans le transport d'objets.<br>Jeter des objets dessus les fait avancer le long du tapis. Si le tapis mène à un inventaire, l'objet y sera inséré.
+ie.manual.entry.conveyor1=Des blocs comme les entonnoirs peuvent déposer des objets sur les tapis. Utilisez un marteau de l'ingénieur pour faire pivoter les tapis (clic droit) ou régler s'ils doivent monter ou descendre (clic droit en étant accroupi).<br>Un signal Redstone appliqué à un tapis l'éteint ; ce comportement peut être désactivé en le fabriquant en version ignorant la Redstone.<br>Un clic droit sur un tapis avec n'importe quelle teinture colore ses parois pour repérer facilement où il mène.
+ie.manual.entry.conveyor2=Le tapis roulant déposeur est tout simplement un tapis doté d'une trappe au milieu, qui lui permet de laisser tomber vers le bas les objets qui passent dessus.<br>Les objets seront insérés dans les inventaires situés en dessous ou simplement lâchés s'il y a un espace vide sous le tapis.
+ie.manual.entry.conveyor3=Le tapis roulant extracteur peut extraire des objets d'un inventaire, à la manière d'un entonnoir. Contrairement à ce dernier, il ne possède cependant aucun inventaire interne et dépose les objets extraits sur le tapis.<br>Clic droit en étant accroupi avec un marteau de l'ingénieur pour changer son côté d'entrée. Utilisez une pince coupante pour régler sa cadence.
+ie.manual.entry.conveyor4=Le tapis roulant vertical est un tapis destiné à être fixé aux murs. Grâce aux godets qui y sont attachés, il soulève les entités tout droit vers le haut. Malgré l'emploi du terme « godet », il ne soulève pas les fluides.<br>Ce tapis peut insérer dans les inventaires situés au-dessus ou simplement éjecter les objets par le bord supérieur sur d'autres tapis.
+ie.manual.entry.conveyor5=Le tapis roulant répartiteur alterne entre rediriger objets et entités vers la gauche et vers la droite, tout simplement. Cette fonction permet d'obtenir une répartition plus égale dans vos usines.
+ie.manual.entry.conveyor6=Le tapis roulant couvert fonctionne comme un tapis normal, mais il est recouvert d'un morceau d'échafaudage qui empêche les joueurs d'y ramasser des objets.<br>Vous pouvez faire un clic droit dessus avec d'autres types d'échafaudage ou du verre pour changer l'apparence du couvercle.
+ie.manual.entry.conveyor7=De même, les tapis roulants déposeur, extracteur et vertical peuvent aussi être recouverts d'échafaudage pour bénéficier des mêmes avantages de « protection contre le ramassage » tout en fonctionnant normalement.
+ie.manual.entry.conveyor8=Les goulottes sont de simples constructions en tôle qui permettent aux entités de tomber tout droit. Elles peuvent insérer dans les inventaires situés en dessous et être alimentées par des tapis roulants ou des appareils similaires. Les objets qu'elles contiennent ne peuvent pas être ramassés par les joueurs et devraient être immunisés contre la plupart des formes d'attraction, magnétique ou magique.
+ie.manual.entry.conveyor9=Clic droit en étant accroupi avec un marteau de l'ingénieur pour transformer la goulotte en pièce d'angle qui dirige une entité sur le côté.
+
+ie.manual.entry.furnaceHeater.name=Chauffage externe
+ie.manual.entry.furnaceHeater.subtext=Maintenant, ça cuit au Flux !
+ie.manual.entry.furnaceHeater0=Le chauffage externe fait exactement ce que son nom indique : il produit de l'énergie thermique à partir de Flux. Placée à côté d'un four normal, cette énergie thermique alimente le four, lui permettant de cuire sans aucun combustible à l'intérieur.
+ie.manual.entry.furnaceHeater1=Cliquez sur une face du chauffage avec un marteau pour en faire un récepteur d'énergie, accroupissez-vous pour viser la face opposée.<br>Le chauffage consomme §o<config;i;heater_consumption> Flux/t§r par unité de chaleur ajoutée. Pendant la phase initiale du four, le chauffage produit jusqu'à §o4§r unités de chaleur par tick, mais dès que le four atteint sa température maximale, il ne lui faut plus que §o1§r unité de chaleur pour la maintenir.
+ie.manual.entry.furnaceHeater2=Mieux encore, tant que le four est à température maximale, le chauffage consomme §o<config;i;heater_speedupConsumption> Flux/t§r supplémentaires pour augmenter la vitesse de traitement du four.<br>Le chauffage n'agit que sur un four ayant une entrée valide et de la place dans l'emplacement de sortie, afin d'économiser l'énergie. Vous pouvez cependant appliquer un signal Redstone au chauffage pour désactiver cette fonction et lui faire maintenir le four à pleine chaleur.
+
+ie.manual.entry.teslaCoil.name=Bobine de Tesla
+ie.manual.entry.teslaCoil.subtext=Celle-ci va jusqu'à 11
+ie.manual.entry.teslaCoil0=La bobine de Tesla est née comme un concept de transfert d'énergie sans fil. Cependant, en raison de ses pertes potentiellement élevées et de sa propriété plutôt intéressante de griller tout être vivant dans un rayon de 6 mètres, elle a vite été convertie en un rêve d'ingénieur pour la défense du foyer.
+ie.manual.entry.teslaCoil1=Le coût d'entretien de cette machine est élevé : <config;i;teslacoil_consumption> Flux en consommation passive régulière, plus <config;i;teslacoil_consumption_active> supplémentaires à chaque fois qu'elle inflige des dégâts.<br>La bobine est désactivée tant qu'elle ne reçoit pas de signal Redstone. Un clic droit dessus avec un marteau de l'ingénieur inverse ce comportement.<br>Outre les dégâts, les décharges appliquent aussi un affaiblissement persistant, « Étourdi », qui empêche l'entité de se téléporter.
+ie.manual.entry.teslaCoil2=Un clic droit sur la bobine avec un marteau de l'ingénieur en étant accroupi la fait alterner entre les modes haute et basse puissance. Pour pouvoir le faire en toute sécurité, la bobine doit être éteinte. Elle est en mode haute puissance par défaut. En mode basse puissance, la bobine consomme moitié moins d'énergie et a
+ie.manual.entry.teslaCoil3=moitié moins de portée. Si vous portez une combinaison de Faraday complète, une bobine en mode basse puissance ne vous blessera pas, mais vous lancera tout de même des éclairs. Les bobines en mode haute puissance feront fondre la combinaison, augmentant ainsi les dégâts qui vous sont infligés et endommageant en plus la combinaison.<br>Les tubes fluorescents brillent lorsqu'ils sont placés dans un champ électrique haute fréquence intense. Un tel champ est généré par toute bobine de Tesla ; placer un tube près d'une bobine de Tesla active le fera donc briller. La portée est environ 1,5 fois la portée dans
+ie.manual.entry.teslaCoil4=laquelle vous serez frappé par la foudre. Ils peuvent être teints dans l'établi de l'ingénieur et pivotés par un clic droit (en étant accroupi) avec un marteau de l'ingénieur
+
+ie.manual.entry.fluidPipes.name=Transport de fluides
+ie.manual.entry.fluidPipes.subtext=Plombier professionnel
+ie.manual.entry.fluidPipes0=Le transport de fluides est devenu essentiel dans le métier d'ingénieur. Les tuyaux de fluide et les pompes à fluide font exactement cela. Seuls, les tuyaux de fluide transfèrent les fluides assez lentement, mais si une pompe sert à injecter le fluide, il se déplacera beaucoup plus vite.
+ie.manual.entry.fluidPipes1=Vous pouvez faire un clic droit sur la pièce de connexion d'un tuyau avec un marteau de l'ingénieur pour l'empêcher de se connecter de ce côté.<br>Les tuyaux de fluide peuvent être recouverts d'échafaudage en bois ou en acier. Faites simplement un clic droit avec un morceau d'échafaudage sur un tuyau pour le recouvrir. Cassez le tuyau pour récupérer l'échafaudage.
+ie.manual.entry.fluidPipes2=Les pompes à fluide ont trois fonctions essentielles. Elles peuvent injecter dans les tuyaux à haute pression, transférer les fluides beaucoup plus vite, ou ramasser des fluides dans le monde. Utiliser votre marteau sur la base de la pompe fait alterner les faces entre entrée et sortie.
+ie.manual.entry.fluidPipes3=Pour que la pompe ramasse des blocs de fluide, elle a besoin d'une entrée d'énergie par le haut et d'un signal Redstone. Les pompes peuvent aussi servir à extraire le contenu de réservoirs et d'autres conteneurs de fluide dépourvus de sortie automatique. Cela nécessite également un signal Redstone, mais ne consomme pas d'énergie.
+ie.manual.entry.fluidPipes4=<config;b;pump_infiniteWater;Les blocs d'eau serviront de source de fluide infinie pour la pompe, tant que plus de 3 blocs sont connectés.<br><br>;><config;b;pump_placeCobble;Les blocs de fluide ramassés seront remplacés par de la pierre taillée afin de réduire les ralentissements dus aux fluides qui s'écoulent. Ce comportement peut être activé ou désactivé en utilisant un marteau de l'ingénieur sur la pompe.;>
+ie.manual.entry.fluidPipes5=La sortie de fluide sert de point final à un système de tuyaux, permettant de placer du fluide dans le monde. Les faces peuvent être configurées en entrée, en sortie (porte ouverte) ou fermées ; un signal Redstone peut servir à éteindre la sortie.<br>Le bloc ne fait jamais sortir de fluide au-delà de sa propre hauteur.
+
+ie.manual.entry.sorter.name=Routeur d'objets
+ie.manual.entry.sorter.subtext=Pied gauche jaune, main droite verte
+ie.manual.entry.sorter0=Le routeur d'objets est un bloc qui accepte des objets et les redistribue par des voies filtrées. Posez-le et faites un clic droit dessus pour ouvrir l'interface, qui présente six filtres différents, coordonnés par couleur et par direction.
+ie.manual.entry.sorter1=Lorsqu'un objet entre dans le routeur, il est dirigé vers une sortie dont le filtre correspond à l'objet ou, si aucun filtre correspondant n'est trouvé, vers une sortie non filtrée. Si le routeur ne peut pas router l'objet, il ne le laisse pas entrer. Les objets ne peuvent pas non plus ressortir par le côté par lequel ils sont entrés.<br>Les boutons au-dessus de chaque filtre permettent au routeur de respecter ou d'ignorer l'OreDictionary, les NBT et les métadonnées.
+
+ie.manual.entry.fluidSorter.name=Routeur de fluides
+ie.manual.entry.fluidSorter.subtext=Le lait va à gauche, l'acide à droite
+ie.manual.entry.fluidSorter0=Le routeur de fluides fonctionne un peu comme le <link;sorter;§o§nrouteur §o§nd'objets§r>. Les fluides entrés par n'importe quelle face sont redistribués selon la configuration des six filtres latéraux. Cliquer avec un seau ou tout autre type de conteneur de fluide dans les emplacements de l'interface configure le filtre sur ce fluide.
+ie.manual.entry.fluidSorter1=Lorsque des fluides sont acheminés dans le routeur, ils sont dirigés vers une sortie dont le filtre correspond au fluide ou, si aucun filtre correspondant n'est trouvé, vers une sortie non filtrée. S'il n'existe aucune voie disponible ou valide, aucun fluide n'est accepté.<br>Les boutons au-dessus de chaque filtre permettent au routeur de respecter ou d'ignorer les données NBT du fluide.
+
+ie.manual.entry.turntable.name=Plaque tournante
+ie.manual.entry.turntable.subtext=Je n'arrive pas à suivre
+ie.manual.entry.turntable0=La plaque tournante fait pivoter les blocs placés contre elle.<br>Tenir un marteau de l'ingénieur en regardant la machine affiche sa face active et son sens de rotation. Un clic droit avec le marteau la réoriente ; le faire en étant accroupi inverse le sens de rotation de la plaque.
+
+ie.manual.entry.drill.name=Foreuse minière
+ie.manual.entry.drill.subtext=Ma foreuse percera la bedrock !
+ie.manual.entry.drill0=La foreuse portative à moteur diesel est une grande avancée dans le domaine minier. Avec ses têtes de forage et ses améliorations interchangeables, ses propriétés sont presque entièrement modifiables. Pour la modifier, placez-la dans un <link;workbench;§o§nétabli §o§nde §o§nl'ingénieur§r>.<br>La foreuse fonctionne au <link;refinery;§o§nbiodiesel§r> et peut être remplie directement dans la raffinerie.
+ie.manual.entry.drill1=La §6tête de forage§r détermine le §6niveau de minage§r de base, la §6vitesse§r et la §6taille§r, ainsi que les §6dégâts d'attaque§r. Au fil du minage des blocs, la tête de forage s'abîme, mais elle peut être réparée à l'enclume.
+ie.manual.entry.drill2=Comme la foreuse est alimentée par un moteur à combustion, elle ne fonctionne pas sous l'eau, sauf si vous l'équipez de l'amélioration Réservoir d'air comprimé. Avec cette amélioration, elle fonctionne non seulement en immersion, mais ignore aussi le ralentissement habituellement subi lorsqu'on creuse dans l'eau.
+ie.manual.entry.drill3=Le §6système de lubrification avancé§r applique régulièrement du lubrifiant supplémentaire à la foreuse, ce qui réduit les dégâts subis par la tête de forage.
+ie.manual.entry.drill4=Ajouter des §6tarières supplémentaires§r à la foreuse augmente son potentiel destructeur : elle inflige plus de dégâts aux créatures vivantes et fonctionne et creuse plus vite.<br>L'amélioration se cumule jusqu'à trois fois.
+ie.manual.entry.drill5=Le §6grand réservoir de carburant§r permet à la foreuse de stocker plus de carburant en interne, ce qui prolonge le temps d'utilisation avant de devoir refaire le plein.
+
+ie.manual.entry.maintenanceKit.name=Kit d'entretien
+ie.manual.entry.maintenanceKit.subtext=Réparations en déplacement
+ie.manual.entry.maintenanceKit0=Chez les ingénieurs qui parcourent le monde ou passent beaucoup de temps dans les mines, un problème se cristallise. Leurs outils nécessitent un entretien constant, et transporter un établi entier n'est tout simplement pas envisageable. Heureusement, la majorité des réparations mineures et des reconfigurations peut être effectuée avec un kit d'entretien.
+ie.manual.entry.maintenanceKit1=Un ensemble d'outils enveloppé dans une solide toile de chanvre : le kit d'entretien vous permet de personnaliser vos outils un peu comme le fait l'<link;workbench;§o§nétabli §o§nde §o§nl'ingénieur§r>. Fini les remontées en surface pour changer la tête de votre foreuse minière, ou le retour à votre atelier pour configurer votre casque antibruit. Tout cela peut désormais se faire en déplacement avec le kit d'entretien !
+
+ie.manual.entry.revolver.name=Revolver
+ie.manual.entry.revolver.subtext=Recherché : mort ou vif
+ie.manual.entry.revolver0=Le revolver, une arme plus élégante d'une époque plus civilisée, est une prouesse de petite mécanique. « Petite » est tout relatif ici, puisque cette arme est chambrée en calibre 12.<br>Comme la foreuse minière, le revolver permet des modifications dans l'<link;workbench;§o§nétabli §o§nde §o§nl'ingénieur§r>, comme détaillé dans les dernières pages.
+ie.manual.entry.revolver1=Le revolver accepte différents <link;bullets;§o§ntypes §o§nde §o§nmunitions§r;>. Pour le charger, faites un clic droit sur l'arme en étant accroupi, puis placez des cartouches dans les emplacements.<br>Un chargeur rapide plein dans votre inventaire sera utilisé pour recharger le revolver après votre dernier tir.<br><br>Notez que tirer avec le revolver est assez bruyant et attirera l'attention des monstres hostiles alentour !
+ie.manual.entry.revolver2=En fixant une §6baïonnette§r au revolver, vous lui donnez des capacités de combat rapproché, avec des dégâts au corps à corps aussi puissants que ceux d'une épée en fer.
+ie.manual.entry.revolver3=Le §6chargeur allongé§r permet de charger 6 cartouches de plus dans le revolver. Ce chargeur n'est pas rempli par un chargeur rapide.
+ie.manual.entry.revolver4=Les §6tubes électroniques amplificateurs§r appliquent une décharge électrique aux projectiles tirés. Cette décharge persiste jusqu'à ce qu'elle atteigne la cible (ne demandez pas comment ça marche) et lui est transmise. La cible sera étourdie une fraction de seconde et tous les équipements électriques qu'elle utilise subiront une légère décharge.
+ie.manual.entry.revolver5=Rarement, en explorant des villages et en commerçant avec les ingénieurs locaux, vous pourrez trouver des composants de fabrication spéciaux pour le revolver. Ces composants possèdent certains avantages intrinsèques et, lorsqu'on les utilise pour fabriquer un revolver, ils les lui confèrent, influant sur la §ocadence de tir§r, sur le §obruit§r qu'il fait et sur la §ochance§r de son porteur.
+
+ie.manual.entry.bullets.name=Cartouches de revolver
+ie.manual.entry.bullets.subtext=
+ie.manual.entry.bullets0=Les cartouches se fabriquent dans l'établi de l'ingénieur, à l'aide de <link;blueprints;§o§nplans §o§nde §o§nl'ingénieur§r> spécifiques. Vous pouvez fabriquer vous-même les plans des munitions normales, mais certains types de munitions plus avancés exigeront que vous achetiez les plans adéquats à quelqu'un d'autre.
+ie.manual.entry.bullets1=Les §ldouilles §lvides§r et les §lcartouches §là §lchevrotine §lvides§r sont la base de tout projectile. Les douilles vides peuvent aussi être fabriquées dans la <link;metalPress;§o§npresse §o§nà §o§nmétal§r>, avec le moule approprié, à un coût fortement réduit.
+ie.manual.entry.bullets_casull=Les §lcartouches §lCasull§r se fabriquent avec un plan de « Projectiles communs ». Ce sont de simples projectiles en plomb infligeant des dégâts moyens.
+ie.manual.entry.bullets_armor_piercing=Les §lcartouches §lperforantes§r se fabriquent avec le même plan. Elles infligent autant de dégâts mais traversent l'armure par pure force cinétique.
+ie.manual.entry.bullets_buckshot=Les §lcartouches §là §lchevrotine§r, fabriquées avec le plan susmentionné, sont remplies de plusieurs petits projectiles tirés en cône. Cette cartouche est très efficace à courte portée.
+ie.manual.entry.bullets_he=Les §lcartouches §lhautement §lexplosives§r se fabriquent avec un plan de « Projectiles communs ». Elles tirent un projectile qui explose à l'impact, endommageant les créatures vivantes et le terrain.
+ie.manual.entry.bullets_silver=Les §lcartouches §len §largent§r sont composées d'un noyau de plomb enveloppé d'argent, ce qui les rend très efficaces contre les morts-vivants.
+ie.manual.entry.bullets_dragonsbreath=Les §lcartouches §lSouffle §ldu §ldragon§r se fabriquent avec un plan de « Projectiles spécialisés ». Comme la chevrotine, elles sont efficaces à courte portée, mais au lieu de petits plombs métalliques, elles sont remplies d'une poudre métallique inflammable qui crée un souffle de flammes.
+ie.manual.entry.bullets_potion=Les §lcartouches §là §lfiole§r se fabriquent aussi avec le plan « Spécialisés ». Elles peuvent être remplies de n'importe quelle potion en les assemblant ensemble dans une grille de fabrication ; la potion sera alors appliquée à l'impact. Les potions normales nécessitent un tir direct, les potions jetables ont une zone d'effet et les potions persistantes créent un nuage de potion temporaire qui persiste.
+ie.manual.entry.bullets_flare=Les §lcartouches §léclairantes§r se fabriquent avec le plan « Spécialisés ». Une fois tirée, la fusée explose après une certaine distance puis retombe lentement vers le sol. Vous pouvez combiner la cartouche avec des teintures dans une table de fabrication pour changer sa couleur.
+ie.manual.entry.bullets_wolfpack=Les §lcartouches §lMeute §lde §lloups§r réunissent plusieurs tirs à tête chercheuse dans une seule cartouche. Le projectile initial n'est pas guidé mais, à l'impact, il se divise en six tirs à recherche de cible qui déchiquettent les ennemis.
+
+ie.manual.entry.chemthrower.name=Lance-produits chimiques
+ie.manual.entry.chemthrower.subtext=BRÛLEZ TOUT !
+ie.manual.entry.chemthrower0=Le lance-produits chimiques est un appareil qui propulse les fluides de son réservoir interne. Il peut être chargé avec n'importe quel fluide, liquide ou gazeux, et le projette d'un clic droit.<br>Il dispose aussi d'une fonction pour enflammer le fluide, s'il est inflammable. Pour activer ou désactiver la veilleuse, faites un clic droit en étant accroupi.
+ie.manual.entry.chemthrower1=Comme certains autres outils, le lance-produits chimiques peut être modifié dans l'<link;workbench;§o§nétabli §o§nde §o§nl'ingénieur§r>. Ces améliorations influent sur la taille du réservoir, la portée et la dispersion.<br><br>Le §6grand réservoir§r augmente de 2000 mb la capacité en fluide du lance-produits chimiques.
+ie.manual.entry.chemthrower2=La §6buse concentrée§r réduit la dispersion des fluides projetés et augmente aussi légèrement leur portée, ce qui permet d'atteindre des cibles plus éloignées avec plus de précision.
+ie.manual.entry.chemthrower3=Le §6multi-réservoir§r permet au lance-produits chimiques de stocker jusqu'à trois fluides différents. Vous pouvez sélectionner le réservoir actif <config;b;chemthrower_scroll;en étant accroupi et en utilisant la molette de la souris, ou en utilisant;en utilisant> la touche §l<keybind;key.immersiveengineering.chemthrowerSwitch>§r si elle a été définie dans les options.<br>Cette amélioration est incompatible avec le §6grand réservoir§r.
+
+ie.manual.entry.skyhook.name=Crochet aérien
+ie.manual.entry.skyhook.subtext=Booker, attrape !
+ie.manual.entry.skyhook0=Le crochet aérien de l'ingénieur est un système de préhension motorisé conçu pour s'accrocher aux fils, aux cordes de chanvre ou aux câbles d'acier.<br>Grâce à lui, les ingénieurs peuvent parcourir rapidement toute la longueur d'une ligne électrique pour se déplacer entre sous-stations ou autres installations.
+ie.manual.entry.skyhook1=Maintenez simplement le bouton droit de la souris enfoncé à proximité d'un fil et vous y serez accroché.<br>Le bouton peut être relâché pendant le trajet sur le fil, mais lâcher le crochet aérien ou vous accroupir vous fera descendre.<br>La gravité suffit à avancer à bonne vitesse le long des fils descendants ; les touches de déplacement standard permettent d'avancer le long des fils montants.<br>Lorsque le crochet aérien atteint une intersection, il continue dans la direction la plus proche possible de celle où regarde le joueur.
+
+ie.manual.entry.shader.name=Shaders
+ie.manual.entry.shader.subtext=Bleu ! Non, jaune !
+ie.manual.entry.shader0=Les shaders sont des objets que vous pouvez trouver dans le monde ou obtenir en commerçant avec des villageois. Ils n'ont pas d'utilité en eux-mêmes, mais ils peuvent être équipés sur des <link;revolver;§o§nrevolvers§r>, des <link;drill;§o§nforeuses§r>, des <link;chemthrower;§o§nlance-produits §o§nchimiques§r>, un <link;shield;§o§nbouclier §o§nblindé§r> ou des <link;railgun;§o§ncanons §o§nélectromagnétiques§r> (et peut-être d'autres choses que vous devez encore découvrir) pour changer l'apparence de l'objet. Placez simplement l'objet dans un <link;workbench;§o§nétabli §o§nde §o§nl'ingénieur§r> et équipez le shader dans l'emplacement approprié.<br>Vous pouvez aussi les appliquer à un wagonnet, une bannière ou un <link;balloon;§o§nballon§r> par un clic droit !
+ie.manual.entry.shader1=Pour une liste complète de tous les shaders disponibles, de leur apparence, de leurs références et de plus de détails, <link;shaderList;§o§nconsultez §o§nici§r>
+ie.manual.entry.shader2=Les sacs surprise de shaders sont des objets contenant un shader aléatoire. On les trouve dans des caisses, on les obtient en échangeant avec des villageois ou ils sont lâchés par des boss. La rareté du shader contenu est égale ou supérieure à celle du sac. Lorsque vous utilisez un sac, vous avez plus de chances d'obtenir un shader que vous ne possédez pas encore qu'un shader que vous avez déjà.
+ie.manual.entry.shader3=Les sacs de shaders peuvent être transformés en deux sacs d'un niveau inférieur. Cela réduit vos chances d'obtenir des shaders plus rares mais vous donne plus d'essais.
+//Shaders themselves can also be crafted into a single bag of the lower level.
+
+ie.manual.entry.shaderList.name=Liste des shaders
+ie.manual.entry.shaderList.noInfo=Vous n'avez pas encore débloqué ce shader !
+ie.manual.entry.shaderList.unlock=Débloquer ce shader
+ie.manual.entry.shaderList.order=Obtention :
+
+ie.manual.entry.powerpack.name=Sac à dos à condensateurs
+ie.manual.entry.powerpack.subtext=Do....Ray....Egon !
+ie.manual.entry.powerpack0=Le stockage d'énergie prend de la place et nécessite des composants lourds. Stocker de grandes quantités d'énergie dans chaque outil individuellement est donc inefficace et les rend maladroits à manier.<br>Le sac à dos à condensateurs est un compromis : il offre un stockage d'énergie centralisé auquel tous les outils électriques peuvent puiser.
+ie.manual.entry.powerpack1=Le sac à dos recharge tous les outils tenus dans la main principale ou secondaire, ainsi que toutes les pièces d'armure que vous portez.<br>Le condensateur peut se porter dans le dos comme une pièce de plastron, ou vous pouvez le fixer à la plupart des ensembles d'armure courants afin de bénéficier d'une alimentation électrique en plus de la protection.
+
+ie.manual.entry.railgun.name=Canon électromagnétique
+ie.manual.entry.railgun.subtext=Velocitas Eradico
+ie.manual.entry.railgun0=Le canon électromagnétique (ou, plus exactement, la catapulte à induction portable) est une merveille d'ingénierie. Il se compose de deux rails dans lesquels circule un courant électrique qui accélère un chariot, et par là un projectile.<br>Le processus consomme beaucoup d'énergie mais accélère divers projectiles à de grandes vitesses.
+ie.manual.entry.railgun1=Pour lancer un projectile depuis votre inventaire, maintenez enfoncé le bouton d'utilisation jusqu'à ce que le niveau de charge atteigne 99, puis relâchez.<br><br>Les projectiles valides comprennent, par exemple, les §6tiges de fer§r et §6d'acier§r<config;b;literalRailGun;, les §6armatures§r et presque §6tous les rails§r de Railcraft;>, ainsi que les §6électrodes en graphite§r.<br><br>En raison du faible stockage d'énergie interne, il est recommandé d'utiliser le canon électromagnétique avec un <link;powerpack;§o§nsac §o§nà §o§ndos §o§nà §o§ncondensateurs§r>.
+ie.manual.entry.railgun2=Comme les autres outils d'IE, le canon électromagnétique peut être modifié dans l'<link;workbench;§o§nétabli §o§nde §o§nl'ingénieur§r> et personnalisé avec des <link;shader;§o§nshaders§r>.<br><br>Les §6condensateurs supplémentaires§r réduisent considérablement le temps de charge du canon.
+ie.manual.entry.railgun3=La §6lunette de précision§r permet de zoomer avec le canon électromagnétique. Accroupissez-vous pour utiliser la lunette et servez-vous de la molette de la souris pour changer de niveau de grossissement.
+
+ie.manual.entry.razorwire.name=Fil barbelé
+ie.manual.entry.razorwire.subtext=Coupe-œuf surdimensionné
+ie.manual.entry.razorwire0=Le fil barbelé est un fil auquel sont fixés des morceaux de métal aiguisés. Il ralentit et blesse toute entité qui tente de le traverser.<br>Le fil barbelé ne peut être retiré qu'avec une pince coupante ; toute autre tentative blessera le joueur.<br>De plus, un fil BT peut y être connecté pour électrifier le fil barbelé et infliger davantage de dégâts.
+
+ie.manual.entry.turret.name=Tourelles
+ie.manual.entry.turret.subtext=Êtes-vous toujours là ?
+ie.manual.entry.turret0=Les tourelles sont la prochaine étape de la défense automatisée de votre usine. Elles disposent d'un système optique complexe combiné à un « cerveau » mécanique pour distinguer et repérer efficacement les cibles, puis les neutraliser avec l'armement intégré.<br>Toutes les tourelles disposent de ports d'énergie à leur base et nécessitent un signal Redstone pour être actives, bien que ce comportement puisse être inversé par un clic droit avec un marteau de l'ingénieur en étant accroupi.
+ie.manual.entry.turret1=Une fois posées, les tourelles se souviennent de leur propriétaire et ne laissent pas les autres utilisateurs les casser ou les modifier. Un clic droit sur la tourelle ouvre l'interface, qui comporte une liste de noms avec un champ de saisie, ainsi que plusieurs options de ciblage.<br>Par défaut, la liste est une liste noire de cibles qui ne doivent pas être attaquées. Cette liste utilise les noms des créatures, il est donc possible de mettre des animaux sur liste blanche.
+ie.manual.entry.turret2=La tourelle lance-produits chimiques utilise les capacités de propulsion de fluide de l'<link;chemthrower;§o§noutil §o§néponyme§r> pour recouvrir les cibles de n'importe quoi, de l'eau pour éteindre les flammes au diesel pour les allumer.
+ie.manual.entry.turret3=La tourelle dispose d'un port de fluide en bas et à l'arrière de la base pour y raccorder des tuyaux. De plus, l'interface comporte à gauche un bouton qui active ou désactive la veilleuse, enflammant le fluide projeté s'il est inflammable.<br><br>§oLes fournisseurs de ce plan déclinent toute responsabilité pour les dommages causés à l'utilisateur, aux voisins ou à divers animaux de ferme.§r
+ie.manual.entry.turret4=La tourelle à canon reprend une version fortement modifiée des mécanismes internes du <link;revolver;§o§nrevolver§r> dans un boîtier bien plus grand et imposant. La construction comprend aussi un chargeur allongé pour augmenter le stockage interne de munitions.
+ie.manual.entry.turret5=Un port pour l'insertion automatique des munitions et l'extraction des douilles usagées se trouve à l'arrière et en bas de la base. La tourelle peut stocker jusqu'à une pile complète de cartouches et l'interface comporte un bouton pour activer ou désactiver l'éjection automatique des douilles usagées.<br><br>§oNotez que certaines munitions peuvent causer des dommages collatéraux à l'utilisateur ou à ses biens.§r
+
+ie.manual.entry.maneuverGear.name=Équipement de manœuvre 3D
+ie.manual.entry.maneuverGear.subtext=L'attaque des zombies surdimensionnés
+ie.manual.entry.maneuverGear0=L'équipement de manœuvre tridimensionnelle est une merveille d'ingénierie. Il se compose d'un harnais de sangles en cuir, de deux grappins et d'un système de propulsion à air comprimé.<br>L'équipement se porte dans <config;b;baubles;l'emplacement de ceinture de Baubles ou dans ;>l'emplacement des jambières et fonctionne avec une charge de Flux.
+ie.manual.entry.maneuverGear1=§l§nCommandes :§r<br>Maintenir la touche <keybind;key.immersiveengineering.3dgear> vous fait passer aux commandes de l'équipement de manœuvre. Dans ce mode de contrôle, les boutons de la souris tirent les grappins au prix d'un peu de charge de Flux. Tant que les grappins sont plantés dans un objet, maintenir le bouton vous tire vers cet objet. Un double clic décroche le grappin et vous le ramène.<br>Appuyer deux fois rapidement sur la touche <keybind;key.immersiveengineering.3dgear> ramène les deux grappins.
+ie.manual.entry.maneuverGear2=§l§nPropulsion :§r<br>Appuyer sur la touche de saut pendant que la touche <keybind;key.immersiveengineering.3dgear> est maintenue dépense une partie de l'air comprimé pour vous donner un rapide élan dans la direction où vous regardez. Après quelques secondes sans utiliser le système de propulsion, le compresseur interne remplit rapidement le réservoir au prix d'une charge de Flux.<br>Si vous atterrissez d'une hauteur susceptible de vous blesser, le système dépense automatiquement de l'air comprimé pour amortir votre chute.
+
+ie.manual.entry.crusher.name=Broyeur
+ie.manual.entry.crusher.subtext=Gardez vos mains à l'écart !
+ie.manual.entry.crusher0=Broyer un minerai est un moyen efficace d'augmenter son rendement, car chaque minerai produit deux poudres que vous pouvez ensuite fondre. Ce broyeur de taille industrielle est un moyen rapide d'y parvenir. La vitesse de traitement de la machine dépend de l'énergie qui lui est fournie.
+ie.manual.entry.crusher1=Appliquer un signal Redstone au panneau de contrôle à l'avant arrêtera le processus du broyeur ; ce comportement peut être inversé à l'aide du marteau de l'ingénieur.<br>La structure se forme par un clic droit sur le bloc central de l'avant. L'avant est le côté large de la structure, qui comporte un bloc d'ingénierie légère en bas.
+//However, it is not only used for crushing ores. Every living being to fall into the machine will take grave damage and the crusher will output the relevant drops. Likewise, all items that cannot be processed will be destroyed.<br>
+
+ie.manual.entry.lightningrod.name=Paratonnerre
+ie.manual.entry.lightningrod.subtext=Foudroyé !
+ie.manual.entry.lightningrod0=La foudre est un phénomène naturel. Elle contient une énorme quantité d'énergie brute, et ce paratonnerre est capable de la capter.<br>En empilant de nombreuses barrières en acier sur ce multibloc, vous augmentez la probabilité qu'il soit frappé par la foudre pendant la pluie ou les orages.
+ie.manual.entry.lightningrod1=Lorsque le mât d'acier est frappé, les énormes quantités d'énergie produites sont stockées dans la base du paratonnerre puis lentement distribuées aux connexions d'énergie sur les côtés.<br><br>Vous pouvez améliorer les chances que le paratonnerre soit frappé en créant un « filet » de barrières en acier connecté à la barrière la plus haute.
+
+ie.manual.entry.minerals.name=Gisements minéraux
+ie.manual.entry.minerals.subtext=Minéral-ement génial
+ie.manual.entry.minerals0=Les gisements de minerai que l'on trouve autour de votre monde n'ont rien de nouveau pour vous. Ce que vous n'avez toutefois pas encore pris en compte, ce sont les filons minéraux, qui contiennent un mélange de différents minerais. En raison de leur étendue large et mince, le mineur moyen ne peut pas les trouver, mais une <link;excavator;§o§nmachine §o§nspéciale§r> pourrait vous y aider.
+ie.manual.entry.minerals1=Pour trouver et identifier des minéraux dans le monde, vous voudrez fabriquer une foreuse de carottage. Alimentez la machine en énergie puis faites un clic droit dessus ou utilisez de la redstone pour l'activer. Elle fore dans le chunk et en extrait une carotte qui indique si un minéral a été trouvé, lequel, et son rendement.
+ie.manual.entry.minerals2=La foreuse consomme <config;i;coredrill_consumption> Flux/t et met <config;i;coredrill_time> ticks pour récupérer et analyser entièrement un échantillon.<br><br>La carotte peut aussi être posée comme un bloc par un clic droit en étant accroupi. Utiliser une carte sur le bloc de carotte placera un marqueur pour le chunk.<br><br>Les pages suivantes énumèrent chaque type de filon et les minerais qu'on peut en tirer.
+ie.manual.entry.minerals3=%1$s<br>Il est composé de %2$s.
+ie.manual.entry.mineralsDimValid=§l%1$s§r est un filon minéral que l'on peut trouver dans %2$s.
+ie.manual.entry.mineralsDimInvalid=§l%1$s§r est un filon minéral que l'on peut trouver partout sauf dans %2$s.
+ie.manual.entry.mineralsDimAny=§l%1$s§r est un filon minéral que l'on peut trouver dans n'importe quelle dimension.
+
+ie.manual.entry.arcfurnace.name=Four à arc
+ie.manual.entry.arcfurnace.subtext=Pas un réacteur
+ie.manual.entry.arcfurnace0=Le four à arc est une structure massive servant à fondre rapidement les métaux. Il se compose d'une cuve en acier surmontée d'électrodes qui chauffent le métal.
+ie.manual.entry.arcfurnace1=Le four excelle à fondre les minerais et à produire de l'acier grâce à sa grande vitesse et à sa capacité de traiter plusieurs objets en même temps, mais son fonctionnement est aussi complexe et il nécessitera un entretien pour continuer à fonctionner.<br>Les scories doivent être retirées de la machine, sans quoi elle cessera de fonctionner, et les électrodes qui se dégradent doivent être remplacées au fil du temps.
+ie.manual.entry.arcfurnace2=Pour former la structure, assemblez-la comme illustré sur la première page, puis cliquez sur le chaudron avec un marteau de l'ingénieur.<br><br>L'énergie entre par les trois connecteurs à l'arrière, et alimenter le panneau de contrôle à l'avant avec un signal Redstone éteindra la machine. Un clic droit sur le panneau, le « godet » ou la cuve ouvre l'interface.
+ie.manual.entry.arcfurnace3=§lInterface :§r<br>L'interface peut sembler déroutante au premier abord, mais elle est assez simple.<br><br>Les trois emplacements du haut sont destinés aux <link;graphite;§o§nélectrodes §o§nen §o§ngraphite§r;1>.<br>Les douze emplacements de gauche sont les emplacements d'entrée des métaux et des minerais. Chaque emplacement a une barre de température à côté de lui, représentant la progression de la fonte.
+ie.manual.entry.arcfurnace4=Les quatre emplacements de droite sont destinés aux « additifs », différents matériaux ajoutés au métal en fusion pendant le processus de fabrication. Par exemple, ajouter de la poussière de coke à du fer en fusion pour produire de l'acier.<br>Les entrées et les additifs sont insérés par les deux trappes situées au sommet de la structure, les entrées à gauche et les additifs à droite des électrodes.
+ie.manual.entry.arcfurnace5=Les sept emplacements du bas sont six emplacements de sortie et un emplacement pour les scories. Les produits sont récupérés dans le « godet » à l'avant de la structure, les scories par le port à l'arrière de la machine. Le four à arc envoie automatiquement les produits et les scories vers les inventaires connectés (y compris les tapis roulants).
+
+ie.manual.entry.excavator.name=Excavatrice
+ie.manual.entry.excavator.subtext=Mieux que les nains
+ie.manual.entry.excavator0=L'excavatrice est l'un des sommets de l'ingénierie moderne. Elle est capable d'extraire des <link;minerals;§o§nminéraux§r;0> de filons inaccessibles par le minage normal. En contrepartie, l'excavatrice est une structure complexe qui nécessite <config;i;excavator_consumption> Flux/t pour fonctionner.
+ie.manual.entry.excavator1=La structure se compose de deux pièces : le moteur présenté sur la première page et la roue à godets présentée sur la seconde, qui s'insère dans les « renforts » du moteur comme montré sur la page précédente. L'entrée d'énergie du moteur se trouve sur son côté ; l'arrière comporte un panneau de contrôle Redstone et la sortie d'objets.<br>À mesure que l'excavatrice extrait des minerais, le rendement du filon diminue lentement, mais un filon de minéraux peut durer <config;i;excavator_depletion_days> jours de creusement continu.
+
+ie.manual.category.computers.name=Ordinateurs
+
+ie.manual.entry.computer.general.name=Informations générales ☎
+ie.manual.entry.computer.general.subtext=La technologie du futur
+ie.manual.entry.computer.general0=Bon nombre des machines décrites dans ce manuel peuvent être contrôlées à l'aide d'ordinateurs d'OpenComputers. Il faut utiliser un adaptateur pour connecter la machine au réseau. Si la machine est un multibloc doté d'un port Redstone, c'est là que vous pouvez brancher votre ordinateur. Sinon, consultez l'entrée spécifique à la machine dans ce chapitre. Les pages suivantes décrivent quelques types de retour et méthodes couramment utilisés.
+ie.manual.entry.computer.general1=Les multiblocs dotés d'un port Redstone peuvent être activés et désactivés par ordinateur aussi bien que par Redstone :<br>§lenableComputerControl( enabled:bool)§r : active ou désactive le contrôle par ordinateur de la machine. La machine ignore les signaux Redstone tant qu'il est activé. Il ne se réinitialise pas automatiquement lorsque l'ordinateur est retiré.<br>§lsetEnabled(enable:bool)§r : active ou désactive la machine, comme le ferait un signal Redstone. Ne fonctionne que si le contrôle par ordinateur est activé.
+ie.manual.entry.computer.general2=Les §lpiles d'objets§r sont un type de retour très courant. Elles consistent en une table contenant ces entrées :<br>§lname§r : le nom interne de l'objet, par ex. « minecraft:cobblestone » pour la pierre taillée<br>§lsize§r : la taille de la pile d'objets<br>§llabel§r : le nom de la pile. Change lorsque la pile est renommée dans une enclume.
+ie.manual.entry.computer.general3=§ldamage§r : les dégâts (ou, dans la plupart des cas, les métadonnées) de la pile d'objets<br>§lmaxDamage§r : la quantité maximale de dégâts que l'objet peut subir avant de se briser<br>§lmaxSize§r : la taille maximale de pile pour cet objet. 64 dans la plupart des cas<br>§lhasTag§r : indique si la pile possède un tag NBT
+ie.manual.entry.computer.general4=§lPiles de fluide§r : une pile de fluide représente une certaine quantité d'un fluide donné qui ne se trouve pas nécessairement dans un réservoir. Ces entrées sont disponibles dans la table retournée :<br>§lname§r : le nom non localisé du fluide<br>§lamount§r : la quantité de fluide, en millibuckets<br>§lhasTag§r : indique si le fluide possède un tag NBT
+ie.manual.entry.computer.general5=Les §lréservoirs de fluide§r sont semblables aux piles de fluide, à la différence que ce fluide se trouve dans un réservoir. La table retournée contient les mêmes entrées que celle d'une pile de fluide. De plus, la capacité du réservoir contenant le fluide est stockée dans l'entrée §lcapacity§r
+
+ie.manual.entry.computer.arcfurnace.name=Four à arc ☎
+ie.manual.entry.computer.arcfurnace.subtext=Pas un réacteur
+ie.manual.entry.computer.arcFurnace0=§lisActive()§r : retourne un booléen vrai si le four à arc traite actuellement quelque chose, faux sinon<br>§lgetInputStack(int slot)§r : retourne la pile de l'emplacement d'entrée indiqué (1-12). La table possède en plus les clés §lprogress§r et §lmaxProgress§r pour stocker la progression actuelle et la progression à laquelle il aura terminé sur le
+ie.manual.entry.computer.arcFurnace1=emplacement indiqué (deux valeurs en ticks)<br>§lgetOutputStack(int slot)§r : retourne la pile de l'emplacement de sortie indiqué (1-6)<br>§lgetAdditiveStack(int slot)§r : retourne la pile de l'emplacement d'additif indiqué (1-4)<br>§lgetSlagStack()§r : retourne la pile de l'emplacement des scories<br>§lhasElectrodes()§r : retourne un booléen indiquant si les 3 électrodes du four à arc sont valides<br>§lgetElectrode(int slot)§r : retourne la pile d'objets de l'électrode indiquée (1-4)
+ie.manual.entry.computer.arcFurnace2=§lgetMaxEnergyStored()§r : retourne la quantité maximale d'énergie pouvant être stockée dans ce four à arc<br>§lgetEnergyStored()§r : retourne la quantité d'énergie actuellement stockée dans ce four à arc
+
+ie.manual.entry.computer.bottlingmachine.name=Machine d'embouteillage ☎
+ie.manual.entry.computer.bottlingmachine.subtext=Faites le plein !
+ie.manual.entry.computer.bottlingmachine0=§lisActive()§r : retourne un booléen vrai si la machine d'embouteillage traite actuellement quelque chose, faux sinon<br>§lgetMaxEnergyStored()§r : retourne la quantité maximale d'énergie pouvant être stockée dans cette machine<br>§lgetEnergyStored()§r : retourne la quantité d'énergie actuellement stockée dans cette machine
+ie.manual.entry.computer.bottlingmachine1=§lgetTank()§r : retourne le contenu du réservoir de fluide
+
+
+
+ie.manual.entry.computer.sampleDrill.name=Foreuse de carottage ☎
+ie.manual.entry.computer.sampleDrill.subtext=Échantillons représentatifs garantis
+ie.manual.entry.computer.sampleDrill0=La foreuse de carottage peut être connectée à un ordinateur par son bloc inférieur.<br>§lgetSampleProgress()§r : retourne la progression actuelle du carottage, 1 signifie que le carottage est terminé, 0 qu'il n'a pas encore commencé<br>§lisSamplingFinished()§r : retourne vrai si la foreuse a terminé le carottage, faux sinon<br>§lgetVeinUnlocalizedName()§r : retourne le nom non localisé du filon trouvé
+ie.manual.entry.computer.sampleDrill1=§lgetVeinLocalizedName()§r : retourne le nom localisé du filon trouvé<br>§lgetVeinIntegrity()§r : retourne l'intégrité du filon, 1 représente un filon plein, 0 un filon vide et -1 un filon infini<br>§lgetEnergyStored()§r : retourne la quantité d'énergie stockée dans la foreuse<br>§lgetMaxEnergyStored()§r : retourne la quantité maximale d'énergie stockée dans cette foreuse
+
+ie.manual.entry.computer.crusher.name=Broyeur ☎
+ie.manual.entry.computer.crusher.subtext=Gardez vos mains à l'écart !
+ie.manual.entry.computer.crusher0=§lisActive()§r : retourne si le broyeur est en train de broyer des objets<br>§lgetInputQueue()§r : retourne la file d'entrée du broyeur sous forme de table. La table contient les places de la file d'entrée comme clés (à partir de 1). Chaque place de la file est enregistrée sous forme de table avec les clés suivantes :<br>« progress » : la progression actuelle
+ie.manual.entry.computer.crusher1=« maxProgress » : la progression que le broyeur doit atteindre pour terminer la recette<br>« input » : les piles d'objets d'entrée<br>« output » : la pile de sortie principale.<br>§lgetMaxEnergyStored()§r : retourne la quantité maximale d'énergie stockée dans ce broyeur<br>§lgetEnergyStored()§r : retourne la quantité d'énergie stockée dans ce broyeur
+
+ie.manual.entry.computer.dieselgen.name=Générateur diesel ☎
+ie.manual.entry.computer.dieselgen.subtext=Mieux que le volume : encore plus de volume.
+ie.manual.entry.computer.dieselgen0=§lgetTankInfo()§r : retourne le réservoir de diesel interne
+
+ie.manual.entry.computer.energymeter.name=Transfo. de courant ☎
+ie.manual.entry.computer.energymeter.subtext=Juste un CAN
+ie.manual.entry.computer.energymeter0=Le bloc inférieur d'un transformateur de courant peut être connecté à un ordinateur. Il fournit une seule méthode, §lgetAvgEnergy()§r , qui retourne la quantité moyenne d'énergie par tick transférée à travers le transformateur au cours des 20 derniers ticks.
+
+ie.manual.entry.computer.excavator.name=Excavatrice ☎
+ie.manual.entry.computer.excavator.subtext=Mieux que les nains
+ie.manual.entry.computer.excavator0=§lisActive()§r : retourne si l'excavatrice fonctionne. Cela n'indique rien sur l'existence d'un filon minéral<br>§lgetEnergyStored()§r : retourne la quantité d'énergie actuellement stockée dans cette excavatrice<br>§lgetMaxEnergyStored()§r : retourne la quantité maximale d'énergie pouvant être stockée dans cette excavatrice
+
+ie.manual.entry.computer.squeezerAndFermenter.name=Fermenteur et pressoir ☎
+ie.manual.entry.computer.squeezerAndFermenter.subtext=Double publication
+ie.manual.entry.computer.squeezerAndFermenter0=La prise en charge des ordinateurs pour les fermenteurs et les pressoirs est extrêmement similaire.<br>§lgetRecipe(int slot)§r : retourne 3 tables et 1 entier décrivant la recette qui a pour entrée l'objet de l'emplacement d'entrée indiqué (1-9). La première table est la pile d'entrée, la deuxième l'objet de sortie, la troisième le fluide de sortie, et l'entier est le temps que met cette recette à s'exécuter. Si aucune recette n'est trouvée, seule la chaîne « No recipe
+ie.manual.entry.computer.squeezerAndFermenter1=found » sera retournée.<br>§lgetInputStack(int slot)§r : retourne la pile de l'emplacement d'entrée indiqué (1-9)<br>§lgetOutputStack()§r : retourne la pile de l'emplacement de sortie d'objets<br>§lgetFluid()§r : retourne le réservoir de fluide de sortie<br>§lgetEmptyCannisters§r : retourne la pile de bidons vides dans l'emplacement en haut à droite<br>§lgetFilledCannisters()§r : retourne la pile de bidons pleins en bas à droite<br>§lgetEnergyStored§r : retourne la quantité d'énergie stockée dans cette machine
+ie.manual.entry.computer.squeezerAndFermenter2=§lgetMaxEnergyStored()§r : retourne la quantité maximale d'énergie pouvant être stockée dans cette machine
+
+ie.manual.entry.computer.floodlight.name=Projecteur ☎
+ie.manual.entry.computer.floodlight.subtext=Comme des LED, mais rétro
+ie.manual.entry.computer.floodlight0=Ce qui suit suppose que le projecteur est posé sur le sol. Le projecteur peut être connecté à un ordinateur par sa face inférieure. Après avoir fait pivoter un projecteur avec un ordinateur, vous devez attendre une seconde avant de pouvoir le faire pivoter à nouveau.<br>§lturnAroundXZ(boolean dir)§r : modifie l'inclinaison du projecteur<br>§lturnAroundY(boolean dir)§r : fait tourner le projecteur comme s'il avait reçu un clic droit sur sa face supérieure ou inférieure<br>§lcanTurn()§r : retourne si le projecteur peut déjà pivoter de nouveau
+ie.manual.entry.computer.floodlight1=§lgetEnergyStored()§r : retourne la quantité d'énergie stockée dans le projecteur<br>§lgetMaxEnergyStored()§r : retourne la quantité maximale d'énergie pouvant être stockée dans le projecteur<br>§lwaitForCooldown()§r : attend que le projecteur puisse de nouveau être tourné.
+
+ie.manual.entry.computer.refinery.name=Raffinerie ☎
+ie.manual.entry.computer.refinery.subtext=Diesel numérique
+ie.manual.entry.computer.refinery0=§lgetInputFluidTanks()§r : retourne une table stockant les réservoirs d'entrée dans les clés « input1 » et « input2 »<br>§lgetOutputTank()§r : retourne le réservoir de sortie<br>§lgetRecipe()§r : retourne une table contenant les fluides d'entrée dans les clés « input1 » et « input2 » et le fluide de sortie dans la clé « output »<br>§lisValidRecipe()§r : retourne si une recette existe avec les fluides d'entrée actuels
+ie.manual.entry.computer.refinery1=§lgetEmptyCannisters()§r : retourne une table contenant les piles de bidons vides, les clés « input1 » et « input2 » pour les réservoirs d'entrée, la clé « output » pour le réservoir de sortie<br>§lgetMaxEnergyStored()§r : retourne le maximum d'énergie pouvant être stocké dans cette raffinerie<br>§lgetEnergyStored()§r : retourne la quantité d'énergie stockée dans la raffinerie
+
+ie.manual.entry.computer.assembler.name=Assembleur ☎
+ie.manual.entry.computer.assembler.subtext=objdump -d
+ie.manual.entry.computer.assembler0=La rangée du bas d'un assembleur peut être connectée à un ordinateur.<br>§lhasIngredients(int recipe)§r : retourne si les ingrédients de la recette indiquée (1-3) sont disponibles<br>§lsetEnabled(int slot, boolean on)§r : active ou désactive la recette indiquée (1-3). Si une recette est désactivée, elle ne sera pas fabriquée même si les matériaux sont disponibles.<br>§lgetRecipe(int recipe)l§r : retourne une table contenant la recette indiquée (0-2). Les clés « in1 », « in2 », ..., « in9 » stockent les entrées de la recette, la clé « out »
+ie.manual.entry.computer.assembler1=stocke la sortie<br>§lgetTank(int tank)§r : retourne le réservoir indiqué (1-3)<br>§lgetMaxEnergyStored()§r : retourne la quantité maximale d'énergie pouvant être stockée dans l'assembleur<br>§lgetEnergyStored()§r : retourne la quantité d'énergie stockée dans l'assembleur<br>§lgetStackInSlot(int slot)§r : retourne la pile de l'emplacement d'entrée indiqué (1-18).<br>§lgetBufferStack(recipe:int)§r : retourne l'emplacement du tampon de sortie de la recette indiquée (1-3)
+
+ie.manual.entry.computer.capacitor.name=Condensateurs ☎
+ie.manual.entry.computer.capacitor.subtext=Beaucoup de farads sous beaucoup de volts
+ie.manual.entry.computer.capacitor0=Tout condensateur peut être connecté à un ordinateur par n'importe quelle face.<br>§lgetEnergyStored()§r : retourne la quantité d'énergie stockée<br>§lgetMaxEnergyStored()§r : retourne la quantité d'énergie pouvant être stockée
+
+ie.manual.entry.computer.teslaCoil.name=Bobine de Tesla ☎
+ie.manual.entry.computer.teslaCoil.subtext=Non, ce n'est pas une SSTC
+ie.manual.entry.computer.teslaCoil0=§lisActive()§r : retourne si la bobine est actuellement active<br>§lsetRSMode(boolean)§r : change si la bobine est enclenchée par un signal Redstone haut ou bas<br>§lsetPowerMode(boolean)§r : change si la bobine fonctionne en mode haute (true) ou basse (false) puissance (<link;teslaCoil;§o§nexplication§r;2>). Cette commande ne peut être utilisée que si la bobine n'est pas active.
+
+ie.manual.entry.computer.mixer.name=Mélangeur ☎
+ie.manual.entry.computer.mixer.subtext=Des cuves de pâte à biscuits !
+ie.manual.entry.computer.mixer0=§lisActive()§r : retourne si le mélangeur est actuellement actif.<br>§lisValidRecipe()§r : retourne si une recette valide existe pour l'une des combinaisons d'objets et de fluides d'entrée.<br>§lgetEnergyStored()§r : retourne la quantité d'énergie stockée dans cette machine.<br>§lgetMaxEnergyStored()§r : retourne la quantité maximale d'énergie pouvant être stockée dans cette machine<br>§lgetInputStack(int slot)§r : retourne la pile de l'emplacement d'entrée indiqué (1-12). La table possède en plus les clés
+ie.manual.entry.computer.mixer1=§lprogress§r et §lmaxProgress§r pour stocker la progression actuelle et la progression à laquelle il aura terminé sur l'emplacement indiqué (deux valeurs en ticks).<br>§lgetTank()§r : retourne le fluide du bas dans le réservoir.
+
+#INFOS SUR LES SHADERS
+desc.immersiveengineering.info.shader.details.rosequartz=Le tout premier shader jamais créé !<br>Aucune référence directe, bien que le nom lui-même soit inspiré d'un personnage de la série de romans « Cœur d'encre »
+desc.immersiveengineering.info.shader.details.argo=Aucune référence directe, mais le style et les couleurs sont inspirés du jeu vidéo « Destiny ».
+desc.immersiveengineering.info.shader.details.sunstrike=Aucune référence directe, mais le nom et les couleurs sont inspirés des Titans Briseurs de soleil du jeu vidéo « Destiny ».
+desc.immersiveengineering.info.shader.details.locus=Nommé et coloré d'après le mercenaire « Locus » des saisons 11 à 13 de RvB.
+desc.immersiveengineering.info.shader.details.felix=Nommé et coloré d'après le mercenaire « Felix » des saisons 11 à 13 de RvB.
+desc.immersiveengineering.info.shader.details.sharkface=Nommé et coloré d'après le mercenaire « Sharkface » des saisons 9 et 13 de RvB.
+desc.immersiveengineering.info.shader.details.dragonsbreath=Nommé et conçu d'après le lance-roquettes exotique du même nom.
+desc.immersiveengineering.info.shader.details.hawk=Nommé et conçu d'après le canon à main exotique « Hawkmoon ».
+desc.immersiveengineering.info.shader.details.eyas=Nommé et conçu d'après le canon à main « Eyasluna ». Le petit frère de Hawkmoon.
+desc.immersiveengineering.info.shader.details.magnum=Conçu par le gagnant d'un concours !
+desc.immersiveengineering.info.shader.details.fox=Très duveteux. Nommé en référence à un canal IRC précis et à ses habitants.
+desc.immersiveengineering.info.shader.details.vaulttec=Coloré et nommé en référence évidente.
+desc.immersiveengineering.info.shader.details.sponsor=Référence évidente à la série Fallout dans le design, mais nom indistinct.
+desc.immersiveengineering.info.shader.details.massfusion=Le design fait référence aux armes à énergie de la série Fallout.
+desc.immersiveengineering.info.shader.details.stormflower=Nommé et conçu d'après les pistolets-mitrailleurs à lame maniés par Lie Ren.
+desc.immersiveengineering.info.shader.details.milo=Nommé et conçu d'après la lance/fusil maniée par Pyrrha Nikos.
+desc.immersiveengineering.info.shader.details.trident=Nommé et conçu d'après le pistolet laser/lance manié par Neptune Vasilias.
+desc.immersiveengineering.info.shader.details.chloris=Nommé et conçu d'après le hoverboard/les revolvers maniés par Reese Chloris.
+desc.immersiveengineering.info.shader.details.crescentrose=Nommé et conçu d'après la « faux-sniper de gros calibre » maniée par Ruby Rose.
+desc.immersiveengineering.info.shader.details.qrow=Nommé d'après Qrow Branwen et conçu d'après son épée/faux.
+desc.immersiveengineering.info.shader.details.lususnaturae=Nommé d'après un morceau de la bande originale du Volume 4. Et puis, le nom claque.
+desc.immersiveengineering.info.shader.details.vanguard=Nommé et coloré d'après la faction Avant-garde.
+desc.immersiveengineering.info.shader.details.regal=Conçu d'après l'armement du raid « La Chute du roi ».
+desc.immersiveengineering.info.shader.details.harrowed=Conçu d'après l'armement de « La Chute du roi » en mode héroïque.
+desc.immersiveengineering.info.shader.details.taken=Conçu d'après les ennemis « Corrompus ».
+desc.immersiveengineering.info.shader.details.angelsthesis=Nommé d'après le thème musical, palette de couleurs basée sur l'Évangelion Unité 01.
+desc.immersiveengineering.info.shader.details.sutherland=Nommé et conçu d'après le Knightmare Frame utilisé par l'Empire de Britannia.
+desc.immersiveengineering.info.shader.details.exia=Nommé et conçu d'après le mobile suit Gundam de combat rapproché.
+desc.immersiveengineering.info.shader.details.gurrenlagann=Nommé en référence au Gunman principal et éponyme, et conçu d'après lui.
+desc.immersiveengineering.info.shader.details.dominator=Nommé et conçu en référence au gigantesque canon à main de la série animée. Ne se transforme pas, hélas.
+desc.immersiveengineering.info.shader.details.warbird=Design inspiré des avions des grandes guerres passées.
+desc.immersiveengineering.info.shader.details.matrix=Aucune inspiration particulière, juste une autre utilisation de la superposition de tuyaux.
+desc.immersiveengineering.info.shader.details.twili=Nommé et conçu en référence à la race du même nom.
+desc.immersiveengineering.info.shader.details.usurper=Nommé et conçu en référence à Zant, l'usurpateur du trône.
+desc.immersiveengineering.info.shader.details.ancient=Nommé et conçu d'après l'ancienne technologie sheikah
+desc.immersiveengineering.info.shader.details.glacis=Aucune inspiration particulière, j'ai voulu expérimenter la transparence.
+desc.immersiveengineering.info.shader.details.phoenix=Aucune inspiration particulière, juste une autre utilisation des shaders à dégradé.
+desc.immersiveengineering.info.shader.details.radiant=Nommé et conçu d'après le monde « Jardin Radieux ».
+desc.immersiveengineering.info.shader.details.hollow=Nommé et conçu d'après le monde « Forteresse Oubliée ».
+desc.immersiveengineering.info.shader.details.microshark=Nommé en référence aux mitrailleuses Minishark et Megashark et conçu d'après elles.
+desc.immersiveengineering.info.shader.details.n7=Nommé et conçu d'après la plus haute désignation des forces spéciales de l'Alliance.
+desc.immersiveengineering.info.shader.details.normandy=Nommé et conçu d'après le Normandy SR2 dans ses couleurs de l'Alliance.
+desc.immersiveengineering.info.shader.details.omnitool=Nommé et conçu d'après les omnitechs holographiques.
+desc.immersiveengineering.info.shader.details.kindled=Nommé en référence évidente. Conçu pour tenter d'intégrer des textures et des animations vanilla dans les shaders.
+desc.immersiveengineering.info.shader.details.darkfire=Nommé et conçu d'après la magie du Feu noir employée par Riku et Terra.
+desc.immersiveengineering.info.shader.details.erruption=Aucune référence particulière, juste une autre utilisation de textures vanilla, en l'occurrence la superposition de destruction de bloc.
+desc.immersiveengineering.info.shader.details.terra=Fortement inspiré des matériaux Livingwood et Terrasteel, et intégrant certaines textures de Botania.
+desc.immersiveengineering.info.shader.details.waaagh=Le jaune fait les plus gros BOOOUMS !<br>Conçu en référence évidente aux Orks de l'univers de 40k.
